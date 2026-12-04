@@ -17,10 +17,19 @@
         "required": ["hasAttunement"],
         "additionalProperties": false
       },
-      "theme": {
+      "themes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": ["arcana", "armaments", "implements", "relics"]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "link": {
         "type": "string",
-        "enum": ["any", "arcana", "armaments", "implements", "relics"],
-        "default": "any"
+        "format": "uri",
+        "pattern": "^https?://([a-z0-9-]+\\.)*dndbeyond\\.com(/|$)"
       },
       "rarity": {
         "type": "string",
@@ -41,7 +50,8 @@
         ]
       }
     },
-    "required": ["name", "attunement", "theme", "rarity", "category"],
+    "required": ["name", "attunement", "themes", "rarity", "category"],
     "additionalProperties": false
   }
+
 }

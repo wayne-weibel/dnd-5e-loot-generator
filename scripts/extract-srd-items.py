@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Extract magic items from the D&D 5e SRD 5.2.1 PDF into JSON.
 
-Each item is emitted as {name, description, attunement, theme, rarity, category}
-(the dnd-5e-loot-generator items schema). The PDF uses two text columns per
+Each item is emitted as {name, description, attunement, themes, rarity, category}
+(the dnd-5e-loot-generator items schema; themes come from scripts/classify-themes.py: the DMG tables, else the rubric). The PDF uses two text columns per
 page, so each column is cropped and read separately with `pdftotext`. All text
 is converted to ASCII (curly quotes, dashes, bullets, etc. are replaced).
 
@@ -13,11 +13,13 @@ Requires `pdftotext` (poppler). Prints the item count to stderr; with
 --preview N, also prints the first N items as JSON to stdout.
 """
 import argparse
+import importlib.util
 import json
 import re
 import subprocess
 import sys
 import unicodedata
+from pathlib import Path
 
 TYPES = r"Wondrous Item|Armor|Weapon|Potion|Ring|Rod|Scroll|Staff|Wand"
 CATEGORIES = {
@@ -30,7 +32,6 @@ TYPE_LINE = re.compile(rf"^(?:{TYPES})\b.*(?:{RARITIES})|^(?:{TYPES}) \(")
 TYPE_PREFIX = re.compile(rf"^({TYPES})\s*(\([^)]*\))?,?\s*")
 SINGLE_RARITY = re.compile(r"Common|Uncommon|Rare|Very Rare|Legendary|Artifact")
 RARITY_RENAMES = {"Very Rare": "Epic"}
-DEFAULT_THEME = "any"  # the SRD assigns no theme; matches the schema default
 ASCII_MAP = str.maketrans({
     "\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"',
     "\u2013": "-", "\u2014": "--", "\u2212": "-", "\u2022": "*",
@@ -136,7 +137,6 @@ def build_item(lines, title_start, type_idx, end):
         "name": join(lines[title_start:type_idx]),
         "description": "\n\n".join(paragraphs),
         "attunement": attunement,
-        "theme": DEFAULT_THEME,
         "rarity": rarity,
         "category": CATEGORIES[TYPE_PREFIX.match(type_text).group(1)],
     }
@@ -206,9 +206,22 @@ def extract(pdf, first, last):
     marks = find_items(lines)
     ends = [m[0] for m in marks[1:]] + [len(lines)]
     items = [v for (s, t), e in zip(marks, ends) for v in split_rarities(build_item(lines, s, t, e))]
+    classifier = load_classifier()
+    ref = classifier.load_reference()
+    links = classifier.load_links()
     for item in items:
         item["rarity"] = RARITY_RENAMES.get(item["rarity"], item["rarity"]).lower()
+        item["themes"] = classifier.assign(item, ref)
+        classifier.assign_link(item, links)
     return items
+
+
+def load_classifier():
+    """Import scripts/classify-themes.py (its name is not a valid module name)."""
+    spec = importlib.util.spec_from_file_location("classify_themes", Path(__file__).with_name("classify-themes.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 def main():

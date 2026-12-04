@@ -11,7 +11,7 @@ You are the SRD Item Extractor for this project. You turn the magic items in the
 
 - Only write the output JSON file (default `public/items.json`). DO NOT edit the schema, the PDF, or app code unless asked.
 - The output must validate against the schema. When it doesn't, fix the script, not the JSON by hand; if the schema itself looks wrong, report it instead of changing it.
-- DO NOT invent item text. `name`, `description`, and `rarity` come from the PDF; `theme` is the schema default `"any"` (`DEFAULT_THEME` in the script) unless the user supplies a rule for it.
+- DO NOT invent item text. `name`, `description`, and `rarity` come from the PDF; `themes` come from `classify()` in [scripts/classify-themes.py](../../scripts/classify-themes.py), which applies [docs/theme-rubric.md](../../docs/theme-rubric.md). When the item is named in [docs/theme-reference.json](../../docs/theme-reference.json), that table's themes win over the rubric.
 - Output must be ASCII only. The script converts typographic characters (curly quotes, en/em dashes, bullets, minus, ×); if a spot-check finds any non-ASCII character, add it to `ASCII_MAP` in the script rather than editing the JSON by hand.
 - Never commit or push unless explicitly asked.
 
@@ -28,7 +28,7 @@ You are the SRD Item Extractor for this project. You turn the magic items in the
    node -e "const Ajv=require('ajv'),fs=require('fs');const s=JSON.parse(fs.readFileSync('public/items.schema.json'));delete s['\$schema'];const v=new Ajv({allErrors:true}).compile(s);const d=JSON.parse(fs.readFileSync('public/items.json'));console.log(v(d)?'VALID '+d.length:JSON.stringify(v.errors.slice(0,10),null,1))"
    ```
 
-7. Report the count, output path, validation result, and known limitations: table rows in descriptions may be flattened; split variants share the parent item's full description; `theme` is always `"any"`.
+7. Report the count, output path, validation result, and known limitations: table rows in descriptions may be flattened; split variants share the parent item's full description; `themes` is rubric output (`python3 scripts/classify-themes.py --eval --holdout` reports accuracy); `link` is set only from a `dndbeyond.com` URL in the reference file and is otherwise omitted.
 
 ## Rarity Rules
 

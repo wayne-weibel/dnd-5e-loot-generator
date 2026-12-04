@@ -1,0 +1,3140 @@
+{
+ "source": "D&D 2024 Dungeon Master's Guide, Random Magic Items (Arcana/Armaments/Implements/Relics Tables), parsed from a saved D&D Beyond page",
+ "definitions": {
+  "arcana": "Gemstones plus magic items of an eldritch or esoteric nature",
+  "armaments": "Coins or trade bars plus magic items that are useful in battle",
+  "implements": "Coins, trade bars, or trade goods plus magic items that focus on utility",
+  "relics": "Art objects plus magic items that have religious origins or purposes"
+ },
+ "links": {
+  "Bead of Nourishment": "https://www.dndbeyond.com/magic-items/27022-bead-of-nourishment",
+  "Bead of Refreshment": "https://www.dndbeyond.com/magic-items/27023-bead-of-refreshment",
+  "Candle of the Deep": "https://www.dndbeyond.com/magic-items/27026-candle-of-the-deep",
+  "Cloak of Billowing": "https://www.dndbeyond.com/magic-items/27040-cloak-of-billowing",
+  "Cloak of Many Fashions": "https://www.dndbeyond.com/magic-items/27041-cloak-of-many-fashions",
+  "Clothes of Mending": "https://www.dndbeyond.com/magic-items/27043-clothes-of-mending",
+  "Dark Shard Amulet": "https://www.dndbeyond.com/magic-items/9228417-dark-shard-amulet",
+  "Enduring Spellbook": "https://www.dndbeyond.com/magic-items/27047-enduring-spellbook",
+  "Ersatz Eye": "https://www.dndbeyond.com/magic-items/9228601-ersatz-eye",
+  "Hat of Vermin": "https://www.dndbeyond.com/magic-items/27049-hat-of-vermin",
+  "Hat of Wizardry": "https://www.dndbeyond.com/magic-items/9228718-hat-of-wizardry",
+  "Heward's Handy Spice Pouch": "https://www.dndbeyond.com/magic-items/9228723-hewards-handy-spice-pouch",
+  "Horn of Silent Alarm": "https://www.dndbeyond.com/magic-items/9228776-horn-of-silent-alarm",
+  "Instrument of Illusions": "https://www.dndbeyond.com/magic-items/9228786-instrument-of-illusions",
+  "Instrument of Scribing": "https://www.dndbeyond.com/magic-items/9228787-instrument-of-scribing",
+  "Lock of Trickery": "https://www.dndbeyond.com/magic-items/27068-lock-of-trickery",
+  "Mystery Key": "https://www.dndbeyond.com/magic-items/27076-mystery-key",
+  "Orb of Direction": "https://www.dndbeyond.com/magic-items/9228911-orb-of-direction",
+  "Orb of Time": "https://www.dndbeyond.com/magic-items/9228913-orb-of-time",
+  "Perfume of Bewitching": "https://www.dndbeyond.com/magic-items/9228919-perfume-of-bewitching",
+  "Pipe of Smoke Monsters": "https://www.dndbeyond.com/magic-items/9228924-pipe-of-smoke-monsters",
+  "Potion of Climbing": "https://www.dndbeyond.com/magic-items/4702-potion-of-climbing",
+  "Potion of Comprehension": "https://www.dndbeyond.com/magic-items/954138-potion-of-comprehension",
+  "Pot of Awakening": "https://www.dndbeyond.com/magic-items/27113-pot-of-awakening",
+  "Prosthetic Limb": "https://www.dndbeyond.com/magic-items/9228941-prosthetic-limb",
+  "Rival Coin": "https://www.dndbeyond.com/magic-items/9228975-rival-coin",
+  "Rope of Mending": "https://www.dndbeyond.com/magic-items/9228990-rope-of-mending",
+  "Ruby of the War Mage": "https://www.dndbeyond.com/magic-items/9228991-ruby-of-the-war-mage",
+  "Spell Scroll (cantrip or level 1 spell)": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+  "Staff of Adornment": "https://www.dndbeyond.com/magic-items/27136-staff-of-adornment",
+  "Staff of Birdcalls": "https://www.dndbeyond.com/magic-items/9229092-staff-of-birdcalls",
+  "Staff of Flowers": "https://www.dndbeyond.com/magic-items/9229095-staff-of-flowers",
+  "Talking Doll": "https://www.dndbeyond.com/magic-items/27140-talking-doll",
+  "Tankard of Sobriety": "https://www.dndbeyond.com/magic-items/27142-tankard-of-sobriety",
+  "Wand of Conducting": "https://www.dndbeyond.com/magic-items/9229183-wand-of-conducting",
+  "Wand of Pyrotechnics": "https://www.dndbeyond.com/magic-items/9229192-wand-of-pyrotechnics",
+  "Amulet of Proof against Detection and Location": "https://www.dndbeyond.com/magic-items/4569-amulet-of-proof-against-detection-and-location",
+  "Baba Yaga's Dancing Broom": "https://www.dndbeyond.com/magic-items/9228354-baba-yagas-dancing-broom",
+  "Bag of Holding": "https://www.dndbeyond.com/magic-items/9228356-bag-of-holding",
+  "Bag of Tricks": "https://www.dndbeyond.com/magic-items/9228357-bag-of-tricks",
+  "Brooch of Shielding": "https://www.dndbeyond.com/magic-items/4596-brooch-of-shielding",
+  "Broom of Flying": "https://www.dndbeyond.com/magic-items/9228372-broom-of-flying",
+  "Cap of Water Breathing": "https://www.dndbeyond.com/magic-items/9228375-cap-of-water-breathing",
+  "Circlet of Blasting": "https://www.dndbeyond.com/magic-items/4603-circlet-of-blasting",
+  "Cloak of Protection": "https://www.dndbeyond.com/magic-items/4607-cloak-of-protection",
+  "Cloak of the Manta Ray": "https://www.dndbeyond.com/magic-items/9228409-cloak-of-the-manta-ray",
+  "Decanter of Endless Water": "https://www.dndbeyond.com/magic-items/9228419-decanter-of-endless-water",
+  "Deck of Illusions": "https://www.dndbeyond.com/magic-items/9228420-deck-of-illusions",
+  "Driftglobe": "https://www.dndbeyond.com/magic-items/9228521-driftglobe",
+  "Dust of Disappearance": "https://www.dndbeyond.com/magic-items/9228522-dust-of-disappearance",
+  "Dust of Dryness": "https://www.dndbeyond.com/magic-items/9228523-dust-of-dryness",
+  "Dust of Sneezing and Choking": "https://www.dndbeyond.com/magic-items/9228524-dust-of-sneezing-and-choking",
+  "Elemental Gem": "https://www.dndbeyond.com/magic-items/9228536-elemental-gem",
+  "Enspelled Staff (cantrip or level 1 spell)": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff",
+  "Eversmoking Bottle": "https://www.dndbeyond.com/magic-items/9228602-eversmoking-bottle",
+  "Eyes of Charming": "https://www.dndbeyond.com/magic-items/9228610-eyes-of-charming",
+  "Eyes of Minute Seeing": "https://www.dndbeyond.com/magic-items/9228611-eyes-of-minute-seeing",
+  "Figurine of Wondrous Power (silver raven)": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+  "Gem of Brightness": "https://www.dndbeyond.com/magic-items/9228652-gem-of-brightness",
+  "Hag Eye": "https://www.dndbeyond.com/magic-items/9228705-hag-eye",
+  "Hat of Disguise": "https://www.dndbeyond.com/magic-items/4651-hat-of-disguise",
+  "Headband of Intellect": "https://www.dndbeyond.com/magic-items/4652-headband-of-intellect",
+  "Helm of Comprehending Languages": "https://www.dndbeyond.com/magic-items/4654-helm-of-comprehending-languages",
+  "Helm of Telepathy": "https://www.dndbeyond.com/magic-items/9228721-helm-of-telepathy",
+  "Immovable Rod": "https://www.dndbeyond.com/magic-items/9228785-immovable-rod",
+  "Lantern of Revealing": "https://www.dndbeyond.com/magic-items/9228811-lantern-of-revealing",
+  "Medallion of Thoughts": "https://www.dndbeyond.com/magic-items/9781866-medallion-of-thoughts",
+  "Mithral Armor": "https://www.dndbeyond.com/magic-items/5381-mithral-armor",
+  "Necklace of Adaptation": "https://www.dndbeyond.com/magic-items/4682-necklace-of-adaptation",
+  "Oil of Slipperiness": "https://www.dndbeyond.com/magic-items/9228909-oil-of-slipperiness",
+  "Pearl of Power": "https://www.dndbeyond.com/magic-items/9228918-pearl-of-power",
+  "Periapt of Health": "https://www.dndbeyond.com/magic-items/9228920-periapt-of-health",
+  "Philter of Love": "https://www.dndbeyond.com/magic-items/9228922-philter-of-love",
+  "Potion of Animal Friendship": "https://www.dndbeyond.com/magic-items/9228933-potion-of-animal-friendship",
+  "Potion of Fire Breath": "https://www.dndbeyond.com/magic-items/5357-potion-of-fire-breath",
+  "Potion of Giant Strength (hill)": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength",
+  "Potion of Growth": "https://www.dndbeyond.com/magic-items/9805016-potion-of-growth",
+  "Potion of Poison": "https://www.dndbeyond.com/magic-items/9228937-potion-of-poison",
+  "Potion of Resistance": "https://www.dndbeyond.com/magic-items/5419-potion-of-resistance",
+  "Potion of Water Breathing": "https://www.dndbeyond.com/magic-items/9228940-potion-of-water-breathing",
+  "Quaal's Feather Token (anchor, fan, or tree)": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token",
+  "Ring of Mind Shielding": "https://www.dndbeyond.com/magic-items/9228967-ring-of-mind-shielding",
+  "Robe of Useful Items": "https://www.dndbeyond.com/magic-items/9228979-robe-of-useful-items",
+  "Rod of the Pact Keeper": "https://www.dndbeyond.com/magic-items/9228987-rod-of-the-pact-keeper",
+  "Rope of Climbing": "https://www.dndbeyond.com/magic-items/9228988-rope-of-climbing",
+  "Saddle of the Cavalier": "https://www.dndbeyond.com/magic-items/5396-saddle-of-the-cavalier",
+  "Sending Stones": "https://www.dndbeyond.com/magic-items/9180147-sending-stones",
+  "Slippers of Spider Climbing": "https://www.dndbeyond.com/magic-items/4755-slippers-of-spider-climbing",
+  "Spell Scroll (level 2 or level 3 spell)": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+  "Staff of the Adder": "https://www.dndbeyond.com/magic-items/9229100-staff-of-the-adder",
+  "Staff of the Python": "https://www.dndbeyond.com/magic-items/9229102-staff-of-the-python",
+  "Wand of Magic Detection": "https://www.dndbeyond.com/magic-items/9229188-wand-of-magic-detection",
+  "Wand of Magic Missiles": "https://www.dndbeyond.com/magic-items/9237129-wand-of-magic-missiles",
+  "Wand of Secrets": "https://www.dndbeyond.com/magic-items/9229193-wand-of-secrets",
+  "Wand of the War Mage, +1": "https://www.dndbeyond.com/magic-items/4798-wand-of-the-war-mage-1",
+  "Wand of Web": "https://www.dndbeyond.com/magic-items/9229194-wand-of-web",
+  "Wind Fan": "https://www.dndbeyond.com/magic-items/11951520-wind-fan",
+  "Winged Boots": "https://www.dndbeyond.com/magic-items/9229203-winged-boots",
+  "Bag of Beans": "https://www.dndbeyond.com/magic-items/9228355-bag-of-beans",
+  "Bead of Force": "https://www.dndbeyond.com/magic-items/9180132-bead-of-force",
+  "Bowl of Commanding Water Elementals": "https://www.dndbeyond.com/magic-items/9228366-bowl-of-commanding-water-elementals",
+  "Bracers of Defense": "https://www.dndbeyond.com/magic-items/4594-bracers-of-defense",
+  "Brazier of Commanding Fire Elementals": "https://www.dndbeyond.com/magic-items/9228367-brazier-of-commanding-fire-elementals",
+  "Cape of the Mountebank": "https://www.dndbeyond.com/magic-items/9228376-cape-of-the-mountebank",
+  "Censer of Controlling Air Elementals": "https://www.dndbeyond.com/magic-items/9228396-censer-of-controlling-air-elementals",
+  "Chime of Opening": "https://www.dndbeyond.com/magic-items/9228405-chime-of-opening",
+  "Cloak of Displacement": "https://www.dndbeyond.com/magic-items/9228407-cloak-of-displacement",
+  "Cloak of the Bat": "https://www.dndbeyond.com/magic-items/4608-cloak-of-the-bat",
+  "Cube of Force": "https://www.dndbeyond.com/magic-items/9228411-cube-of-force",
+  "Cube of Summoning": "https://www.dndbeyond.com/magic-items/9228412-cube-of-summoning",
+  "Daern's Instant Fortress": "https://www.dndbeyond.com/magic-items/9228414-daerns-instant-fortress",
+  "Enspelled Staff (level 2 or 3 spell)": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff",
+  "Figurine of Wondrous Power (bronze griffon, ebony fly, golden lions, ivory goats, marble elephant, onyx dog, or serpentine owl)": "https://www.dndbeyond.com/magic-items/9228621-figurine-of-wondrous-power",
+  "Folding Boat": "https://www.dndbeyond.com/magic-items/9228649-folding-boat",
+  "Gem of Seeing": "https://www.dndbeyond.com/magic-items/9228653-gem-of-seeing",
+  "Helm of Teleportation": "https://www.dndbeyond.com/magic-items/4656-helm-of-teleportation",
+  "Heward's Handy Haversack": "https://www.dndbeyond.com/magic-items/9228722-hewards-handy-haversack",
+  "Horseshoes of Speed": "https://www.dndbeyond.com/magic-items/9228783-horseshoes-of-speed",
+  "Ioun Stone (reserve)": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+  "Iron Bands of Bilarro": "https://www.dndbeyond.com/magic-items/9228805-iron-bands-of-bilarro",
+  "Mantle of Spell Resistance": "https://www.dndbeyond.com/magic-items/4673-mantle-of-spell-resistance",
+  "Necklace of Fireballs": "https://www.dndbeyond.com/magic-items/9228861-necklace-of-fireballs",
+  "Oil of Etherealness": "https://www.dndbeyond.com/magic-items/4687-oil-of-etherealness",
+  "Portable Hole": "https://www.dndbeyond.com/magic-items/9228932-portable-hole",
+  "Potion of Clairvoyance": "https://www.dndbeyond.com/magic-items/4701-potion-of-clairvoyance",
+  "Potion of Diminution": "https://www.dndbeyond.com/magic-items/4703-potion-of-diminution",
+  "Potion of Gaseous Form": "https://www.dndbeyond.com/magic-items/4705-potion-of-gaseous-form",
+  "Potion of Giant Strength (fire)": "https://www.dndbeyond.com/magic-items/5130-potion-of-fire-giant-strength",
+  "Potion of Giant Strength (frost or stone)": "https://www.dndbeyond.com/magic-items/5417-potion-of-giant-strength",
+  "Potion of Heroism": "https://www.dndbeyond.com/magic-items/4709-potion-of-heroism",
+  "Potion of Invisibility": "https://www.dndbeyond.com/magic-items/9228935-potion-of-invisibility",
+  "Potion of Invulnerability": "https://www.dndbeyond.com/magic-items/5358-potion-of-invulnerability",
+  "Potion of Mind Reading": "https://www.dndbeyond.com/magic-items/9228936-potion-of-mind-reading",
+  "Quaal's Feather Token (bird, swan boat, or whip)": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token",
+  "Ring of Feather Falling": "https://www.dndbeyond.com/magic-items/4721-ring-of-feather-falling",
+  "Ring of Spell Storing": "https://www.dndbeyond.com/magic-items/4730-ring-of-spell-storing",
+  "Ring of X-ray Vision": "https://www.dndbeyond.com/magic-items/9228974-ring-of-x-ray-vision",
+  "Robe of Eyes": "https://www.dndbeyond.com/magic-items/9228976-robe-of-eyes",
+  "Rod of Rulership": "https://www.dndbeyond.com/magic-items/9228982-rod-of-rulership",
+  "Rod of the Pact Keeper, +2": "https://www.dndbeyond.com/magic-items/9228985-rod-of-the-pact-keeper-2",
+  "Scroll of Protection": "https://www.dndbeyond.com/magic-items/9229016-scroll-of-protection",
+  "Spell Scroll (level 4 or level 5 spell)": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+  "Staff of Charming": "https://www.dndbeyond.com/magic-items/9229093-staff-of-charming",
+  "Staff of Swarming Insects": "https://www.dndbeyond.com/magic-items/9229099-staff-of-swarming-insects",
+  "Staff of Withering": "https://www.dndbeyond.com/magic-items/4771-staff-of-withering",
+  "Stone of Controlling Earth Elementals": "https://www.dndbeyond.com/magic-items/9229105-stone-of-controlling-earth-elementals",
+  "Wand of Binding": "https://www.dndbeyond.com/magic-items/9229182-wand-of-binding",
+  "Wand of Fear": "https://www.dndbeyond.com/magic-items/9229185-wand-of-fear",
+  "Wand of Fireballs": "https://www.dndbeyond.com/magic-items/9229186-wand-of-fireballs",
+  "Wand of Lightning Bolts": "https://www.dndbeyond.com/magic-items/9229187-wand-of-lightning-bolts",
+  "Wand of the War Mage, +2": "https://www.dndbeyond.com/magic-items/5218-wand-of-the-war-mage-2",
+  "Wand of Wonder": "https://www.dndbeyond.com/magic-items/9229195-wand-of-wonder",
+  "Wings of Flying": "https://www.dndbeyond.com/magic-items/9229204-wings-of-flying",
+  "Amulet of the Planes": "https://www.dndbeyond.com/magic-items/9228345-amulet-of-the-planes",
+  "Bag of Devouring": "https://www.dndbeyond.com/magic-items/4580-bag-of-devouring",
+  "Carpet of Flying": "https://www.dndbeyond.com/magic-items/9228381-carpet-of-flying",
+  "Cauldron of Rebirth": "https://www.dndbeyond.com/magic-items/9228395-cauldron-of-rebirth",
+  "Cloak of Arachnida": "https://www.dndbeyond.com/magic-items/4604-cloak-of-arachnida",
+  "Crystal Ball": "https://www.dndbeyond.com/magic-items/4610-crystal-ball",
+  "Dancing Sword": "https://www.dndbeyond.com/magic-items/5383-dancing-sword",
+  "Efreeti Bottle": "https://www.dndbeyond.com/magic-items/9228528-efreeti-bottle",
+  "Enspelled Staff (level 4 or 5 spell)": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff",
+  "Figurine of Wondrous Power (obsidian steed)": "https://www.dndbeyond.com/magic-items/9228617-figurine-of-wondrous-power-obsidian-steed",
+  "Hat of Many Spells": "https://www.dndbeyond.com/magic-items/9058998-hat-of-many-spells",
+  "Helm of Brilliance": "https://www.dndbeyond.com/magic-items/9228720-helm-of-brilliance",
+  "Horseshoes of a Zephyr": "https://www.dndbeyond.com/magic-items/9228782-horseshoes-of-a-zephyr",
+  "Ioun Stone (absorption, fortitude, intellect, or leadership)": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone",
+  "Manual of Golems (clay, flesh, iron, or stone)": "https://www.dndbeyond.com/magic-items/5416-manual-of-golems",
+  "Mirror of Life Trapping": "https://www.dndbeyond.com/magic-items/9228851-mirror-of-life-trapping",
+  "Nolzur's Marvelous Pigments": "https://www.dndbeyond.com/magic-items/9228905-nolzurs-marvelous-pigments",
+  "Oil of Sharpness": "https://www.dndbeyond.com/magic-items/9228908-oil-of-sharpness",
+  "Potion of Flying": "https://www.dndbeyond.com/magic-items/4704-potion-of-flying",
+  "Potion of Giant Strength (cloud)": "https://www.dndbeyond.com/magic-items/5131-potion-of-cloud-giant-strength",
+  "Potion of Greater Invisibility": "https://www.dndbeyond.com/magic-items/9228934-potion-of-greater-invisibility",
+  "Potion of Longevity": "https://www.dndbeyond.com/magic-items/5359-potion-of-longevity",
+  "Potion of Speed": "https://www.dndbeyond.com/magic-items/9228939-potion-of-speed",
+  "Potion of Vitality": "https://www.dndbeyond.com/magic-items/5360-potion-of-vitality",
+  "Ring of Regeneration": "https://www.dndbeyond.com/magic-items/4727-ring-of-regeneration",
+  "Ring of Shooting Stars": "https://www.dndbeyond.com/magic-items/9228968-ring-of-shooting-stars",
+  "Ring of Telekinesis": "https://www.dndbeyond.com/magic-items/9228970-ring-of-telekinesis",
+  "Robe of Scintillating Colors": "https://www.dndbeyond.com/magic-items/9228977-robe-of-scintillating-colors",
+  "Robe of Stars": "https://www.dndbeyond.com/magic-items/9228978-robe-of-stars",
+  "Rod of Absorption": "https://www.dndbeyond.com/magic-items/4744-rod-of-absorption",
+  "Rod of Security": "https://www.dndbeyond.com/magic-items/9228983-rod-of-security",
+  "Rod of the Pact Keeper, +3": "https://www.dndbeyond.com/magic-items/9228986-rod-of-the-pact-keeper-3",
+  "Spell Scroll (level 6, level 7, or level 8 spell)": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+  "Staff of Fire": "https://www.dndbeyond.com/magic-items/9229094-staff-of-fire",
+  "Staff of Frost": "https://www.dndbeyond.com/magic-items/9229096-staff-of-frost",
+  "Staff of Power": "https://www.dndbeyond.com/magic-items/9229098-staff-of-power",
+  "Staff of Thunder and Lightning": "https://www.dndbeyond.com/magic-items/9229104-staff-of-thunder-and-lightning",
+  "Tome of Clear Thought": "https://www.dndbeyond.com/magic-items/4781-tome-of-clear-thought",
+  "Wand of Polymorph": "https://www.dndbeyond.com/magic-items/9229191-wand-of-polymorph",
+  "Wand of the War Mage, +3": "https://www.dndbeyond.com/magic-items/5219-wand-of-the-war-mage-3",
+  "Apparatus of Kwalish": "https://www.dndbeyond.com/magic-items/9228348-apparatus-of-kwalish",
+  "Cloak of Invisibility": "https://www.dndbeyond.com/magic-items/9059006-cloak-of-invisibility",
+  "Crystal Ball of Mind Reading": "https://www.dndbeyond.com/magic-items/4862-crystal-ball-of-mind-reading",
+  "Crystal Ball of Telepathy": "https://www.dndbeyond.com/magic-items/4863-crystal-ball-of-telepathy",
+  "Crystal Ball of True Seeing": "https://www.dndbeyond.com/magic-items/4864-crystal-ball-of-true-seeing",
+  "Cubic Gate": "https://www.dndbeyond.com/magic-items/9228413-cubic-gate",
+  "Deck of Many Things": "https://www.dndbeyond.com/magic-items/9228421-deck-of-many-things",
+  "Enspelled Staff (level 6, 7, or 8 spell)": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff",
+  "Ioun Stone (greater absorption, mastery, or regeneration)": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone",
+  "Iron Flask": "https://www.dndbeyond.com/magic-items/9228806-iron-flask",
+  "Potion of Storm Giant Strength (storm)": "https://www.dndbeyond.com/magic-items/5132-potion-of-storm-giant-strength",
+  "Ring of Djinni Summoning": "https://www.dndbeyond.com/magic-items/9228959-ring-of-djinni-summoning",
+  "Ring of Elemental Command (air, earth, fire, or water)": "https://www.dndbeyond.com/magic-items/9228964-ring-of-elemental-command",
+  "Ring of Invisibility": "https://www.dndbeyond.com/magic-items/9228965-ring-of-invisibility",
+  "Ring of Spell Turning": "https://www.dndbeyond.com/magic-items/9228969-ring-of-spell-turning",
+  "Ring of Three Wishes": "https://www.dndbeyond.com/magic-items/4735-ring-of-three-wishes",
+  "Robe of the Archmagi": "https://www.dndbeyond.com/magic-items/4742-robe-of-the-archmagi",
+  "Scroll of Titan Summoning": "https://www.dndbeyond.com/magic-items/9229017-scroll-of-titan-summoning",
+  "Sovereign Glue": "https://www.dndbeyond.com/magic-items/9229074-sovereign-glue",
+  "Spell Scroll (level 9 spell)": "https://www.dndbeyond.com/magic-items/9229084-spell-scroll-level-9",
+  "Sphere of Annihilation": "https://www.dndbeyond.com/magic-items/9229086-sphere-of-annihilation",
+  "Staff of the Magi": "https://www.dndbeyond.com/magic-items/9229101-staff-of-the-magi",
+  "Talisman of the Sphere": "https://www.dndbeyond.com/magic-items/9229124-talisman-of-the-sphere",
+  "Tome of the Stilled Tongue": "https://www.dndbeyond.com/magic-items/5409-tome-of-the-stilled-tongue",
+  "Universal Solvent": "https://www.dndbeyond.com/magic-items/9229129-universal-solvent",
+  "Well of Many Worlds": "https://www.dndbeyond.com/magic-items/9229200-well-of-many-worlds",
+  "Armor of Gleaming": "https://www.dndbeyond.com/magic-items/9228349-armor-of-gleaming",
+  "Cast-Off Armor": "https://www.dndbeyond.com/magic-items/9228382-cast-off-armor",
+  "Dread Helm": "https://www.dndbeyond.com/magic-items/27045-dread-helm",
+  "Moon-Touched Sword": "https://www.dndbeyond.com/magic-items/36822-moon-touched-sword",
+  "Shield of Expression": "https://www.dndbeyond.com/magic-items/27116-shield-of-expression",
+  "Silvered Weapon": "https://www.dndbeyond.com/magic-items/9229070-silvered-weapon",
+  "Smoldering Armor": "https://www.dndbeyond.com/magic-items/36837-smoldering-armor",
+  "Sylvan Talon": "https://www.dndbeyond.com/magic-items/9229122-sylvan-talon",
+  "Veteran's Cane": "https://www.dndbeyond.com/magic-items/9308690-veterans-cane",
+  "Walloping Ammunition": "https://www.dndbeyond.com/magic-items/36839-walloping-ammunition",
+  "Adamantine Armor": "https://www.dndbeyond.com/magic-items/5370-adamantine-armor",
+  "Adamantine Weapon": "https://www.dndbeyond.com/magic-items/9228341-adamantine-weapon",
+  "Ammunition, +1": "https://www.dndbeyond.com/magic-items/5407-ammunition-1",
+  "Bracers of Archery": "https://www.dndbeyond.com/magic-items/4593-bracers-of-archery",
+  "Enspelled Armor (cantrip or level 1 spell)": "https://www.dndbeyond.com/magic-items/9228541-enspelled-armor",
+  "Enspelled Weapon (cantrip or level 1 spell)": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon",
+  "Gauntlets of Ogre Power": "https://www.dndbeyond.com/magic-items/4641-gauntlets-of-ogre-power",
+  "Javelin of Lightning": "https://www.dndbeyond.com/magic-items/9228807-javelin-of-lightning",
+  "Mariner's Armor": "https://www.dndbeyond.com/magic-items/9228837-mariners-armor",
+  "Potion of Pugilism": "https://www.dndbeyond.com/magic-items/9228938-potion-of-pugilism",
+  "Quiver of Ehlonna": "https://www.dndbeyond.com/magic-items/5367-quiver-of-ehlonna",
+  "Sentinel Shield": "https://www.dndbeyond.com/magic-items/5403-sentinel-shield",
+  "Shield, +1": "https://www.dndbeyond.com/magic-items/4753-shield-1",
+  "Sword of Vengeance": "https://www.dndbeyond.com/magic-items/5505-sword-of-vengeance",
+  "Trident of Fish Command": "https://www.dndbeyond.com/magic-items/4784-trident-of-fish-command",
+  "Weapon, +1": "https://www.dndbeyond.com/magic-items/5400-weapon-1",
+  "Weapon of Warning": "https://www.dndbeyond.com/magic-items/9229199-weapon-of-warning",
+  "Wraps of Unarmed Power, +1": "https://www.dndbeyond.com/magic-items/9229205-wraps-of-unarmed-power-1",
+  "Ammunition, +2": "https://www.dndbeyond.com/magic-items/5410-ammunition-2",
+  "Armor, +1": "https://www.dndbeyond.com/magic-items/5377-armor-1",
+  "Armor of Resistance": "https://www.dndbeyond.com/magic-items/5371-armor-of-resistance",
+  "Armor of Vulnerability": "https://www.dndbeyond.com/magic-items/5376-armor-of-vulnerability",
+  "Arrow-Catching Shield": "https://www.dndbeyond.com/magic-items/4577-arrow-catching-shield",
+  "Belt of Giant Strength (hill)": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength",
+  "Berserker Axe": "https://www.dndbeyond.com/magic-items/5382-berserker-axe",
+  "Dagger of Venom": "https://www.dndbeyond.com/magic-items/9228415-dagger-of-venom",
+  "Dragon Slayer": "https://www.dndbeyond.com/magic-items/9228520-dragon-slayer",
+  "Elven Chain": "https://www.dndbeyond.com/magic-items/9228539-elven-chain",
+  "Enspelled Armor (level 2 or 3 spell)": "https://www.dndbeyond.com/magic-items/9228541-enspelled-armor",
+  "Enspelled Weapon (level 2 or 3 spell)": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon",
+  "Flame Tongue": "https://www.dndbeyond.com/magic-items/9228647-flame-tongue",
+  "Giant Slayer": "https://www.dndbeyond.com/magic-items/5388-giant-slayer",
+  "Horn of Blasting": "https://www.dndbeyond.com/magic-items/9228775-horn-of-blasting",
+  "Horn of Valhalla (brass or silver)": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla",
+  "Ioun Stone (protection)": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone",
+  "Mace of Disruption": "https://www.dndbeyond.com/magic-items/4670-mace-of-disruption",
+  "Mace of Smiting": "https://www.dndbeyond.com/magic-items/4671-mace-of-smiting",
+  "Mace of Terror": "https://www.dndbeyond.com/magic-items/9228835-mace-of-terror",
+  "Ring of Protection": "https://www.dndbeyond.com/magic-items/4726-ring-of-protection",
+  "Ring of the Ram": "https://www.dndbeyond.com/magic-items/9228971-ring-of-the-ram",
+  "Shield, +2": "https://www.dndbeyond.com/magic-items/5157-shield-2",
+  "Shield of Missile Attraction": "https://www.dndbeyond.com/magic-items/4754-shield-of-missile-attraction",
+  "Sun Blade": "https://www.dndbeyond.com/magic-items/9229110-sun-blade",
+  "Sword of Life Stealing": "https://www.dndbeyond.com/magic-items/9229113-sword-of-life-stealing",
+  "Sword of Wounding": "https://www.dndbeyond.com/magic-items/9229115-sword-of-wounding",
+  "Tentacle Rod": "https://www.dndbeyond.com/magic-items/9229127-tentacle-rod",
+  "Vicious Weapon": "https://www.dndbeyond.com/magic-items/9229175-vicious-weapon",
+  "Weapon, +2": "https://www.dndbeyond.com/magic-items/5401-weapon-2",
+  "Wraps of Unarmed Power, +2": "https://www.dndbeyond.com/magic-items/9229206-wraps-of-unarmed-power-2",
+  "Ammunition, +3": "https://www.dndbeyond.com/magic-items/5411-ammunition-3",
+  "Ammunition of Slaying": "https://www.dndbeyond.com/magic-items/9228344-ammunition-of-slaying",
+  "Animated Shield": "https://www.dndbeyond.com/magic-items/4571-animated-shield",
+  "Armor, +2": "https://www.dndbeyond.com/magic-items/5378-armor-2",
+  "Belt of Giant Strength (fire)": "https://www.dndbeyond.com/magic-items/4828-belt-of-fire-giant-strength",
+  "Belt of Giant Strength (frost or stone)": "https://www.dndbeyond.com/magic-items/5372-belt-of-giant-strength",
+  "Demon Armor": "https://www.dndbeyond.com/magic-items/9228451-demon-armor",
+  "Dragon Scale Mail": "https://www.dndbeyond.com/magic-items/9228477-dragon-scale-mail",
+  "Dwarven Plate": "https://www.dndbeyond.com/magic-items/9228527-dwarven-plate",
+  "Dwarven Thrower": "https://www.dndbeyond.com/magic-items/4627-dwarven-thrower",
+  "Energy Bow": "https://www.dndbeyond.com/magic-items/9058960-energy-bow",
+  "Enspelled Armor (level 4 or 5 spell)": "https://www.dndbeyond.com/magic-items/9228541-enspelled-armor",
+  "Enspelled Weapon (level 4 or 5 spell)": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon",
+  "Executioner's Axe": "https://www.dndbeyond.com/magic-items/9228603-executioners-axe",
+  "Frost Brand": "https://www.dndbeyond.com/magic-items/9228651-frost-brand",
+  "Horn of Valhalla (bronze)": "https://www.dndbeyond.com/magic-items/9228778-horn-of-valhalla-bronze",
+  "Ioun Stone (strength)": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone",
+  "Lute of Thunderous Thumping": "https://www.dndbeyond.com/magic-items/9228833-lute-of-thunderous-thumping",
+  "Manual of Gainful Exercise": "https://www.dndbeyond.com/magic-items/4675-manual-of-gainful-exercise",
+  "Nine Lives Stealer": "https://www.dndbeyond.com/magic-items/5394-nine-lives-stealer",
+  "Oathbow": "https://www.dndbeyond.com/magic-items/9228907-oathbow",
+  "Quarterstaff of the Acrobat": "https://www.dndbeyond.com/magic-items/9058897-quarterstaff-of-the-acrobat",
+  "Scimitar of Speed": "https://www.dndbeyond.com/magic-items/4752-scimitar-of-speed",
+  "Shield, +3": "https://www.dndbeyond.com/magic-items/5158-shield-3",
+  "Shield of the Cavalier": "https://www.dndbeyond.com/magic-items/9058943-shield-of-the-cavalier",
+  "Spellguard Shield": "https://www.dndbeyond.com/magic-items/4757-spellguard-shield",
+  "Sword of Sharpness": "https://www.dndbeyond.com/magic-items/9229114-sword-of-sharpness",
+  "Thunderous Greatclub": "https://www.dndbeyond.com/magic-items/9058872-thunderous-greatclub",
+  "Weapon, +3": "https://www.dndbeyond.com/magic-items/5404-weapon-3",
+  "Wraps of Unarmed Power, +3": "https://www.dndbeyond.com/magic-items/9229207-wraps-of-unarmed-power-3",
+  "Armor, +3": "https://www.dndbeyond.com/magic-items/5379-armor-3",
+  "Armor of Invulnerability": "https://www.dndbeyond.com/magic-items/9228350-armor-of-invulnerability",
+  "Belt of Giant Strength (cloud)": "https://www.dndbeyond.com/magic-items/4829-belt-of-cloud-giant-strength",
+  "Belt of Giant Strength (storm)": "https://www.dndbeyond.com/magic-items/4830-belt-of-storm-giant-strength",
+  "Defender": "https://www.dndbeyond.com/magic-items/9228450-defender",
+  "Efreeti Chain": "https://www.dndbeyond.com/magic-items/9228530-efreeti-chain",
+  "Enspelled Armor (level 6, 7, or 8 spell)": "https://www.dndbeyond.com/magic-items/9228541-enspelled-armor",
+  "Enspelled Weapon (level 6, 7, or 8 spell)": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon",
+  "Hammer of Thunderbolts": "https://www.dndbeyond.com/magic-items/9228714-hammer-of-thunderbolts",
+  "Holy Avenger": "https://www.dndbeyond.com/magic-items/9228774-holy-avenger",
+  "Horn of Valhalla (iron)": "https://www.dndbeyond.com/magic-items/9228779-horn-of-valhalla-iron",
+  "Luck Blade": "https://www.dndbeyond.com/magic-items/9228832-luck-blade",
+  "Moonblade": "https://www.dndbeyond.com/magic-items/9228858-moonblade",
+  "Plate Armor of Etherealness": "https://www.dndbeyond.com/magic-items/9228928-plate-armor-of-etherealness",
+  "Potion of Giant Strength (storm)": "https://www.dndbeyond.com/magic-items/5132-potion-of-storm-giant-strength",
+  "Rod of Lordly Might": "https://www.dndbeyond.com/magic-items/9228981-rod-of-lordly-might",
+  "Sword of Answering": "https://www.dndbeyond.com/magic-items/9229111-sword-of-answering",
+  "Vorpal Sword": "https://www.dndbeyond.com/magic-items/9229181-vorpal-sword",
+  "Boots of False Tracks": "https://www.dndbeyond.com/magic-items/27025-boots-of-false-tracks",
+  "Charlatan's Die": "https://www.dndbeyond.com/magic-items/27039-charlatans-die",
+  "Clockwork Amulet": "https://www.dndbeyond.com/magic-items/27042-clockwork-amulet",
+  "Ear Horn of Hearing": "https://www.dndbeyond.com/magic-items/27046-ear-horn-of-hearing",
+  "Pole of Angling": "https://www.dndbeyond.com/magic-items/9228930-pole-of-angling",
+  "Pole of Collapsing": "https://www.dndbeyond.com/magic-items/9228931-pole-of-collapsing",
+  "Potion of Healing": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing",
+  "Alchemy Jug": "https://www.dndbeyond.com/magic-items/9228343-alchemy-jug",
+  "Boots of Elvenkind": "https://www.dndbeyond.com/magic-items/4587-boots-of-elvenkind",
+  "Boots of Striding and Springing": "https://www.dndbeyond.com/magic-items/9228365-boots-of-striding-and-springing",
+  "Boots of the Winterlands": "https://www.dndbeyond.com/magic-items/4591-boots-of-the-winterlands",
+  "Cloak of Elvenkind": "https://www.dndbeyond.com/magic-items/9228408-cloak-of-elvenkind",
+  "Eyes of the Eagle": "https://www.dndbeyond.com/magic-items/9276755-eyes-of-the-eagle",
+  "Gloves of Missile Snaring": "https://www.dndbeyond.com/magic-items/9228697-gloves-of-missile-snaring",
+  "Gloves of Swimming and Climbing": "https://www.dndbeyond.com/magic-items/4647-gloves-of-swimming-and-climbing",
+  "Gloves of Thievery": "https://www.dndbeyond.com/magic-items/5352-gloves-of-thievery",
+  "Goggles of Night": "https://www.dndbeyond.com/magic-items/4648-goggles-of-night",
+  "Instrument of the Bards (Doss lute, Fochlucan bandore, or Mac-Fuirmidh cittern)": "https://www.dndbeyond.com/magic-items/9228788-instrument-of-the-bards",
+  "Nature's Mantle": "https://www.dndbeyond.com/magic-items/2405507-natures-mantle",
+  "Pipes of Haunting": "https://www.dndbeyond.com/magic-items/9228925-pipes-of-haunting",
+  "Pipes of the Sewers": "https://www.dndbeyond.com/magic-items/9228926-pipes-of-the-sewers",
+  "Potion of Healing (greater)": "https://www.dndbeyond.com/magic-items/5133-potion-of-healing-greater",
+  "Ring of Jumping": "https://www.dndbeyond.com/magic-items/9228966-ring-of-jumping",
+  "Ring of Swimming": "https://www.dndbeyond.com/magic-items/4732-ring-of-swimming",
+  "Ring of Warmth": "https://www.dndbeyond.com/magic-items/9228972-ring-of-warmth",
+  "Stone of Good Luck": "https://www.dndbeyond.com/magic-items/4773-stone-of-good-luck-luckstone",
+  "Belt of Dwarvenkind": "https://www.dndbeyond.com/magic-items/4584-belt-of-dwarvenkind",
+  "Boots of Levitation": "https://www.dndbeyond.com/magic-items/4588-boots-of-levitation",
+  "Boots of Speed": "https://www.dndbeyond.com/magic-items/4589-boots-of-speed",
+  "Dimensional Shackles": "https://www.dndbeyond.com/magic-items/9228465-dimensional-shackles",
+  "Glamoured Studded Leather": "https://www.dndbeyond.com/magic-items/4645-glamoured-studded-leather",
+  "Instrument of the Bards (Canaith mandolin or Cli lyre)": "https://www.dndbeyond.com/magic-items/9228788-instrument-of-the-bards",
+  "Ioun Stone (awareness)": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone",
+  "Potion of Healing (superior)": "https://www.dndbeyond.com/magic-items/5134-potion-of-healing-superior",
+  "Ring of Evasion": "https://www.dndbeyond.com/magic-items/4720-ring-of-evasion",
+  "Ring of Free Action": "https://www.dndbeyond.com/magic-items/4722-ring-of-free-action",
+  "Rope of Entanglement": "https://www.dndbeyond.com/magic-items/9228989-rope-of-entanglement",
+  "Staff of Healing": "https://www.dndbeyond.com/magic-items/9229097-staff-of-healing",
+  "Wand of Enemy Detection": "https://www.dndbeyond.com/magic-items/9229184-wand-of-enemy-detection",
+  "Instrument of the Bards (Anstruth harp)": "https://www.dndbeyond.com/magic-items/9228346-anstruth-harp",
+  "Ioun Stone (agility)": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone",
+  "Manual of Quickness of Action": "https://www.dndbeyond.com/magic-items/4677-manual-of-quickness-of-action",
+  "Potion of Healing (supreme)": "https://www.dndbeyond.com/magic-items/5135-potion-of-healing-supreme",
+  "Tome of Leadership and Influence": "https://www.dndbeyond.com/magic-items/4782-tome-of-leadership-and-influence",
+  "Instrument of the Bards (Ollamh harp)": "https://www.dndbeyond.com/magic-items/9228788-instrument-of-the-bards",
+  "Keoghtom's Ointment": "https://www.dndbeyond.com/magic-items/9228809-keoghtoms-ointment",
+  "Periapt of Wound Closure": "https://www.dndbeyond.com/magic-items/9228921-periapt-of-wound-closure",
+  "Ring of Water Walking": "https://www.dndbeyond.com/magic-items/9228973-ring-of-water-walking",
+  "Amulet of Health": "https://www.dndbeyond.com/magic-items/4568-amulet-of-health",
+  "Elixir of Health": "https://www.dndbeyond.com/magic-items/5351-elixir-of-health",
+  "Ioun Stone (reserve or sustenance)": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone",
+  "Necklace of Prayer Beads": "https://www.dndbeyond.com/magic-items/9228862-necklace-of-prayer-beads",
+  "Periapt of Proof against Poison": "https://www.dndbeyond.com/magic-items/9276658-periapt-of-proof-against-poison",
+  "Ring of Animal Influence": "https://www.dndbeyond.com/magic-items/9228958-ring-of-animal-influence",
+  "Ring of Resistance": "https://www.dndbeyond.com/magic-items/9341408-ring-of-resistance",
+  "Staff of the Woodlands": "https://www.dndbeyond.com/magic-items/9229103-staff-of-the-woodlands",
+  "Wand of Paralysis": "https://www.dndbeyond.com/magic-items/9229190-wand-of-paralysis",
+  "Candle of Invocation": "https://www.dndbeyond.com/magic-items/9228374-candle-of-invocation",
+  "Ioun Stone (insight)": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone",
+  "Manual of Bodily Health": "https://www.dndbeyond.com/magic-items/4674-manual-of-bodily-health",
+  "Rod of Alertness": "https://www.dndbeyond.com/magic-items/9228980-rod-of-alertness",
+  "Spirit Board": "https://www.dndbeyond.com/magic-items/9229087-spirit-board",
+  "Staff of Striking": "https://www.dndbeyond.com/magic-items/4765-staff-of-striking",
+  "Tome of Understanding": "https://www.dndbeyond.com/magic-items/4783-tome-of-understanding",
+  "Rod of Resurrection": "https://www.dndbeyond.com/magic-items/10609326-rod-of-resurrection",
+  "Scarab of Protection": "https://www.dndbeyond.com/magic-items/9228997-scarab-of-protection",
+  "Talisman of Pure Good": "https://www.dndbeyond.com/magic-items/9229123-talisman-of-pure-good",
+  "Talisman of Ultimate Evil": "https://www.dndbeyond.com/magic-items/9229125-talisman-of-ultimate-evil",
+  "Apparatus of the Crab": "https://www.dndbeyond.com/magic-items/9228348-apparatus-of-kwalish",
+  "Dragon Orb": "https://www.dndbeyond.com/magic-items/9228912-orb-of-dragonkind",
+  "Efficient Quiver": "https://www.dndbeyond.com/magic-items/5367-quiver-of-ehlonna",
+  "Iron Bands": "https://www.dndbeyond.com/magic-items/9228805-iron-bands-of-bilarro",
+  "Mysterious Deck": "https://www.dndbeyond.com/magic-items/9228421-deck-of-many-things"
+ },
+ "tables": {
+  "arcana": [
+   {
+    "rarity": "common",
+    "name": "Bead of Nourishment",
+    "link": "https://www.dndbeyond.com/magic-items/27022-bead-of-nourishment"
+   },
+   {
+    "rarity": "common",
+    "name": "Bead of Refreshment",
+    "link": "https://www.dndbeyond.com/magic-items/27023-bead-of-refreshment"
+   },
+   {
+    "rarity": "common",
+    "name": "Candle of the Deep",
+    "link": "https://www.dndbeyond.com/magic-items/27026-candle-of-the-deep"
+   },
+   {
+    "rarity": "common",
+    "name": "Cloak of Billowing",
+    "link": "https://www.dndbeyond.com/magic-items/27040-cloak-of-billowing"
+   },
+   {
+    "rarity": "common",
+    "name": "Cloak of Many Fashions",
+    "link": "https://www.dndbeyond.com/magic-items/27041-cloak-of-many-fashions"
+   },
+   {
+    "rarity": "common",
+    "name": "Clothes of Mending",
+    "link": "https://www.dndbeyond.com/magic-items/27043-clothes-of-mending"
+   },
+   {
+    "rarity": "common",
+    "name": "Dark Shard Amulet",
+    "link": "https://www.dndbeyond.com/magic-items/9228417-dark-shard-amulet"
+   },
+   {
+    "rarity": "common",
+    "name": "Enduring Spellbook",
+    "link": "https://www.dndbeyond.com/magic-items/27047-enduring-spellbook"
+   },
+   {
+    "rarity": "common",
+    "name": "Ersatz Eye",
+    "link": "https://www.dndbeyond.com/magic-items/9228601-ersatz-eye"
+   },
+   {
+    "rarity": "common",
+    "name": "Hat of Vermin",
+    "link": "https://www.dndbeyond.com/magic-items/27049-hat-of-vermin"
+   },
+   {
+    "rarity": "common",
+    "name": "Hat of Wizardry",
+    "link": "https://www.dndbeyond.com/magic-items/9228718-hat-of-wizardry"
+   },
+   {
+    "rarity": "common",
+    "name": "Heward's Handy Spice Pouch",
+    "link": "https://www.dndbeyond.com/magic-items/9228723-hewards-handy-spice-pouch"
+   },
+   {
+    "rarity": "common",
+    "name": "Horn of Silent Alarm",
+    "link": "https://www.dndbeyond.com/magic-items/9228776-horn-of-silent-alarm"
+   },
+   {
+    "rarity": "common",
+    "name": "Instrument of Illusions",
+    "link": "https://www.dndbeyond.com/magic-items/9228786-instrument-of-illusions"
+   },
+   {
+    "rarity": "common",
+    "name": "Instrument of Scribing",
+    "link": "https://www.dndbeyond.com/magic-items/9228787-instrument-of-scribing"
+   },
+   {
+    "rarity": "common",
+    "name": "Lock of Trickery",
+    "link": "https://www.dndbeyond.com/magic-items/27068-lock-of-trickery"
+   },
+   {
+    "rarity": "common",
+    "name": "Mystery Key",
+    "link": "https://www.dndbeyond.com/magic-items/27076-mystery-key"
+   },
+   {
+    "rarity": "common",
+    "name": "Orb of Direction",
+    "link": "https://www.dndbeyond.com/magic-items/9228911-orb-of-direction"
+   },
+   {
+    "rarity": "common",
+    "name": "Orb of Time",
+    "link": "https://www.dndbeyond.com/magic-items/9228913-orb-of-time"
+   },
+   {
+    "rarity": "common",
+    "name": "Perfume of Bewitching",
+    "link": "https://www.dndbeyond.com/magic-items/9228919-perfume-of-bewitching"
+   },
+   {
+    "rarity": "common",
+    "name": "Pipe of Smoke Monsters",
+    "link": "https://www.dndbeyond.com/magic-items/9228924-pipe-of-smoke-monsters"
+   },
+   {
+    "rarity": "common",
+    "name": "Potion of Climbing",
+    "link": "https://www.dndbeyond.com/magic-items/4702-potion-of-climbing"
+   },
+   {
+    "rarity": "common",
+    "name": "Potion of Comprehension",
+    "link": "https://www.dndbeyond.com/magic-items/954138-potion-of-comprehension"
+   },
+   {
+    "rarity": "common",
+    "name": "Pot of Awakening",
+    "link": "https://www.dndbeyond.com/magic-items/27113-pot-of-awakening"
+   },
+   {
+    "rarity": "common",
+    "name": "Prosthetic Limb",
+    "link": "https://www.dndbeyond.com/magic-items/9228941-prosthetic-limb"
+   },
+   {
+    "rarity": "common",
+    "name": "Rival Coin",
+    "link": "https://www.dndbeyond.com/magic-items/9228975-rival-coin"
+   },
+   {
+    "rarity": "common",
+    "name": "Rope of Mending",
+    "link": "https://www.dndbeyond.com/magic-items/9228990-rope-of-mending"
+   },
+   {
+    "rarity": "common",
+    "name": "Ruby of the War Mage",
+    "link": "https://www.dndbeyond.com/magic-items/9228991-ruby-of-the-war-mage"
+   },
+   {
+    "rarity": "common",
+    "name": "Spell Scroll (cantrip or level 1 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "common",
+    "name": "Staff of Adornment",
+    "link": "https://www.dndbeyond.com/magic-items/27136-staff-of-adornment"
+   },
+   {
+    "rarity": "common",
+    "name": "Staff of Birdcalls",
+    "link": "https://www.dndbeyond.com/magic-items/9229092-staff-of-birdcalls"
+   },
+   {
+    "rarity": "common",
+    "name": "Staff of Flowers",
+    "link": "https://www.dndbeyond.com/magic-items/9229095-staff-of-flowers"
+   },
+   {
+    "rarity": "common",
+    "name": "Talking Doll",
+    "link": "https://www.dndbeyond.com/magic-items/27140-talking-doll"
+   },
+   {
+    "rarity": "common",
+    "name": "Tankard of Sobriety",
+    "link": "https://www.dndbeyond.com/magic-items/27142-tankard-of-sobriety"
+   },
+   {
+    "rarity": "common",
+    "name": "Wand of Conducting",
+    "link": "https://www.dndbeyond.com/magic-items/9229183-wand-of-conducting"
+   },
+   {
+    "rarity": "common",
+    "name": "Wand of Pyrotechnics",
+    "link": "https://www.dndbeyond.com/magic-items/9229192-wand-of-pyrotechnics"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Amulet of Proof against Detection and Location",
+    "link": "https://www.dndbeyond.com/magic-items/4569-amulet-of-proof-against-detection-and-location"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Baba Yaga's Dancing Broom",
+    "link": "https://www.dndbeyond.com/magic-items/9228354-baba-yagas-dancing-broom"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Bag of Holding",
+    "link": "https://www.dndbeyond.com/magic-items/9228356-bag-of-holding"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Bag of Tricks",
+    "link": "https://www.dndbeyond.com/magic-items/9228357-bag-of-tricks"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Brooch of Shielding",
+    "link": "https://www.dndbeyond.com/magic-items/4596-brooch-of-shielding"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Broom of Flying",
+    "link": "https://www.dndbeyond.com/magic-items/9228372-broom-of-flying"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Cap of Water Breathing",
+    "link": "https://www.dndbeyond.com/magic-items/9228375-cap-of-water-breathing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Circlet of Blasting",
+    "link": "https://www.dndbeyond.com/magic-items/4603-circlet-of-blasting"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Cloak of Protection",
+    "link": "https://www.dndbeyond.com/magic-items/4607-cloak-of-protection"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Cloak of the Manta Ray",
+    "link": "https://www.dndbeyond.com/magic-items/9228409-cloak-of-the-manta-ray"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Decanter of Endless Water",
+    "link": "https://www.dndbeyond.com/magic-items/9228419-decanter-of-endless-water"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Deck of Illusions",
+    "link": "https://www.dndbeyond.com/magic-items/9228420-deck-of-illusions"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Driftglobe",
+    "link": "https://www.dndbeyond.com/magic-items/9228521-driftglobe"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Dust of Disappearance",
+    "link": "https://www.dndbeyond.com/magic-items/9228522-dust-of-disappearance"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Dust of Dryness",
+    "link": "https://www.dndbeyond.com/magic-items/9228523-dust-of-dryness"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Dust of Sneezing and Choking",
+    "link": "https://www.dndbeyond.com/magic-items/9228524-dust-of-sneezing-and-choking"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Elemental Gem",
+    "link": "https://www.dndbeyond.com/magic-items/9228536-elemental-gem"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Enspelled Staff (cantrip or level 1 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Eversmoking Bottle",
+    "link": "https://www.dndbeyond.com/magic-items/9228602-eversmoking-bottle"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Eyes of Charming",
+    "link": "https://www.dndbeyond.com/magic-items/9228610-eyes-of-charming"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Eyes of Minute Seeing",
+    "link": "https://www.dndbeyond.com/magic-items/9228611-eyes-of-minute-seeing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Figurine of Wondrous Power (silver raven)",
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Gem of Brightness",
+    "link": "https://www.dndbeyond.com/magic-items/9228652-gem-of-brightness"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Hag Eye",
+    "link": "https://www.dndbeyond.com/magic-items/9228705-hag-eye"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Hat of Disguise",
+    "link": "https://www.dndbeyond.com/magic-items/4651-hat-of-disguise"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Headband of Intellect",
+    "link": "https://www.dndbeyond.com/magic-items/4652-headband-of-intellect"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Helm of Comprehending Languages",
+    "link": "https://www.dndbeyond.com/magic-items/4654-helm-of-comprehending-languages"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Helm of Telepathy",
+    "link": "https://www.dndbeyond.com/magic-items/9228721-helm-of-telepathy"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Immovable Rod",
+    "link": "https://www.dndbeyond.com/magic-items/9228785-immovable-rod"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Lantern of Revealing",
+    "link": "https://www.dndbeyond.com/magic-items/9228811-lantern-of-revealing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Medallion of Thoughts",
+    "link": "https://www.dndbeyond.com/magic-items/9781866-medallion-of-thoughts"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Mithral Armor",
+    "link": "https://www.dndbeyond.com/magic-items/5381-mithral-armor"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Necklace of Adaptation",
+    "link": "https://www.dndbeyond.com/magic-items/4682-necklace-of-adaptation"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Oil of Slipperiness",
+    "link": "https://www.dndbeyond.com/magic-items/9228909-oil-of-slipperiness"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Pearl of Power",
+    "link": "https://www.dndbeyond.com/magic-items/9228918-pearl-of-power"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Periapt of Health",
+    "link": "https://www.dndbeyond.com/magic-items/9228920-periapt-of-health"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Philter of Love",
+    "link": "https://www.dndbeyond.com/magic-items/9228922-philter-of-love"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Animal Friendship",
+    "link": "https://www.dndbeyond.com/magic-items/9228933-potion-of-animal-friendship"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Fire Breath",
+    "link": "https://www.dndbeyond.com/magic-items/5357-potion-of-fire-breath"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Giant Strength (hill)",
+    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Growth",
+    "link": "https://www.dndbeyond.com/magic-items/9805016-potion-of-growth"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Poison",
+    "link": "https://www.dndbeyond.com/magic-items/9228937-potion-of-poison"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Resistance",
+    "link": "https://www.dndbeyond.com/magic-items/5419-potion-of-resistance"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Water Breathing",
+    "link": "https://www.dndbeyond.com/magic-items/9228940-potion-of-water-breathing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Quaal's Feather Token (anchor, fan, or tree)",
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Ring of Mind Shielding",
+    "link": "https://www.dndbeyond.com/magic-items/9228967-ring-of-mind-shielding"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Robe of Useful Items",
+    "link": "https://www.dndbeyond.com/magic-items/9228979-robe-of-useful-items"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Rod of the Pact Keeper",
+    "link": "https://www.dndbeyond.com/magic-items/9228987-rod-of-the-pact-keeper"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Rope of Climbing",
+    "link": "https://www.dndbeyond.com/magic-items/9228988-rope-of-climbing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Saddle of the Cavalier",
+    "link": "https://www.dndbeyond.com/magic-items/5396-saddle-of-the-cavalier"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Sending Stones",
+    "link": "https://www.dndbeyond.com/magic-items/9180147-sending-stones"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Slippers of Spider Climbing",
+    "link": "https://www.dndbeyond.com/magic-items/4755-slippers-of-spider-climbing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Spell Scroll (level 2 or level 3 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Staff of the Adder",
+    "link": "https://www.dndbeyond.com/magic-items/9229100-staff-of-the-adder"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Staff of the Python",
+    "link": "https://www.dndbeyond.com/magic-items/9229102-staff-of-the-python"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wand of Magic Detection",
+    "link": "https://www.dndbeyond.com/magic-items/9229188-wand-of-magic-detection"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wand of Magic Missiles",
+    "link": "https://www.dndbeyond.com/magic-items/9237129-wand-of-magic-missiles"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wand of Secrets",
+    "link": "https://www.dndbeyond.com/magic-items/9229193-wand-of-secrets"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wand of the War Mage, +1",
+    "link": "https://www.dndbeyond.com/magic-items/4798-wand-of-the-war-mage-1"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wand of Web",
+    "link": "https://www.dndbeyond.com/magic-items/9229194-wand-of-web"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wind Fan",
+    "link": "https://www.dndbeyond.com/magic-items/11951520-wind-fan"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Winged Boots",
+    "link": "https://www.dndbeyond.com/magic-items/9229203-winged-boots"
+   },
+   {
+    "rarity": "rare",
+    "name": "Bag of Beans",
+    "link": "https://www.dndbeyond.com/magic-items/9228355-bag-of-beans"
+   },
+   {
+    "rarity": "rare",
+    "name": "Bead of Force",
+    "link": "https://www.dndbeyond.com/magic-items/9180132-bead-of-force"
+   },
+   {
+    "rarity": "rare",
+    "name": "Bowl of Commanding Water Elementals",
+    "link": "https://www.dndbeyond.com/magic-items/9228366-bowl-of-commanding-water-elementals"
+   },
+   {
+    "rarity": "rare",
+    "name": "Bracers of Defense",
+    "link": "https://www.dndbeyond.com/magic-items/4594-bracers-of-defense"
+   },
+   {
+    "rarity": "rare",
+    "name": "Brazier of Commanding Fire Elementals",
+    "link": "https://www.dndbeyond.com/magic-items/9228367-brazier-of-commanding-fire-elementals"
+   },
+   {
+    "rarity": "rare",
+    "name": "Cape of the Mountebank",
+    "link": "https://www.dndbeyond.com/magic-items/9228376-cape-of-the-mountebank"
+   },
+   {
+    "rarity": "rare",
+    "name": "Censer of Controlling Air Elementals",
+    "link": "https://www.dndbeyond.com/magic-items/9228396-censer-of-controlling-air-elementals"
+   },
+   {
+    "rarity": "rare",
+    "name": "Chime of Opening",
+    "link": "https://www.dndbeyond.com/magic-items/9228405-chime-of-opening"
+   },
+   {
+    "rarity": "rare",
+    "name": "Cloak of Displacement",
+    "link": "https://www.dndbeyond.com/magic-items/9228407-cloak-of-displacement"
+   },
+   {
+    "rarity": "rare",
+    "name": "Cloak of the Bat",
+    "link": "https://www.dndbeyond.com/magic-items/4608-cloak-of-the-bat"
+   },
+   {
+    "rarity": "rare",
+    "name": "Cube of Force",
+    "link": "https://www.dndbeyond.com/magic-items/9228411-cube-of-force"
+   },
+   {
+    "rarity": "rare",
+    "name": "Cube of Summoning",
+    "link": "https://www.dndbeyond.com/magic-items/9228412-cube-of-summoning"
+   },
+   {
+    "rarity": "rare",
+    "name": "Daern's Instant Fortress",
+    "link": "https://www.dndbeyond.com/magic-items/9228414-daerns-instant-fortress"
+   },
+   {
+    "rarity": "rare",
+    "name": "Enspelled Staff (level 2 or 3 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff"
+   },
+   {
+    "rarity": "rare",
+    "name": "Figurine of Wondrous Power (bronze griffon, ebony fly, golden lions, ivory goats, marble elephant, onyx dog, or serpentine owl)",
+    "link": "https://www.dndbeyond.com/magic-items/9228621-figurine-of-wondrous-power"
+   },
+   {
+    "rarity": "rare",
+    "name": "Folding Boat",
+    "link": "https://www.dndbeyond.com/magic-items/9228649-folding-boat"
+   },
+   {
+    "rarity": "rare",
+    "name": "Gem of Seeing",
+    "link": "https://www.dndbeyond.com/magic-items/9228653-gem-of-seeing"
+   },
+   {
+    "rarity": "rare",
+    "name": "Helm of Teleportation",
+    "link": "https://www.dndbeyond.com/magic-items/4656-helm-of-teleportation"
+   },
+   {
+    "rarity": "rare",
+    "name": "Heward's Handy Haversack",
+    "link": "https://www.dndbeyond.com/magic-items/9228722-hewards-handy-haversack"
+   },
+   {
+    "rarity": "rare",
+    "name": "Horseshoes of Speed",
+    "link": "https://www.dndbeyond.com/magic-items/9228783-horseshoes-of-speed"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ioun Stone (reserve)",
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+   },
+   {
+    "rarity": "rare",
+    "name": "Iron Bands of Bilarro",
+    "link": "https://www.dndbeyond.com/magic-items/9228805-iron-bands-of-bilarro"
+   },
+   {
+    "rarity": "rare",
+    "name": "Mantle of Spell Resistance",
+    "link": "https://www.dndbeyond.com/magic-items/4673-mantle-of-spell-resistance"
+   },
+   {
+    "rarity": "rare",
+    "name": "Necklace of Fireballs",
+    "link": "https://www.dndbeyond.com/magic-items/9228861-necklace-of-fireballs"
+   },
+   {
+    "rarity": "rare",
+    "name": "Oil of Etherealness",
+    "link": "https://www.dndbeyond.com/magic-items/4687-oil-of-etherealness"
+   },
+   {
+    "rarity": "rare",
+    "name": "Portable Hole",
+    "link": "https://www.dndbeyond.com/magic-items/9228932-portable-hole"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Clairvoyance",
+    "link": "https://www.dndbeyond.com/magic-items/4701-potion-of-clairvoyance"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Diminution",
+    "link": "https://www.dndbeyond.com/magic-items/4703-potion-of-diminution"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Gaseous Form",
+    "link": "https://www.dndbeyond.com/magic-items/4705-potion-of-gaseous-form"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Giant Strength (fire)",
+    "link": "https://www.dndbeyond.com/magic-items/5130-potion-of-fire-giant-strength"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Giant Strength (frost or stone)",
+    "link": "https://www.dndbeyond.com/magic-items/5417-potion-of-giant-strength"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Heroism",
+    "link": "https://www.dndbeyond.com/magic-items/4709-potion-of-heroism"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Invisibility",
+    "link": "https://www.dndbeyond.com/magic-items/9228935-potion-of-invisibility"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Invulnerability",
+    "link": "https://www.dndbeyond.com/magic-items/5358-potion-of-invulnerability"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Mind Reading",
+    "link": "https://www.dndbeyond.com/magic-items/9228936-potion-of-mind-reading"
+   },
+   {
+    "rarity": "rare",
+    "name": "Quaal's Feather Token (bird, swan boat, or whip)",
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of Feather Falling",
+    "link": "https://www.dndbeyond.com/magic-items/4721-ring-of-feather-falling"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of Spell Storing",
+    "link": "https://www.dndbeyond.com/magic-items/4730-ring-of-spell-storing"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of X-ray Vision",
+    "link": "https://www.dndbeyond.com/magic-items/9228974-ring-of-x-ray-vision"
+   },
+   {
+    "rarity": "rare",
+    "name": "Robe of Eyes",
+    "link": "https://www.dndbeyond.com/magic-items/9228976-robe-of-eyes"
+   },
+   {
+    "rarity": "rare",
+    "name": "Rod of Rulership",
+    "link": "https://www.dndbeyond.com/magic-items/9228982-rod-of-rulership"
+   },
+   {
+    "rarity": "rare",
+    "name": "Rod of the Pact Keeper, +2",
+    "link": "https://www.dndbeyond.com/magic-items/9228985-rod-of-the-pact-keeper-2"
+   },
+   {
+    "rarity": "rare",
+    "name": "Scroll of Protection",
+    "link": "https://www.dndbeyond.com/magic-items/9229016-scroll-of-protection"
+   },
+   {
+    "rarity": "rare",
+    "name": "Spell Scroll (level 4 or level 5 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of Charming",
+    "link": "https://www.dndbeyond.com/magic-items/9229093-staff-of-charming"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of Swarming Insects",
+    "link": "https://www.dndbeyond.com/magic-items/9229099-staff-of-swarming-insects"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of Withering",
+    "link": "https://www.dndbeyond.com/magic-items/4771-staff-of-withering"
+   },
+   {
+    "rarity": "rare",
+    "name": "Stone of Controlling Earth Elementals",
+    "link": "https://www.dndbeyond.com/magic-items/9229105-stone-of-controlling-earth-elementals"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of Binding",
+    "link": "https://www.dndbeyond.com/magic-items/9229182-wand-of-binding"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of Fear",
+    "link": "https://www.dndbeyond.com/magic-items/9229185-wand-of-fear"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of Fireballs",
+    "link": "https://www.dndbeyond.com/magic-items/9229186-wand-of-fireballs"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of Lightning Bolts",
+    "link": "https://www.dndbeyond.com/magic-items/9229187-wand-of-lightning-bolts"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of the War Mage, +2",
+    "link": "https://www.dndbeyond.com/magic-items/5218-wand-of-the-war-mage-2"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of Wonder",
+    "link": "https://www.dndbeyond.com/magic-items/9229195-wand-of-wonder"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wings of Flying",
+    "link": "https://www.dndbeyond.com/magic-items/9229204-wings-of-flying"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Amulet of the Planes",
+    "link": "https://www.dndbeyond.com/magic-items/9228345-amulet-of-the-planes"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Bag of Devouring",
+    "link": "https://www.dndbeyond.com/magic-items/4580-bag-of-devouring"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Carpet of Flying",
+    "link": "https://www.dndbeyond.com/magic-items/9228381-carpet-of-flying"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Cauldron of Rebirth",
+    "link": "https://www.dndbeyond.com/magic-items/9228395-cauldron-of-rebirth"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Cloak of Arachnida",
+    "link": "https://www.dndbeyond.com/magic-items/4604-cloak-of-arachnida"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Crystal Ball",
+    "link": "https://www.dndbeyond.com/magic-items/4610-crystal-ball"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Dancing Sword",
+    "link": "https://www.dndbeyond.com/magic-items/5383-dancing-sword"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Efreeti Bottle",
+    "link": "https://www.dndbeyond.com/magic-items/9228528-efreeti-bottle"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Enspelled Staff (level 4 or 5 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Figurine of Wondrous Power (obsidian steed)",
+    "link": "https://www.dndbeyond.com/magic-items/9228617-figurine-of-wondrous-power-obsidian-steed"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Hat of Many Spells",
+    "link": "https://www.dndbeyond.com/magic-items/9058998-hat-of-many-spells"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Helm of Brilliance",
+    "link": "https://www.dndbeyond.com/magic-items/9228720-helm-of-brilliance"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Horseshoes of a Zephyr",
+    "link": "https://www.dndbeyond.com/magic-items/9228782-horseshoes-of-a-zephyr"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ioun Stone (absorption, fortitude, intellect, or leadership)",
+    "link": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Manual of Golems (clay, flesh, iron, or stone)",
+    "link": "https://www.dndbeyond.com/magic-items/5416-manual-of-golems"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Mirror of Life Trapping",
+    "link": "https://www.dndbeyond.com/magic-items/9228851-mirror-of-life-trapping"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Nolzur's Marvelous Pigments",
+    "link": "https://www.dndbeyond.com/magic-items/9228905-nolzurs-marvelous-pigments"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Oil of Sharpness",
+    "link": "https://www.dndbeyond.com/magic-items/9228908-oil-of-sharpness"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Flying",
+    "link": "https://www.dndbeyond.com/magic-items/4704-potion-of-flying"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Giant Strength (cloud)",
+    "link": "https://www.dndbeyond.com/magic-items/5131-potion-of-cloud-giant-strength"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Greater Invisibility",
+    "link": "https://www.dndbeyond.com/magic-items/9228934-potion-of-greater-invisibility"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Longevity",
+    "link": "https://www.dndbeyond.com/magic-items/5359-potion-of-longevity"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Speed",
+    "link": "https://www.dndbeyond.com/magic-items/9228939-potion-of-speed"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Vitality",
+    "link": "https://www.dndbeyond.com/magic-items/5360-potion-of-vitality"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ring of Regeneration",
+    "link": "https://www.dndbeyond.com/magic-items/4727-ring-of-regeneration"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ring of Shooting Stars",
+    "link": "https://www.dndbeyond.com/magic-items/9228968-ring-of-shooting-stars"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ring of Telekinesis",
+    "link": "https://www.dndbeyond.com/magic-items/9228970-ring-of-telekinesis"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Robe of Scintillating Colors",
+    "link": "https://www.dndbeyond.com/magic-items/9228977-robe-of-scintillating-colors"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Robe of Stars",
+    "link": "https://www.dndbeyond.com/magic-items/9228978-robe-of-stars"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Rod of Absorption",
+    "link": "https://www.dndbeyond.com/magic-items/4744-rod-of-absorption"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Rod of Security",
+    "link": "https://www.dndbeyond.com/magic-items/9228983-rod-of-security"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Rod of the Pact Keeper, +3",
+    "link": "https://www.dndbeyond.com/magic-items/9228986-rod-of-the-pact-keeper-3"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Spell Scroll (level 6, level 7, or level 8 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Staff of Fire",
+    "link": "https://www.dndbeyond.com/magic-items/9229094-staff-of-fire"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Staff of Frost",
+    "link": "https://www.dndbeyond.com/magic-items/9229096-staff-of-frost"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Staff of Power",
+    "link": "https://www.dndbeyond.com/magic-items/9229098-staff-of-power"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Staff of Thunder and Lightning",
+    "link": "https://www.dndbeyond.com/magic-items/9229104-staff-of-thunder-and-lightning"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Tome of Clear Thought",
+    "link": "https://www.dndbeyond.com/magic-items/4781-tome-of-clear-thought"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Wand of Polymorph",
+    "link": "https://www.dndbeyond.com/magic-items/9229191-wand-of-polymorph"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Wand of the War Mage, +3",
+    "link": "https://www.dndbeyond.com/magic-items/5219-wand-of-the-war-mage-3"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Apparatus of Kwalish",
+    "link": "https://www.dndbeyond.com/magic-items/9228348-apparatus-of-kwalish"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Cloak of Invisibility",
+    "link": "https://www.dndbeyond.com/magic-items/9059006-cloak-of-invisibility"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Crystal Ball of Mind Reading",
+    "link": "https://www.dndbeyond.com/magic-items/4862-crystal-ball-of-mind-reading"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Crystal Ball of Telepathy",
+    "link": "https://www.dndbeyond.com/magic-items/4863-crystal-ball-of-telepathy"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Crystal Ball of True Seeing",
+    "link": "https://www.dndbeyond.com/magic-items/4864-crystal-ball-of-true-seeing"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Cubic Gate",
+    "link": "https://www.dndbeyond.com/magic-items/9228413-cubic-gate"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Deck of Many Things",
+    "link": "https://www.dndbeyond.com/magic-items/9228421-deck-of-many-things"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Enspelled Staff (level 6, 7, or 8 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Ioun Stone (greater absorption, mastery, or regeneration)",
+    "link": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Iron Flask",
+    "link": "https://www.dndbeyond.com/magic-items/9228806-iron-flask"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Potion of Storm Giant Strength (storm)",
+    "link": "https://www.dndbeyond.com/magic-items/5132-potion-of-storm-giant-strength"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Ring of Djinni Summoning",
+    "link": "https://www.dndbeyond.com/magic-items/9228959-ring-of-djinni-summoning"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Ring of Elemental Command (air, earth, fire, or water)",
+    "link": "https://www.dndbeyond.com/magic-items/9228964-ring-of-elemental-command"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Ring of Invisibility",
+    "link": "https://www.dndbeyond.com/magic-items/9228965-ring-of-invisibility"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Ring of Spell Turning",
+    "link": "https://www.dndbeyond.com/magic-items/9228969-ring-of-spell-turning"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Ring of Three Wishes",
+    "link": "https://www.dndbeyond.com/magic-items/4735-ring-of-three-wishes"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Robe of the Archmagi",
+    "link": "https://www.dndbeyond.com/magic-items/4742-robe-of-the-archmagi"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Scroll of Titan Summoning",
+    "link": "https://www.dndbeyond.com/magic-items/9229017-scroll-of-titan-summoning"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Sovereign Glue",
+    "link": "https://www.dndbeyond.com/magic-items/9229074-sovereign-glue"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Spell Scroll (level 9 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229084-spell-scroll-level-9"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Sphere of Annihilation",
+    "link": "https://www.dndbeyond.com/magic-items/9229086-sphere-of-annihilation"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Staff of the Magi",
+    "link": "https://www.dndbeyond.com/magic-items/9229101-staff-of-the-magi"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Talisman of the Sphere",
+    "link": "https://www.dndbeyond.com/magic-items/9229124-talisman-of-the-sphere"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Tome of the Stilled Tongue",
+    "link": "https://www.dndbeyond.com/magic-items/5409-tome-of-the-stilled-tongue"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Universal Solvent",
+    "link": "https://www.dndbeyond.com/magic-items/9229129-universal-solvent"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Well of Many Worlds",
+    "link": "https://www.dndbeyond.com/magic-items/9229200-well-of-many-worlds"
+   }
+  ],
+  "armaments": [
+   {
+    "rarity": "common",
+    "name": "Armor of Gleaming",
+    "link": "https://www.dndbeyond.com/magic-items/9228349-armor-of-gleaming"
+   },
+   {
+    "rarity": "common",
+    "name": "Cast-Off Armor",
+    "link": "https://www.dndbeyond.com/magic-items/9228382-cast-off-armor"
+   },
+   {
+    "rarity": "common",
+    "name": "Dread Helm",
+    "link": "https://www.dndbeyond.com/magic-items/27045-dread-helm"
+   },
+   {
+    "rarity": "common",
+    "name": "Moon-Touched Sword",
+    "link": "https://www.dndbeyond.com/magic-items/36822-moon-touched-sword"
+   },
+   {
+    "rarity": "common",
+    "name": "Shield of Expression",
+    "link": "https://www.dndbeyond.com/magic-items/27116-shield-of-expression"
+   },
+   {
+    "rarity": "common",
+    "name": "Silvered Weapon",
+    "link": "https://www.dndbeyond.com/magic-items/9229070-silvered-weapon"
+   },
+   {
+    "rarity": "common",
+    "name": "Smoldering Armor",
+    "link": "https://www.dndbeyond.com/magic-items/36837-smoldering-armor"
+   },
+   {
+    "rarity": "common",
+    "name": "Sylvan Talon",
+    "link": "https://www.dndbeyond.com/magic-items/9229122-sylvan-talon"
+   },
+   {
+    "rarity": "common",
+    "name": "Veteran's Cane",
+    "link": "https://www.dndbeyond.com/magic-items/9308690-veterans-cane"
+   },
+   {
+    "rarity": "common",
+    "name": "Walloping Ammunition",
+    "link": "https://www.dndbeyond.com/magic-items/36839-walloping-ammunition"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Adamantine Armor",
+    "link": "https://www.dndbeyond.com/magic-items/5370-adamantine-armor"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Adamantine Weapon",
+    "link": "https://www.dndbeyond.com/magic-items/9228341-adamantine-weapon"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Ammunition, +1",
+    "link": "https://www.dndbeyond.com/magic-items/5407-ammunition-1"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Bracers of Archery",
+    "link": "https://www.dndbeyond.com/magic-items/4593-bracers-of-archery"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Enspelled Armor (cantrip or level 1 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228541-enspelled-armor"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Enspelled Weapon (cantrip or level 1 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Gauntlets of Ogre Power",
+    "link": "https://www.dndbeyond.com/magic-items/4641-gauntlets-of-ogre-power"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Javelin of Lightning",
+    "link": "https://www.dndbeyond.com/magic-items/9228807-javelin-of-lightning"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Mariner's Armor",
+    "link": "https://www.dndbeyond.com/magic-items/9228837-mariners-armor"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Mithral Armor",
+    "link": "https://www.dndbeyond.com/magic-items/5381-mithral-armor"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Giant Strength (hill)",
+    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Pugilism",
+    "link": "https://www.dndbeyond.com/magic-items/9228938-potion-of-pugilism"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Quiver of Ehlonna",
+    "link": "https://www.dndbeyond.com/magic-items/5367-quiver-of-ehlonna"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Saddle of the Cavalier",
+    "link": "https://www.dndbeyond.com/magic-items/5396-saddle-of-the-cavalier"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Sentinel Shield",
+    "link": "https://www.dndbeyond.com/magic-items/5403-sentinel-shield"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Shield, +1",
+    "link": "https://www.dndbeyond.com/magic-items/4753-shield-1"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Sword of Vengeance",
+    "link": "https://www.dndbeyond.com/magic-items/5505-sword-of-vengeance"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Trident of Fish Command",
+    "link": "https://www.dndbeyond.com/magic-items/4784-trident-of-fish-command"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Weapon, +1",
+    "link": "https://www.dndbeyond.com/magic-items/5400-weapon-1"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Weapon of Warning",
+    "link": "https://www.dndbeyond.com/magic-items/9229199-weapon-of-warning"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wraps of Unarmed Power, +1",
+    "link": "https://www.dndbeyond.com/magic-items/9229205-wraps-of-unarmed-power-1"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ammunition, +2",
+    "link": "https://www.dndbeyond.com/magic-items/5410-ammunition-2"
+   },
+   {
+    "rarity": "rare",
+    "name": "Armor, +1",
+    "link": "https://www.dndbeyond.com/magic-items/5377-armor-1"
+   },
+   {
+    "rarity": "rare",
+    "name": "Armor of Resistance",
+    "link": "https://www.dndbeyond.com/magic-items/5371-armor-of-resistance"
+   },
+   {
+    "rarity": "rare",
+    "name": "Armor of Vulnerability",
+    "link": "https://www.dndbeyond.com/magic-items/5376-armor-of-vulnerability"
+   },
+   {
+    "rarity": "rare",
+    "name": "Arrow-Catching Shield",
+    "link": "https://www.dndbeyond.com/magic-items/4577-arrow-catching-shield"
+   },
+   {
+    "rarity": "rare",
+    "name": "Belt of Giant Strength (hill)",
+    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength"
+   },
+   {
+    "rarity": "rare",
+    "name": "Berserker Axe",
+    "link": "https://www.dndbeyond.com/magic-items/5382-berserker-axe"
+   },
+   {
+    "rarity": "rare",
+    "name": "Daern's Instant Fortress",
+    "link": "https://www.dndbeyond.com/magic-items/9228414-daerns-instant-fortress"
+   },
+   {
+    "rarity": "rare",
+    "name": "Dagger of Venom",
+    "link": "https://www.dndbeyond.com/magic-items/9228415-dagger-of-venom"
+   },
+   {
+    "rarity": "rare",
+    "name": "Dragon Slayer",
+    "link": "https://www.dndbeyond.com/magic-items/9228520-dragon-slayer"
+   },
+   {
+    "rarity": "rare",
+    "name": "Elven Chain",
+    "link": "https://www.dndbeyond.com/magic-items/9228539-elven-chain"
+   },
+   {
+    "rarity": "rare",
+    "name": "Enspelled Armor (level 2 or 3 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228541-enspelled-armor"
+   },
+   {
+    "rarity": "rare",
+    "name": "Enspelled Weapon (level 2 or 3 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon"
+   },
+   {
+    "rarity": "rare",
+    "name": "Flame Tongue",
+    "link": "https://www.dndbeyond.com/magic-items/9228647-flame-tongue"
+   },
+   {
+    "rarity": "rare",
+    "name": "Giant Slayer",
+    "link": "https://www.dndbeyond.com/magic-items/5388-giant-slayer"
+   },
+   {
+    "rarity": "rare",
+    "name": "Horn of Blasting",
+    "link": "https://www.dndbeyond.com/magic-items/9228775-horn-of-blasting"
+   },
+   {
+    "rarity": "rare",
+    "name": "Horn of Valhalla (brass or silver)",
+    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ioun Stone (protection)",
+    "link": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone"
+   },
+   {
+    "rarity": "rare",
+    "name": "Mace of Disruption",
+    "link": "https://www.dndbeyond.com/magic-items/4670-mace-of-disruption"
+   },
+   {
+    "rarity": "rare",
+    "name": "Mace of Smiting",
+    "link": "https://www.dndbeyond.com/magic-items/4671-mace-of-smiting"
+   },
+   {
+    "rarity": "rare",
+    "name": "Mace of Terror",
+    "link": "https://www.dndbeyond.com/magic-items/9228835-mace-of-terror"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Giant Strength (fire)",
+    "link": "https://www.dndbeyond.com/magic-items/5130-potion-of-fire-giant-strength"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Giant Strength (frost or stone)",
+    "link": "https://www.dndbeyond.com/magic-items/5417-potion-of-giant-strength"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Heroism",
+    "link": "https://www.dndbeyond.com/magic-items/4709-potion-of-heroism"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Invulnerability",
+    "link": "https://www.dndbeyond.com/magic-items/5358-potion-of-invulnerability"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of Protection",
+    "link": "https://www.dndbeyond.com/magic-items/4726-ring-of-protection"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of the Ram",
+    "link": "https://www.dndbeyond.com/magic-items/9228971-ring-of-the-ram"
+   },
+   {
+    "rarity": "rare",
+    "name": "Shield, +2",
+    "link": "https://www.dndbeyond.com/magic-items/5157-shield-2"
+   },
+   {
+    "rarity": "rare",
+    "name": "Shield of Missile Attraction",
+    "link": "https://www.dndbeyond.com/magic-items/4754-shield-of-missile-attraction"
+   },
+   {
+    "rarity": "rare",
+    "name": "Sun Blade",
+    "link": "https://www.dndbeyond.com/magic-items/9229110-sun-blade"
+   },
+   {
+    "rarity": "rare",
+    "name": "Sword of Life Stealing",
+    "link": "https://www.dndbeyond.com/magic-items/9229113-sword-of-life-stealing"
+   },
+   {
+    "rarity": "rare",
+    "name": "Sword of Wounding",
+    "link": "https://www.dndbeyond.com/magic-items/9229115-sword-of-wounding"
+   },
+   {
+    "rarity": "rare",
+    "name": "Tentacle Rod",
+    "link": "https://www.dndbeyond.com/magic-items/9229127-tentacle-rod"
+   },
+   {
+    "rarity": "rare",
+    "name": "Vicious Weapon",
+    "link": "https://www.dndbeyond.com/magic-items/9229175-vicious-weapon"
+   },
+   {
+    "rarity": "rare",
+    "name": "Weapon, +2",
+    "link": "https://www.dndbeyond.com/magic-items/5401-weapon-2"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wraps of Unarmed Power, +2",
+    "link": "https://www.dndbeyond.com/magic-items/9229206-wraps-of-unarmed-power-2"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ammunition, +3",
+    "link": "https://www.dndbeyond.com/magic-items/5411-ammunition-3"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ammunition of Slaying",
+    "link": "https://www.dndbeyond.com/magic-items/9228344-ammunition-of-slaying"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Animated Shield",
+    "link": "https://www.dndbeyond.com/magic-items/4571-animated-shield"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Armor, +2",
+    "link": "https://www.dndbeyond.com/magic-items/5378-armor-2"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Belt of Giant Strength (fire)",
+    "link": "https://www.dndbeyond.com/magic-items/4828-belt-of-fire-giant-strength"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Belt of Giant Strength (frost or stone)",
+    "link": "https://www.dndbeyond.com/magic-items/5372-belt-of-giant-strength"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Dancing Sword",
+    "link": "https://www.dndbeyond.com/magic-items/5383-dancing-sword"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Demon Armor",
+    "link": "https://www.dndbeyond.com/magic-items/9228451-demon-armor"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Dragon Scale Mail",
+    "link": "https://www.dndbeyond.com/magic-items/9228477-dragon-scale-mail"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Dwarven Plate",
+    "link": "https://www.dndbeyond.com/magic-items/9228527-dwarven-plate"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Dwarven Thrower",
+    "link": "https://www.dndbeyond.com/magic-items/4627-dwarven-thrower"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Energy Bow",
+    "link": "https://www.dndbeyond.com/magic-items/9058960-energy-bow"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Enspelled Armor (level 4 or 5 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228541-enspelled-armor"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Enspelled Weapon (level 4 or 5 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Executioner's Axe",
+    "link": "https://www.dndbeyond.com/magic-items/9228603-executioners-axe"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Frost Brand",
+    "link": "https://www.dndbeyond.com/magic-items/9228651-frost-brand"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Horn of Valhalla (bronze)",
+    "link": "https://www.dndbeyond.com/magic-items/9228778-horn-of-valhalla-bronze"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ioun Stone (strength)",
+    "link": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Lute of Thunderous Thumping",
+    "link": "https://www.dndbeyond.com/magic-items/9228833-lute-of-thunderous-thumping"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Manual of Gainful Exercise",
+    "link": "https://www.dndbeyond.com/magic-items/4675-manual-of-gainful-exercise"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Nine Lives Stealer",
+    "link": "https://www.dndbeyond.com/magic-items/5394-nine-lives-stealer"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Oathbow",
+    "link": "https://www.dndbeyond.com/magic-items/9228907-oathbow"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Oil of Sharpness",
+    "link": "https://www.dndbeyond.com/magic-items/9228908-oil-of-sharpness"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Giant Strength (cloud)",
+    "link": "https://www.dndbeyond.com/magic-items/5131-potion-of-cloud-giant-strength"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Quarterstaff of the Acrobat",
+    "link": "https://www.dndbeyond.com/magic-items/9058897-quarterstaff-of-the-acrobat"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Scimitar of Speed",
+    "link": "https://www.dndbeyond.com/magic-items/4752-scimitar-of-speed"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Shield, +3",
+    "link": "https://www.dndbeyond.com/magic-items/5158-shield-3"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Shield of the Cavalier",
+    "link": "https://www.dndbeyond.com/magic-items/9058943-shield-of-the-cavalier"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Spellguard Shield",
+    "link": "https://www.dndbeyond.com/magic-items/4757-spellguard-shield"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Sword of Sharpness",
+    "link": "https://www.dndbeyond.com/magic-items/9229114-sword-of-sharpness"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Thunderous Greatclub",
+    "link": "https://www.dndbeyond.com/magic-items/9058872-thunderous-greatclub"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Weapon, +3",
+    "link": "https://www.dndbeyond.com/magic-items/5404-weapon-3"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Wraps of Unarmed Power, +3",
+    "link": "https://www.dndbeyond.com/magic-items/9229207-wraps-of-unarmed-power-3"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Armor, +3",
+    "link": "https://www.dndbeyond.com/magic-items/5379-armor-3"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Armor of Invulnerability",
+    "link": "https://www.dndbeyond.com/magic-items/9228350-armor-of-invulnerability"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Belt of Giant Strength (cloud)",
+    "link": "https://www.dndbeyond.com/magic-items/4829-belt-of-cloud-giant-strength"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Belt of Giant Strength (storm)",
+    "link": "https://www.dndbeyond.com/magic-items/4830-belt-of-storm-giant-strength"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Defender",
+    "link": "https://www.dndbeyond.com/magic-items/9228450-defender"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Efreeti Chain",
+    "link": "https://www.dndbeyond.com/magic-items/9228530-efreeti-chain"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Enspelled Armor (level 6, 7, or 8 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228541-enspelled-armor"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Enspelled Weapon (level 6, 7, or 8 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Hammer of Thunderbolts",
+    "link": "https://www.dndbeyond.com/magic-items/9228714-hammer-of-thunderbolts"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Holy Avenger",
+    "link": "https://www.dndbeyond.com/magic-items/9228774-holy-avenger"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Horn of Valhalla (iron)",
+    "link": "https://www.dndbeyond.com/magic-items/9228779-horn-of-valhalla-iron"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Luck Blade",
+    "link": "https://www.dndbeyond.com/magic-items/9228832-luck-blade"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Moonblade",
+    "link": "https://www.dndbeyond.com/magic-items/9228858-moonblade"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Plate Armor of Etherealness",
+    "link": "https://www.dndbeyond.com/magic-items/9228928-plate-armor-of-etherealness"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Potion of Giant Strength (storm)",
+    "link": "https://www.dndbeyond.com/magic-items/5132-potion-of-storm-giant-strength"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Rod of Lordly Might",
+    "link": "https://www.dndbeyond.com/magic-items/9228981-rod-of-lordly-might"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Sword of Answering",
+    "link": "https://www.dndbeyond.com/magic-items/9229111-sword-of-answering"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Vorpal Sword",
+    "link": "https://www.dndbeyond.com/magic-items/9229181-vorpal-sword"
+   }
+  ],
+  "implements": [
+   {
+    "rarity": "common",
+    "name": "Bead of Nourishment",
+    "link": "https://www.dndbeyond.com/magic-items/27022-bead-of-nourishment"
+   },
+   {
+    "rarity": "common",
+    "name": "Bead of Refreshment",
+    "link": "https://www.dndbeyond.com/magic-items/27023-bead-of-refreshment"
+   },
+   {
+    "rarity": "common",
+    "name": "Boots of False Tracks",
+    "link": "https://www.dndbeyond.com/magic-items/27025-boots-of-false-tracks"
+   },
+   {
+    "rarity": "common",
+    "name": "Candle of the Deep",
+    "link": "https://www.dndbeyond.com/magic-items/27026-candle-of-the-deep"
+   },
+   {
+    "rarity": "common",
+    "name": "Charlatan's Die",
+    "link": "https://www.dndbeyond.com/magic-items/27039-charlatans-die"
+   },
+   {
+    "rarity": "common",
+    "name": "Cloak of Many Fashions",
+    "link": "https://www.dndbeyond.com/magic-items/27041-cloak-of-many-fashions"
+   },
+   {
+    "rarity": "common",
+    "name": "Clockwork Amulet",
+    "link": "https://www.dndbeyond.com/magic-items/27042-clockwork-amulet"
+   },
+   {
+    "rarity": "common",
+    "name": "Ear Horn of Hearing",
+    "link": "https://www.dndbeyond.com/magic-items/27046-ear-horn-of-hearing"
+   },
+   {
+    "rarity": "common",
+    "name": "Ersatz Eye",
+    "link": "https://www.dndbeyond.com/magic-items/9228601-ersatz-eye"
+   },
+   {
+    "rarity": "common",
+    "name": "Heward's Handy Spice Pouch",
+    "link": "https://www.dndbeyond.com/magic-items/9228723-hewards-handy-spice-pouch"
+   },
+   {
+    "rarity": "common",
+    "name": "Horn of Silent Alarm",
+    "link": "https://www.dndbeyond.com/magic-items/9228776-horn-of-silent-alarm"
+   },
+   {
+    "rarity": "common",
+    "name": "Instrument of Illusions",
+    "link": "https://www.dndbeyond.com/magic-items/9228786-instrument-of-illusions"
+   },
+   {
+    "rarity": "common",
+    "name": "Instrument of Scribing",
+    "link": "https://www.dndbeyond.com/magic-items/9228787-instrument-of-scribing"
+   },
+   {
+    "rarity": "common",
+    "name": "Lock of Trickery",
+    "link": "https://www.dndbeyond.com/magic-items/27068-lock-of-trickery"
+   },
+   {
+    "rarity": "common",
+    "name": "Moon-Touched Sword",
+    "link": "https://www.dndbeyond.com/magic-items/36822-moon-touched-sword"
+   },
+   {
+    "rarity": "common",
+    "name": "Mystery Key",
+    "link": "https://www.dndbeyond.com/magic-items/27076-mystery-key"
+   },
+   {
+    "rarity": "common",
+    "name": "Orb of Direction",
+    "link": "https://www.dndbeyond.com/magic-items/9228911-orb-of-direction"
+   },
+   {
+    "rarity": "common",
+    "name": "Orb of Time",
+    "link": "https://www.dndbeyond.com/magic-items/9228913-orb-of-time"
+   },
+   {
+    "rarity": "common",
+    "name": "Perfume of Bewitching",
+    "link": "https://www.dndbeyond.com/magic-items/9228919-perfume-of-bewitching"
+   },
+   {
+    "rarity": "common",
+    "name": "Pipe of Smoke Monsters",
+    "link": "https://www.dndbeyond.com/magic-items/9228924-pipe-of-smoke-monsters"
+   },
+   {
+    "rarity": "common",
+    "name": "Pole of Angling",
+    "link": "https://www.dndbeyond.com/magic-items/9228930-pole-of-angling"
+   },
+   {
+    "rarity": "common",
+    "name": "Pole of Collapsing",
+    "link": "https://www.dndbeyond.com/magic-items/9228931-pole-of-collapsing"
+   },
+   {
+    "rarity": "common",
+    "name": "Potion of Climbing",
+    "link": "https://www.dndbeyond.com/magic-items/4702-potion-of-climbing"
+   },
+   {
+    "rarity": "common",
+    "name": "Potion of Comprehension",
+    "link": "https://www.dndbeyond.com/magic-items/954138-potion-of-comprehension"
+   },
+   {
+    "rarity": "common",
+    "name": "Potion of Healing",
+    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing"
+   },
+   {
+    "rarity": "common",
+    "name": "Prosthetic Limb",
+    "link": "https://www.dndbeyond.com/magic-items/9228941-prosthetic-limb"
+   },
+   {
+    "rarity": "common",
+    "name": "Rope of Mending",
+    "link": "https://www.dndbeyond.com/magic-items/9228990-rope-of-mending"
+   },
+   {
+    "rarity": "common",
+    "name": "Staff of Birdcalls",
+    "link": "https://www.dndbeyond.com/magic-items/9229092-staff-of-birdcalls"
+   },
+   {
+    "rarity": "common",
+    "name": "Sylvan Talon",
+    "link": "https://www.dndbeyond.com/magic-items/9229122-sylvan-talon"
+   },
+   {
+    "rarity": "common",
+    "name": "Talking Doll",
+    "link": "https://www.dndbeyond.com/magic-items/27140-talking-doll"
+   },
+   {
+    "rarity": "common",
+    "name": "Tankard of Sobriety",
+    "link": "https://www.dndbeyond.com/magic-items/27142-tankard-of-sobriety"
+   },
+   {
+    "rarity": "common",
+    "name": "Veteran's Cane",
+    "link": "https://www.dndbeyond.com/magic-items/9308690-veterans-cane"
+   },
+   {
+    "rarity": "common",
+    "name": "Walloping Ammunition",
+    "link": "https://www.dndbeyond.com/magic-items/36839-walloping-ammunition"
+   },
+   {
+    "rarity": "common",
+    "name": "Wand of Conducting",
+    "link": "https://www.dndbeyond.com/magic-items/9229183-wand-of-conducting"
+   },
+   {
+    "rarity": "common",
+    "name": "Wand of Pyrotechnics",
+    "link": "https://www.dndbeyond.com/magic-items/9229192-wand-of-pyrotechnics"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Alchemy Jug",
+    "link": "https://www.dndbeyond.com/magic-items/9228343-alchemy-jug"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Ammunition, +1",
+    "link": "https://www.dndbeyond.com/magic-items/5407-ammunition-1"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Bag of Holding",
+    "link": "https://www.dndbeyond.com/magic-items/9228356-bag-of-holding"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Boots of Elvenkind",
+    "link": "https://www.dndbeyond.com/magic-items/4587-boots-of-elvenkind"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Boots of Striding and Springing",
+    "link": "https://www.dndbeyond.com/magic-items/9228365-boots-of-striding-and-springing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Boots of the Winterlands",
+    "link": "https://www.dndbeyond.com/magic-items/4591-boots-of-the-winterlands"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Broom of Flying",
+    "link": "https://www.dndbeyond.com/magic-items/9228372-broom-of-flying"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Cap of Water Breathing",
+    "link": "https://www.dndbeyond.com/magic-items/9228375-cap-of-water-breathing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Cloak of Elvenkind",
+    "link": "https://www.dndbeyond.com/magic-items/9228408-cloak-of-elvenkind"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Cloak of Protection",
+    "link": "https://www.dndbeyond.com/magic-items/4607-cloak-of-protection"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Cloak of the Manta Ray",
+    "link": "https://www.dndbeyond.com/magic-items/9228409-cloak-of-the-manta-ray"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Decanter of Endless Water",
+    "link": "https://www.dndbeyond.com/magic-items/9228419-decanter-of-endless-water"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Driftglobe",
+    "link": "https://www.dndbeyond.com/magic-items/9228521-driftglobe"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Dust of Disappearance",
+    "link": "https://www.dndbeyond.com/magic-items/9228522-dust-of-disappearance"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Dust of Dryness",
+    "link": "https://www.dndbeyond.com/magic-items/9228523-dust-of-dryness"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Dust of Sneezing and Choking",
+    "link": "https://www.dndbeyond.com/magic-items/9228524-dust-of-sneezing-and-choking"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Enspelled Weapon (cantrip or level 1 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Eyes of Minute Seeing",
+    "link": "https://www.dndbeyond.com/magic-items/9228611-eyes-of-minute-seeing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Eyes of the Eagle",
+    "link": "https://www.dndbeyond.com/magic-items/9276755-eyes-of-the-eagle"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Gloves of Missile Snaring",
+    "link": "https://www.dndbeyond.com/magic-items/9228697-gloves-of-missile-snaring"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Gloves of Swimming and Climbing",
+    "link": "https://www.dndbeyond.com/magic-items/4647-gloves-of-swimming-and-climbing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Gloves of Thievery",
+    "link": "https://www.dndbeyond.com/magic-items/5352-gloves-of-thievery"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Goggles of Night",
+    "link": "https://www.dndbeyond.com/magic-items/4648-goggles-of-night"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Hag Eye",
+    "link": "https://www.dndbeyond.com/magic-items/9228705-hag-eye"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Helm of Comprehending Languages",
+    "link": "https://www.dndbeyond.com/magic-items/4654-helm-of-comprehending-languages"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Immovable Rod",
+    "link": "https://www.dndbeyond.com/magic-items/9228785-immovable-rod"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Instrument of the Bards (Doss lute, Fochlucan bandore, or Mac-Fuirmidh cittern)",
+    "link": "https://www.dndbeyond.com/magic-items/9228788-instrument-of-the-bards"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Lantern of Revealing",
+    "link": "https://www.dndbeyond.com/magic-items/9228811-lantern-of-revealing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Nature's Mantle",
+    "link": "https://www.dndbeyond.com/magic-items/2405507-natures-mantle"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Oil of Slipperiness",
+    "link": "https://www.dndbeyond.com/magic-items/9228909-oil-of-slipperiness"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Pipes of Haunting",
+    "link": "https://www.dndbeyond.com/magic-items/9228925-pipes-of-haunting"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Pipes of the Sewers",
+    "link": "https://www.dndbeyond.com/magic-items/9228926-pipes-of-the-sewers"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Growth",
+    "link": "https://www.dndbeyond.com/magic-items/9805016-potion-of-growth"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Healing (greater)",
+    "link": "https://www.dndbeyond.com/magic-items/5133-potion-of-healing-greater"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Water Breathing",
+    "link": "https://www.dndbeyond.com/magic-items/9228940-potion-of-water-breathing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Quaal's Feather Token (anchor, fan, or tree)",
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Ring of Jumping",
+    "link": "https://www.dndbeyond.com/magic-items/9228966-ring-of-jumping"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Ring of Swimming",
+    "link": "https://www.dndbeyond.com/magic-items/4732-ring-of-swimming"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Ring of Warmth",
+    "link": "https://www.dndbeyond.com/magic-items/9228972-ring-of-warmth"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Robe of Useful Items",
+    "link": "https://www.dndbeyond.com/magic-items/9228979-robe-of-useful-items"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Rope of Climbing",
+    "link": "https://www.dndbeyond.com/magic-items/9228988-rope-of-climbing"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Stone of Good Luck",
+    "link": "https://www.dndbeyond.com/magic-items/4773-stone-of-good-luck-luckstone"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wand of Secrets",
+    "link": "https://www.dndbeyond.com/magic-items/9229193-wand-of-secrets"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ammunition, +2",
+    "link": "https://www.dndbeyond.com/magic-items/5410-ammunition-2"
+   },
+   {
+    "rarity": "rare",
+    "name": "Bag of Beans",
+    "link": "https://www.dndbeyond.com/magic-items/9228355-bag-of-beans"
+   },
+   {
+    "rarity": "rare",
+    "name": "Belt of Dwarvenkind",
+    "link": "https://www.dndbeyond.com/magic-items/4584-belt-of-dwarvenkind"
+   },
+   {
+    "rarity": "rare",
+    "name": "Boots of Levitation",
+    "link": "https://www.dndbeyond.com/magic-items/4588-boots-of-levitation"
+   },
+   {
+    "rarity": "rare",
+    "name": "Boots of Speed",
+    "link": "https://www.dndbeyond.com/magic-items/4589-boots-of-speed"
+   },
+   {
+    "rarity": "rare",
+    "name": "Chime of Opening",
+    "link": "https://www.dndbeyond.com/magic-items/9228405-chime-of-opening"
+   },
+   {
+    "rarity": "rare",
+    "name": "Dimensional Shackles",
+    "link": "https://www.dndbeyond.com/magic-items/9228465-dimensional-shackles"
+   },
+   {
+    "rarity": "rare",
+    "name": "Enspelled Weapon (level 2 or 3 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon"
+   },
+   {
+    "rarity": "rare",
+    "name": "Folding Boat",
+    "link": "https://www.dndbeyond.com/magic-items/9228649-folding-boat"
+   },
+   {
+    "rarity": "rare",
+    "name": "Glamoured Studded Leather",
+    "link": "https://www.dndbeyond.com/magic-items/4645-glamoured-studded-leather"
+   },
+   {
+    "rarity": "rare",
+    "name": "Heward's Handy Haversack",
+    "link": "https://www.dndbeyond.com/magic-items/9228722-hewards-handy-haversack"
+   },
+   {
+    "rarity": "rare",
+    "name": "Horseshoes of Speed",
+    "link": "https://www.dndbeyond.com/magic-items/9228783-horseshoes-of-speed"
+   },
+   {
+    "rarity": "rare",
+    "name": "Instrument of the Bards (Canaith mandolin or Cli lyre)",
+    "link": "https://www.dndbeyond.com/magic-items/9228788-instrument-of-the-bards"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ioun Stone (awareness)",
+    "link": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone"
+   },
+   {
+    "rarity": "rare",
+    "name": "Portable Hole",
+    "link": "https://www.dndbeyond.com/magic-items/9228932-portable-hole"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Diminution",
+    "link": "https://www.dndbeyond.com/magic-items/4703-potion-of-diminution"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Gaseous Form",
+    "link": "https://www.dndbeyond.com/magic-items/4705-potion-of-gaseous-form"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Healing (superior)",
+    "link": "https://www.dndbeyond.com/magic-items/5134-potion-of-healing-superior"
+   },
+   {
+    "rarity": "rare",
+    "name": "Quaal's Feather Token (bird, swan boat, or whip)",
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of Evasion",
+    "link": "https://www.dndbeyond.com/magic-items/4720-ring-of-evasion"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of Free Action",
+    "link": "https://www.dndbeyond.com/magic-items/4722-ring-of-free-action"
+   },
+   {
+    "rarity": "rare",
+    "name": "Rope of Entanglement",
+    "link": "https://www.dndbeyond.com/magic-items/9228989-rope-of-entanglement"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of Healing",
+    "link": "https://www.dndbeyond.com/magic-items/9229097-staff-of-healing"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of Enemy Detection",
+    "link": "https://www.dndbeyond.com/magic-items/9229184-wand-of-enemy-detection"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ammunition, +3",
+    "link": "https://www.dndbeyond.com/magic-items/5411-ammunition-3"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Bag of Devouring",
+    "link": "https://www.dndbeyond.com/magic-items/4580-bag-of-devouring"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Carpet of Flying",
+    "link": "https://www.dndbeyond.com/magic-items/9228381-carpet-of-flying"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Enspelled Weapon (level 4 or 5 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Horseshoes of a Zephyr",
+    "link": "https://www.dndbeyond.com/magic-items/9228782-horseshoes-of-a-zephyr"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Instrument of the Bards (Anstruth harp)",
+    "link": "https://www.dndbeyond.com/magic-items/9228346-anstruth-harp"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ioun Stone (agility)",
+    "link": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Lute of Thunderous Thumping",
+    "link": "https://www.dndbeyond.com/magic-items/9228833-lute-of-thunderous-thumping"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Manual of Quickness of Action",
+    "link": "https://www.dndbeyond.com/magic-items/4677-manual-of-quickness-of-action"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Nolzur's Marvelous Pigments",
+    "link": "https://www.dndbeyond.com/magic-items/9228905-nolzurs-marvelous-pigments"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Flying",
+    "link": "https://www.dndbeyond.com/magic-items/4704-potion-of-flying"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Healing (supreme)",
+    "link": "https://www.dndbeyond.com/magic-items/5135-potion-of-healing-supreme"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Speed",
+    "link": "https://www.dndbeyond.com/magic-items/9228939-potion-of-speed"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Tome of Leadership and Influence",
+    "link": "https://www.dndbeyond.com/magic-items/4782-tome-of-leadership-and-influence"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Enspelled Weapon (level 6, 7, or 8 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228599-enspelled-weapon"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Instrument of the Bards (Ollamh harp)",
+    "link": "https://www.dndbeyond.com/magic-items/9228788-instrument-of-the-bards"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Sovereign Glue",
+    "link": "https://www.dndbeyond.com/magic-items/9229074-sovereign-glue"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Sphere of Annihilation",
+    "link": "https://www.dndbeyond.com/magic-items/9229086-sphere-of-annihilation"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Talisman of the Sphere",
+    "link": "https://www.dndbeyond.com/magic-items/9229124-talisman-of-the-sphere"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Universal Solvent",
+    "link": "https://www.dndbeyond.com/magic-items/9229129-universal-solvent"
+   }
+  ],
+  "relics": [
+   {
+    "rarity": "common",
+    "name": "Ear Horn of Hearing",
+    "link": "https://www.dndbeyond.com/magic-items/27046-ear-horn-of-hearing"
+   },
+   {
+    "rarity": "common",
+    "name": "Potion of Healing",
+    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing"
+   },
+   {
+    "rarity": "common",
+    "name": "Pot of Awakening",
+    "link": "https://www.dndbeyond.com/magic-items/27113-pot-of-awakening"
+   },
+   {
+    "rarity": "common",
+    "name": "Ruby of the War Mage",
+    "link": "https://www.dndbeyond.com/magic-items/9228991-ruby-of-the-war-mage"
+   },
+   {
+    "rarity": "common",
+    "name": "Shield of Expression",
+    "link": "https://www.dndbeyond.com/magic-items/27116-shield-of-expression"
+   },
+   {
+    "rarity": "common",
+    "name": "Smoldering Armor",
+    "link": "https://www.dndbeyond.com/magic-items/36837-smoldering-armor"
+   },
+   {
+    "rarity": "common",
+    "name": "Spell Scroll (cantrip or level 1 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "common",
+    "name": "Staff of Adornment",
+    "link": "https://www.dndbeyond.com/magic-items/27136-staff-of-adornment"
+   },
+   {
+    "rarity": "common",
+    "name": "Staff of Flowers",
+    "link": "https://www.dndbeyond.com/magic-items/9229095-staff-of-flowers"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Enspelled Staff (cantrip or level 1 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Keoghtom's Ointment",
+    "link": "https://www.dndbeyond.com/magic-items/9228809-keoghtoms-ointment"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Mariner's Armor",
+    "link": "https://www.dndbeyond.com/magic-items/9228837-mariners-armor"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Nature's Mantle",
+    "link": "https://www.dndbeyond.com/magic-items/2405507-natures-mantle"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Pearl of Power",
+    "link": "https://www.dndbeyond.com/magic-items/9228918-pearl-of-power"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Periapt of Health",
+    "link": "https://www.dndbeyond.com/magic-items/9228920-periapt-of-health"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Periapt of Wound Closure",
+    "link": "https://www.dndbeyond.com/magic-items/9228921-periapt-of-wound-closure"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Animal Friendship",
+    "link": "https://www.dndbeyond.com/magic-items/9228933-potion-of-animal-friendship"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Healing (greater)",
+    "link": "https://www.dndbeyond.com/magic-items/5133-potion-of-healing-greater"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Potion of Resistance",
+    "link": "https://www.dndbeyond.com/magic-items/5419-potion-of-resistance"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Ring of Water Walking",
+    "link": "https://www.dndbeyond.com/magic-items/9228973-ring-of-water-walking"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Sending Stones",
+    "link": "https://www.dndbeyond.com/magic-items/9180147-sending-stones"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Spell Scroll (level 2 or level 3 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Staff of the Adder",
+    "link": "https://www.dndbeyond.com/magic-items/9229100-staff-of-the-adder"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Staff of the Python",
+    "link": "https://www.dndbeyond.com/magic-items/9229102-staff-of-the-python"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wand of Magic Detection",
+    "link": "https://www.dndbeyond.com/magic-items/9229188-wand-of-magic-detection"
+   },
+   {
+    "rarity": "uncommon",
+    "name": "Wand of the War Mage, +1",
+    "link": "https://www.dndbeyond.com/magic-items/4798-wand-of-the-war-mage-1"
+   },
+   {
+    "rarity": "rare",
+    "name": "Amulet of Health",
+    "link": "https://www.dndbeyond.com/magic-items/4568-amulet-of-health"
+   },
+   {
+    "rarity": "rare",
+    "name": "Armor, +1",
+    "link": "https://www.dndbeyond.com/magic-items/5377-armor-1"
+   },
+   {
+    "rarity": "rare",
+    "name": "Bowl of Commanding Water Elementals",
+    "link": "https://www.dndbeyond.com/magic-items/9228366-bowl-of-commanding-water-elementals"
+   },
+   {
+    "rarity": "rare",
+    "name": "Brazier of Commanding Fire Elementals",
+    "link": "https://www.dndbeyond.com/magic-items/9228367-brazier-of-commanding-fire-elementals"
+   },
+   {
+    "rarity": "rare",
+    "name": "Censer of Controlling Air Elementals",
+    "link": "https://www.dndbeyond.com/magic-items/9228396-censer-of-controlling-air-elementals"
+   },
+   {
+    "rarity": "rare",
+    "name": "Elixir of Health",
+    "link": "https://www.dndbeyond.com/magic-items/5351-elixir-of-health"
+   },
+   {
+    "rarity": "rare",
+    "name": "Enspelled Staff (level 2 or 3 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff"
+   },
+   {
+    "rarity": "rare",
+    "name": "Horn of Blasting",
+    "link": "https://www.dndbeyond.com/magic-items/9228775-horn-of-blasting"
+   },
+   {
+    "rarity": "rare",
+    "name": "Horn of Valhalla (brass or silver)",
+    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ioun Stone (reserve or sustenance)",
+    "link": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone"
+   },
+   {
+    "rarity": "rare",
+    "name": "Mace of Disruption",
+    "link": "https://www.dndbeyond.com/magic-items/4670-mace-of-disruption"
+   },
+   {
+    "rarity": "rare",
+    "name": "Mace of Smiting",
+    "link": "https://www.dndbeyond.com/magic-items/4671-mace-of-smiting"
+   },
+   {
+    "rarity": "rare",
+    "name": "Mace of Terror",
+    "link": "https://www.dndbeyond.com/magic-items/9228835-mace-of-terror"
+   },
+   {
+    "rarity": "rare",
+    "name": "Necklace of Prayer Beads",
+    "link": "https://www.dndbeyond.com/magic-items/9228862-necklace-of-prayer-beads"
+   },
+   {
+    "rarity": "rare",
+    "name": "Periapt of Proof against Poison",
+    "link": "https://www.dndbeyond.com/magic-items/9276658-periapt-of-proof-against-poison"
+   },
+   {
+    "rarity": "rare",
+    "name": "Potion of Healing (superior)",
+    "link": "https://www.dndbeyond.com/magic-items/5134-potion-of-healing-superior"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of Animal Influence",
+    "link": "https://www.dndbeyond.com/magic-items/9228958-ring-of-animal-influence"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of Resistance",
+    "link": "https://www.dndbeyond.com/magic-items/9341408-ring-of-resistance"
+   },
+   {
+    "rarity": "rare",
+    "name": "Ring of Spell Storing",
+    "link": "https://www.dndbeyond.com/magic-items/4730-ring-of-spell-storing"
+   },
+   {
+    "rarity": "rare",
+    "name": "Scroll of Protection",
+    "link": "https://www.dndbeyond.com/magic-items/9229016-scroll-of-protection"
+   },
+   {
+    "rarity": "rare",
+    "name": "Spell Scroll (level 4 or level 5 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of Charming",
+    "link": "https://www.dndbeyond.com/magic-items/9229093-staff-of-charming"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of Healing",
+    "link": "https://www.dndbeyond.com/magic-items/9229097-staff-of-healing"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of Swarming Insects",
+    "link": "https://www.dndbeyond.com/magic-items/9229099-staff-of-swarming-insects"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of the Woodlands",
+    "link": "https://www.dndbeyond.com/magic-items/9229103-staff-of-the-woodlands"
+   },
+   {
+    "rarity": "rare",
+    "name": "Staff of Withering",
+    "link": "https://www.dndbeyond.com/magic-items/4771-staff-of-withering"
+   },
+   {
+    "rarity": "rare",
+    "name": "Stone of Controlling Earth Elementals",
+    "link": "https://www.dndbeyond.com/magic-items/9229105-stone-of-controlling-earth-elementals"
+   },
+   {
+    "rarity": "rare",
+    "name": "Tentacle Rod",
+    "link": "https://www.dndbeyond.com/magic-items/9229127-tentacle-rod"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of Paralysis",
+    "link": "https://www.dndbeyond.com/magic-items/9229190-wand-of-paralysis"
+   },
+   {
+    "rarity": "rare",
+    "name": "Wand of the War Mage, +2",
+    "link": "https://www.dndbeyond.com/magic-items/5218-wand-of-the-war-mage-2"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Armor, +2",
+    "link": "https://www.dndbeyond.com/magic-items/5378-armor-2"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Candle of Invocation",
+    "link": "https://www.dndbeyond.com/magic-items/9228374-candle-of-invocation"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Cauldron of Rebirth",
+    "link": "https://www.dndbeyond.com/magic-items/9228395-cauldron-of-rebirth"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Enspelled Staff (level 4 or 5 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Horn of Valhalla (bronze)",
+    "link": "https://www.dndbeyond.com/magic-items/9228778-horn-of-valhalla-bronze"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Ioun Stone (insight)",
+    "link": "https://www.dndbeyond.com/magic-items/9228804-ioun-stone"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Manual of Bodily Health",
+    "link": "https://www.dndbeyond.com/magic-items/4674-manual-of-bodily-health"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Healing (supreme)",
+    "link": "https://www.dndbeyond.com/magic-items/5135-potion-of-healing-supreme"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Potion of Vitality",
+    "link": "https://www.dndbeyond.com/magic-items/5360-potion-of-vitality"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Rod of Alertness",
+    "link": "https://www.dndbeyond.com/magic-items/9228980-rod-of-alertness"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Spell Scroll (level 6, level 7, or level 8 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Spirit Board",
+    "link": "https://www.dndbeyond.com/magic-items/9229087-spirit-board"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Staff of Fire",
+    "link": "https://www.dndbeyond.com/magic-items/9229094-staff-of-fire"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Staff of Frost",
+    "link": "https://www.dndbeyond.com/magic-items/9229096-staff-of-frost"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Staff of Striking",
+    "link": "https://www.dndbeyond.com/magic-items/4765-staff-of-striking"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Staff of Thunder and Lightning",
+    "link": "https://www.dndbeyond.com/magic-items/9229104-staff-of-thunder-and-lightning"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Tome of Understanding",
+    "link": "https://www.dndbeyond.com/magic-items/4783-tome-of-understanding"
+   },
+   {
+    "rarity": "very rare",
+    "name": "Wand of the War Mage, +3",
+    "link": "https://www.dndbeyond.com/magic-items/5219-wand-of-the-war-mage-3"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Armor of Invulnerability",
+    "link": "https://www.dndbeyond.com/magic-items/9228350-armor-of-invulnerability"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Armor, +3",
+    "link": "https://www.dndbeyond.com/magic-items/5379-armor-3"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Enspelled Staff (level 6, 7, or 8 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9228594-enspelled-staff"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Holy Avenger",
+    "link": "https://www.dndbeyond.com/magic-items/9228774-holy-avenger"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Horn of Valhalla (iron)",
+    "link": "https://www.dndbeyond.com/magic-items/9228779-horn-of-valhalla-iron"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Rod of Resurrection",
+    "link": "https://www.dndbeyond.com/magic-items/10609326-rod-of-resurrection"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Scarab of Protection",
+    "link": "https://www.dndbeyond.com/magic-items/9228997-scarab-of-protection"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Scroll of Titan Summoning",
+    "link": "https://www.dndbeyond.com/magic-items/9229017-scroll-of-titan-summoning"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Spell Scroll (level 9 spell)",
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Talisman of Pure Good",
+    "link": "https://www.dndbeyond.com/magic-items/9229123-talisman-of-pure-good"
+   },
+   {
+    "rarity": "legendary",
+    "name": "Talisman of Ultimate Evil",
+    "link": "https://www.dndbeyond.com/magic-items/9229125-talisman-of-ultimate-evil"
+   }
+  ]
+ }
+}
