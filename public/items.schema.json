@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Items",
+  "description": "A list of D&D 5e items.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "name": { "type": "string" },
+      "description": { "type": "string" },
+      "attunement": {
+        "type": "object",
+        "properties": {
+          "hasAttunement": { "type": "boolean", "default": false },
+          "description": { "type": "string" }
+        },
+        "required": ["hasAttunement"],
+        "additionalProperties": false
+      },
+      "theme": {
+        "type": "string",
+        "enum": ["any", "arcana", "armaments", "implements", "relics"],
+        "default": "any"
+      },
+      "rarity": {
+        "type": "string",
+        "enum": ["common", "uncommon", "rare", "epic", "legendary", "artifact"]
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "armor",
+          "potions",
+          "rings",
+          "rods",
+          "scrolls",
+          "staffs",
+          "wands",
+          "weapons",
+          "wondrous"
+        ]
+      }
+    },
+    "required": ["name", "attunement", "theme", "rarity", "category"],
+    "additionalProperties": false
+  }
+}
