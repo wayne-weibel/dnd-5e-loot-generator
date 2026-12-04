@@ -10,7 +10,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5370-adamantine-armor"
+    "link": "https://www.dndbeyond.com/magic-items/5370-adamantine-armor",
+    "value": 400
   },
   {
     "name": "Ammunition, +1",
@@ -24,7 +25,8 @@
       "armaments",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5407-ammunition-1"
+    "link": "https://www.dndbeyond.com/magic-items/5407-ammunition-1",
+    "value": 200
   },
   {
     "name": "Ammunition, +2",
@@ -38,7 +40,8 @@
       "armaments",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5410-ammunition-2"
+    "link": "https://www.dndbeyond.com/magic-items/5410-ammunition-2",
+    "value": 2000
   },
   {
     "name": "Ammunition, +3",
@@ -52,7 +55,8 @@
       "armaments",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5411-ammunition-3"
+    "link": "https://www.dndbeyond.com/magic-items/5411-ammunition-3",
+    "value": 20000
   },
   {
     "name": "Ammunition of Slaying",
@@ -65,7 +69,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228344-ammunition-of-slaying"
+    "link": "https://www.dndbeyond.com/magic-items/9228344-ammunition-of-slaying",
+    "value": 20000
   },
   {
     "name": "Amulet of Health",
@@ -78,7 +83,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4568-amulet-of-health"
+    "link": "https://www.dndbeyond.com/magic-items/4568-amulet-of-health",
+    "value": 4000
   },
   {
     "name": "Amulet of Proof against Detection and Location",
@@ -91,7 +97,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4569-amulet-of-proof-against-detection-and-location"
+    "link": "https://www.dndbeyond.com/magic-items/4569-amulet-of-proof-against-detection-and-location",
+    "value": 400
   },
   {
     "name": "Amulet of the Planes",
@@ -104,7 +111,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228345-amulet-of-the-planes"
+    "link": "https://www.dndbeyond.com/magic-items/9228345-amulet-of-the-planes",
+    "value": 40000
   },
   {
     "name": "Animated Shield",
@@ -117,7 +125,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4571-animated-shield"
+    "link": "https://www.dndbeyond.com/magic-items/4571-animated-shield",
+    "value": 40000
   },
   {
     "name": "Apparatus of the Crab",
@@ -130,7 +139,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228348-apparatus-of-kwalish"
+    "link": "https://www.dndbeyond.com/magic-items/9228348-apparatus-of-kwalish",
+    "value": 200000
   },
   {
     "name": "Armor, +1",
@@ -144,7 +154,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5377-armor-1"
+    "link": "https://www.dndbeyond.com/magic-items/5377-armor-1",
+    "value": 4000
   },
   {
     "name": "Armor, +2",
@@ -158,7 +169,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5378-armor-2"
+    "link": "https://www.dndbeyond.com/magic-items/5378-armor-2",
+    "value": 40000
   },
   {
     "name": "Armor, +3",
@@ -172,7 +184,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5379-armor-3"
+    "link": "https://www.dndbeyond.com/magic-items/5379-armor-3",
+    "value": 200000
   },
   {
     "name": "Armor of Invulnerability",
@@ -186,7 +199,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228350-armor-of-invulnerability"
+    "link": "https://www.dndbeyond.com/magic-items/9228350-armor-of-invulnerability",
+    "value": 200000
   },
   {
     "name": "Armor of Resistance",
@@ -199,7 +213,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5371-armor-of-resistance"
+    "link": "https://www.dndbeyond.com/magic-items/5371-armor-of-resistance",
+    "value": 4000
   },
   {
     "name": "Armor of Vulnerability",
@@ -212,7 +227,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5376-armor-of-vulnerability"
+    "link": "https://www.dndbeyond.com/magic-items/5376-armor-of-vulnerability",
+    "value": 4000
   },
   {
     "name": "Arrow-Catching Shield",
@@ -225,7 +241,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4577-arrow-catching-shield"
+    "link": "https://www.dndbeyond.com/magic-items/4577-arrow-catching-shield",
+    "value": 4000
   },
   {
     "name": "Bag of Beans",
@@ -239,7 +256,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228355-bag-of-beans"
+    "link": "https://www.dndbeyond.com/magic-items/9228355-bag-of-beans",
+    "value": 4000
   },
   {
     "name": "Bag of Devouring",
@@ -253,7 +271,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4580-bag-of-devouring"
+    "link": "https://www.dndbeyond.com/magic-items/4580-bag-of-devouring",
+    "value": 40000
   },
   {
     "name": "Bag of Holding",
@@ -267,7 +286,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228356-bag-of-holding"
+    "link": "https://www.dndbeyond.com/magic-items/9228356-bag-of-holding",
+    "value": 400
   },
   {
     "name": "Bag of Tricks",
@@ -280,7 +300,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228357-bag-of-tricks"
+    "link": "https://www.dndbeyond.com/magic-items/9228357-bag-of-tricks",
+    "value": 400
   },
   {
     "name": "Bead of Force",
@@ -293,7 +314,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9180132-bead-of-force"
+    "link": "https://www.dndbeyond.com/magic-items/9180132-bead-of-force",
+    "value": 4000
   },
   {
     "name": "Bead of Nourishment",
@@ -307,7 +329,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/27022-bead-of-nourishment"
+    "link": "https://www.dndbeyond.com/magic-items/27022-bead-of-nourishment",
+    "value": 100
   },
   {
     "name": "Belt of Dwarvenkind",
@@ -320,7 +343,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4584-belt-of-dwarvenkind"
+    "link": "https://www.dndbeyond.com/magic-items/4584-belt-of-dwarvenkind",
+    "value": 4000
   },
   {
     "name": "Belt of Giant Strength (hill)",
@@ -333,7 +357,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength",
+    "value": 4000
   },
   {
     "name": "Belt of Giant Strength (frost or stone)",
@@ -346,7 +371,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength",
+    "value": 40000
   },
   {
     "name": "Belt of Giant Strength (fire)",
@@ -359,7 +385,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength",
+    "value": 40000
   },
   {
     "name": "Belt of Giant Strength (cloud)",
@@ -372,7 +399,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength",
+    "value": 200000
   },
   {
     "name": "Belt of Giant Strength (storm)",
@@ -385,7 +413,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4585-belt-of-hill-giant-strength",
+    "value": 200000
   },
   {
     "name": "Berserker Axe",
@@ -398,7 +427,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5382-berserker-axe"
+    "link": "https://www.dndbeyond.com/magic-items/5382-berserker-axe",
+    "value": 4000
   },
   {
     "name": "Boots of Elvenkind",
@@ -411,7 +441,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4587-boots-of-elvenkind"
+    "link": "https://www.dndbeyond.com/magic-items/4587-boots-of-elvenkind",
+    "value": 400
   },
   {
     "name": "Boots of Levitation",
@@ -424,7 +455,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4588-boots-of-levitation"
+    "link": "https://www.dndbeyond.com/magic-items/4588-boots-of-levitation",
+    "value": 4000
   },
   {
     "name": "Boots of Speed",
@@ -437,7 +469,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4589-boots-of-speed"
+    "link": "https://www.dndbeyond.com/magic-items/4589-boots-of-speed",
+    "value": 4000
   },
   {
     "name": "Boots of Striding and Springing",
@@ -450,7 +483,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228365-boots-of-striding-and-springing"
+    "link": "https://www.dndbeyond.com/magic-items/9228365-boots-of-striding-and-springing",
+    "value": 400
   },
   {
     "name": "Boots of the Winterlands",
@@ -463,7 +497,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4591-boots-of-the-winterlands"
+    "link": "https://www.dndbeyond.com/magic-items/4591-boots-of-the-winterlands",
+    "value": 400
   },
   {
     "name": "Bowl of Commanding Water Elementals",
@@ -477,7 +512,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228366-bowl-of-commanding-water-elementals"
+    "link": "https://www.dndbeyond.com/magic-items/9228366-bowl-of-commanding-water-elementals",
+    "value": 4000
   },
   {
     "name": "Bracers of Archery",
@@ -490,7 +526,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4593-bracers-of-archery"
+    "link": "https://www.dndbeyond.com/magic-items/4593-bracers-of-archery",
+    "value": 400
   },
   {
     "name": "Bracers of Defense",
@@ -503,7 +540,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4594-bracers-of-defense"
+    "link": "https://www.dndbeyond.com/magic-items/4594-bracers-of-defense",
+    "value": 4000
   },
   {
     "name": "Brazier of Commanding Fire Elementals",
@@ -517,7 +555,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228367-brazier-of-commanding-fire-elementals"
+    "link": "https://www.dndbeyond.com/magic-items/9228367-brazier-of-commanding-fire-elementals",
+    "value": 4000
   },
   {
     "name": "Brooch of Shielding",
@@ -530,7 +569,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4596-brooch-of-shielding"
+    "link": "https://www.dndbeyond.com/magic-items/4596-brooch-of-shielding",
+    "value": 400
   },
   {
     "name": "Broom of Flying",
@@ -544,7 +584,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228372-broom-of-flying"
+    "link": "https://www.dndbeyond.com/magic-items/9228372-broom-of-flying",
+    "value": 400
   },
   {
     "name": "Candle of Invocation",
@@ -557,7 +598,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228374-candle-of-invocation"
+    "link": "https://www.dndbeyond.com/magic-items/9228374-candle-of-invocation",
+    "value": 40000
   },
   {
     "name": "Cape of the Mountebank",
@@ -570,7 +612,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228376-cape-of-the-mountebank"
+    "link": "https://www.dndbeyond.com/magic-items/9228376-cape-of-the-mountebank",
+    "value": 4000
   },
   {
     "name": "Carpet of Flying",
@@ -584,7 +627,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228381-carpet-of-flying"
+    "link": "https://www.dndbeyond.com/magic-items/9228381-carpet-of-flying",
+    "value": 40000
   },
   {
     "name": "Censer of Controlling Air Elementals",
@@ -598,7 +642,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228396-censer-of-controlling-air-elementals"
+    "link": "https://www.dndbeyond.com/magic-items/9228396-censer-of-controlling-air-elementals",
+    "value": 4000
   },
   {
     "name": "Chime of Opening",
@@ -612,7 +657,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228405-chime-of-opening"
+    "link": "https://www.dndbeyond.com/magic-items/9228405-chime-of-opening",
+    "value": 4000
   },
   {
     "name": "Circlet of Blasting",
@@ -625,7 +671,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4603-circlet-of-blasting"
+    "link": "https://www.dndbeyond.com/magic-items/4603-circlet-of-blasting",
+    "value": 400
   },
   {
     "name": "Cloak of Arachnida",
@@ -638,7 +685,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4604-cloak-of-arachnida"
+    "link": "https://www.dndbeyond.com/magic-items/4604-cloak-of-arachnida",
+    "value": 40000
   },
   {
     "name": "Cloak of Displacement",
@@ -651,7 +699,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228407-cloak-of-displacement"
+    "link": "https://www.dndbeyond.com/magic-items/9228407-cloak-of-displacement",
+    "value": 4000
   },
   {
     "name": "Cloak of Elvenkind",
@@ -664,7 +713,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228408-cloak-of-elvenkind"
+    "link": "https://www.dndbeyond.com/magic-items/9228408-cloak-of-elvenkind",
+    "value": 400
   },
   {
     "name": "Cloak of Invisibility",
@@ -677,7 +727,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9059006-cloak-of-invisibility"
+    "link": "https://www.dndbeyond.com/magic-items/9059006-cloak-of-invisibility",
+    "value": 200000
   },
   {
     "name": "Cloak of Protection",
@@ -691,7 +742,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4607-cloak-of-protection"
+    "link": "https://www.dndbeyond.com/magic-items/4607-cloak-of-protection",
+    "value": 400
   },
   {
     "name": "Cloak of the Bat",
@@ -704,7 +756,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4608-cloak-of-the-bat"
+    "link": "https://www.dndbeyond.com/magic-items/4608-cloak-of-the-bat",
+    "value": 4000
   },
   {
     "name": "Cloak of the Manta Ray",
@@ -718,7 +771,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228409-cloak-of-the-manta-ray"
+    "link": "https://www.dndbeyond.com/magic-items/9228409-cloak-of-the-manta-ray",
+    "value": 400
   },
   {
     "name": "Crystal Ball",
@@ -731,7 +785,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4610-crystal-ball"
+    "link": "https://www.dndbeyond.com/magic-items/4610-crystal-ball",
+    "value": 40000
   },
   {
     "name": "Crystal Ball of Mind Reading",
@@ -744,7 +799,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4862-crystal-ball-of-mind-reading"
+    "link": "https://www.dndbeyond.com/magic-items/4862-crystal-ball-of-mind-reading",
+    "value": 200000
   },
   {
     "name": "Crystal Ball of Telepathy",
@@ -757,7 +813,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4863-crystal-ball-of-telepathy"
+    "link": "https://www.dndbeyond.com/magic-items/4863-crystal-ball-of-telepathy",
+    "value": 200000
   },
   {
     "name": "Crystal Ball of True Seeing",
@@ -770,7 +827,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4864-crystal-ball-of-true-seeing"
+    "link": "https://www.dndbeyond.com/magic-items/4864-crystal-ball-of-true-seeing",
+    "value": 200000
   },
   {
     "name": "Cube of Force",
@@ -783,7 +841,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228411-cube-of-force"
+    "link": "https://www.dndbeyond.com/magic-items/9228411-cube-of-force",
+    "value": 4000
   },
   {
     "name": "Cubic Gate",
@@ -796,7 +855,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228413-cubic-gate"
+    "link": "https://www.dndbeyond.com/magic-items/9228413-cubic-gate",
+    "value": 200000
   },
   {
     "name": "Dagger of Venom",
@@ -809,7 +869,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228415-dagger-of-venom"
+    "link": "https://www.dndbeyond.com/magic-items/9228415-dagger-of-venom",
+    "value": 4000
   },
   {
     "name": "Dancing Sword",
@@ -823,7 +884,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5383-dancing-sword"
+    "link": "https://www.dndbeyond.com/magic-items/5383-dancing-sword",
+    "value": 40000
   },
   {
     "name": "Decanter of Endless Water",
@@ -837,7 +899,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228419-decanter-of-endless-water"
+    "link": "https://www.dndbeyond.com/magic-items/9228419-decanter-of-endless-water",
+    "value": 400
   },
   {
     "name": "Deck of Illusions",
@@ -850,7 +913,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228420-deck-of-illusions"
+    "link": "https://www.dndbeyond.com/magic-items/9228420-deck-of-illusions",
+    "value": 400
   },
   {
     "name": "Defender",
@@ -863,7 +927,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228450-defender"
+    "link": "https://www.dndbeyond.com/magic-items/9228450-defender",
+    "value": 200000
   },
   {
     "name": "Demon Armor",
@@ -876,7 +941,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228451-demon-armor"
+    "link": "https://www.dndbeyond.com/magic-items/9228451-demon-armor",
+    "value": 40000
   },
   {
     "name": "Dimensional Shackles",
@@ -889,7 +955,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228465-dimensional-shackles"
+    "link": "https://www.dndbeyond.com/magic-items/9228465-dimensional-shackles",
+    "value": 4000
   },
   {
     "name": "Dragon Orb",
@@ -915,7 +982,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228477-dragon-scale-mail"
+    "link": "https://www.dndbeyond.com/magic-items/9228477-dragon-scale-mail",
+    "value": 40000
   },
   {
     "name": "Dragon Slayer",
@@ -928,7 +996,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228520-dragon-slayer"
+    "link": "https://www.dndbeyond.com/magic-items/9228520-dragon-slayer",
+    "value": 4000
   },
   {
     "name": "Dust of Disappearance",
@@ -942,7 +1011,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228522-dust-of-disappearance"
+    "link": "https://www.dndbeyond.com/magic-items/9228522-dust-of-disappearance",
+    "value": 400
   },
   {
     "name": "Dust of Dryness",
@@ -956,7 +1026,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228523-dust-of-dryness"
+    "link": "https://www.dndbeyond.com/magic-items/9228523-dust-of-dryness",
+    "value": 400
   },
   {
     "name": "Dust of Sneezing and Choking",
@@ -970,7 +1041,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228524-dust-of-sneezing-and-choking"
+    "link": "https://www.dndbeyond.com/magic-items/9228524-dust-of-sneezing-and-choking",
+    "value": 400
   },
   {
     "name": "Dwarven Plate",
@@ -983,7 +1055,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228527-dwarven-plate"
+    "link": "https://www.dndbeyond.com/magic-items/9228527-dwarven-plate",
+    "value": 40000
   },
   {
     "name": "Dwarven Thrower",
@@ -997,7 +1070,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4627-dwarven-thrower"
+    "link": "https://www.dndbeyond.com/magic-items/4627-dwarven-thrower",
+    "value": 40000
   },
   {
     "name": "Efficient Quiver",
@@ -1011,7 +1085,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5367-quiver-of-ehlonna"
+    "link": "https://www.dndbeyond.com/magic-items/5367-quiver-of-ehlonna",
+    "value": 400
   },
   {
     "name": "Efreeti Bottle",
@@ -1024,7 +1099,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228528-efreeti-bottle"
+    "link": "https://www.dndbeyond.com/magic-items/9228528-efreeti-bottle",
+    "value": 40000
   },
   {
     "name": "Elemental Gem",
@@ -1037,7 +1113,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228536-elemental-gem"
+    "link": "https://www.dndbeyond.com/magic-items/9228536-elemental-gem",
+    "value": 400
   },
   {
     "name": "Elixir of Health",
@@ -1050,7 +1127,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5351-elixir-of-health"
+    "link": "https://www.dndbeyond.com/magic-items/5351-elixir-of-health",
+    "value": 2000
   },
   {
     "name": "Elven Chain",
@@ -1063,7 +1141,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228539-elven-chain"
+    "link": "https://www.dndbeyond.com/magic-items/9228539-elven-chain",
+    "value": 4000
   },
   {
     "name": "Energy Bow",
@@ -1076,7 +1155,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9058960-energy-bow"
+    "link": "https://www.dndbeyond.com/magic-items/9058960-energy-bow",
+    "value": 40000
   },
   {
     "name": "Eversmoking Bottle",
@@ -1089,7 +1169,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228602-eversmoking-bottle"
+    "link": "https://www.dndbeyond.com/magic-items/9228602-eversmoking-bottle",
+    "value": 400
   },
   {
     "name": "Eyes of Charming",
@@ -1102,7 +1183,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228610-eyes-of-charming"
+    "link": "https://www.dndbeyond.com/magic-items/9228610-eyes-of-charming",
+    "value": 400
   },
   {
     "name": "Eyes of Minute Seeing",
@@ -1116,7 +1198,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228611-eyes-of-minute-seeing"
+    "link": "https://www.dndbeyond.com/magic-items/9228611-eyes-of-minute-seeing",
+    "value": 400
   },
   {
     "name": "Eyes of the Eagle",
@@ -1129,7 +1212,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9276755-eyes-of-the-eagle"
+    "link": "https://www.dndbeyond.com/magic-items/9276755-eyes-of-the-eagle",
+    "value": 400
   },
   {
     "name": "Feather Token (Anchor)",
@@ -1143,7 +1227,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token",
+    "value": 400
   },
   {
     "name": "Feather Token (Bird)",
@@ -1156,7 +1241,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token",
+    "value": 4000
   },
   {
     "name": "Feather Token (Fan)",
@@ -1170,7 +1256,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token",
+    "value": 400
   },
   {
     "name": "Feather Token (Swan Boat)",
@@ -1183,7 +1270,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token",
+    "value": 4000
   },
   {
     "name": "Feather Token (Tree)",
@@ -1197,7 +1285,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token",
+    "value": 400
   },
   {
     "name": "Feather Token (Whip)",
@@ -1210,7 +1299,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token"
+    "link": "https://www.dndbeyond.com/magic-items/9228948-quaals-feather-token",
+    "value": 4000
   },
   {
     "name": "Figurine of Wondrous Power (Bronze Griffon)",
@@ -1223,7 +1313,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 4000
   },
   {
     "name": "Figurine of Wondrous Power (Ebony Fly)",
@@ -1236,7 +1327,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 4000
   },
   {
     "name": "Figurine of Wondrous Power (Golden Lions)",
@@ -1249,7 +1341,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 4000
   },
   {
     "name": "Figurine of Wondrous Power (Ivory Goats)",
@@ -1262,7 +1355,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 4000
   },
   {
     "name": "Figurine of Wondrous Power (Marble Elephant)",
@@ -1275,7 +1369,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 4000
   },
   {
     "name": "Figurine of Wondrous Power (Obsidian Steed)",
@@ -1288,7 +1383,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 40000
   },
   {
     "name": "Figurine of Wondrous Power (Onyx Dog)",
@@ -1301,7 +1397,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 4000
   },
   {
     "name": "Figurine of Wondrous Power (Serpentine Owl)",
@@ -1314,7 +1411,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 4000
   },
   {
     "name": "Figurine of Wondrous Power (Silver Raven)",
@@ -1327,7 +1425,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven"
+    "link": "https://www.dndbeyond.com/magic-items/9228620-figurine-of-wondrous-power-silver-raven",
+    "value": 400
   },
   {
     "name": "Flame Tongue",
@@ -1340,7 +1439,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228647-flame-tongue"
+    "link": "https://www.dndbeyond.com/magic-items/9228647-flame-tongue",
+    "value": 4000
   },
   {
     "name": "Folding Boat",
@@ -1354,7 +1454,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228649-folding-boat"
+    "link": "https://www.dndbeyond.com/magic-items/9228649-folding-boat",
+    "value": 4000
   },
   {
     "name": "Frost Brand",
@@ -1367,7 +1468,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228651-frost-brand"
+    "link": "https://www.dndbeyond.com/magic-items/9228651-frost-brand",
+    "value": 40000
   },
   {
     "name": "Gauntlets of Ogre Power",
@@ -1380,7 +1482,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4641-gauntlets-of-ogre-power"
+    "link": "https://www.dndbeyond.com/magic-items/4641-gauntlets-of-ogre-power",
+    "value": 400
   },
   {
     "name": "Gem of Brightness",
@@ -1393,7 +1496,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228652-gem-of-brightness"
+    "link": "https://www.dndbeyond.com/magic-items/9228652-gem-of-brightness",
+    "value": 400
   },
   {
     "name": "Gem of Seeing",
@@ -1406,7 +1510,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228653-gem-of-seeing"
+    "link": "https://www.dndbeyond.com/magic-items/9228653-gem-of-seeing",
+    "value": 4000
   },
   {
     "name": "Giant Slayer",
@@ -1419,7 +1524,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5388-giant-slayer"
+    "link": "https://www.dndbeyond.com/magic-items/5388-giant-slayer",
+    "value": 4000
   },
   {
     "name": "Glamoured Studded Leather",
@@ -1432,7 +1538,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4645-glamoured-studded-leather"
+    "link": "https://www.dndbeyond.com/magic-items/4645-glamoured-studded-leather",
+    "value": 4000
   },
   {
     "name": "Gloves of Missile Snaring",
@@ -1445,7 +1552,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228697-gloves-of-missile-snaring"
+    "link": "https://www.dndbeyond.com/magic-items/9228697-gloves-of-missile-snaring",
+    "value": 400
   },
   {
     "name": "Gloves of Swimming and Climbing",
@@ -1458,7 +1566,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4647-gloves-of-swimming-and-climbing"
+    "link": "https://www.dndbeyond.com/magic-items/4647-gloves-of-swimming-and-climbing",
+    "value": 400
   },
   {
     "name": "Gloves of Thievery",
@@ -1471,7 +1580,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5352-gloves-of-thievery"
+    "link": "https://www.dndbeyond.com/magic-items/5352-gloves-of-thievery",
+    "value": 400
   },
   {
     "name": "Goggles of Night",
@@ -1484,7 +1594,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4648-goggles-of-night"
+    "link": "https://www.dndbeyond.com/magic-items/4648-goggles-of-night",
+    "value": 400
   },
   {
     "name": "Hammer of Thunderbolts",
@@ -1497,7 +1608,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228714-hammer-of-thunderbolts"
+    "link": "https://www.dndbeyond.com/magic-items/9228714-hammer-of-thunderbolts",
+    "value": 200000
   },
   {
     "name": "Handy Haversack",
@@ -1510,7 +1622,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228722-hewards-handy-haversack"
+    "link": "https://www.dndbeyond.com/magic-items/9228722-hewards-handy-haversack",
+    "value": 4000
   },
   {
     "name": "Hat of Disguise",
@@ -1523,7 +1636,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4651-hat-of-disguise"
+    "link": "https://www.dndbeyond.com/magic-items/4651-hat-of-disguise",
+    "value": 400
   },
   {
     "name": "Hat of Many Spells",
@@ -1537,7 +1651,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9058998-hat-of-many-spells"
+    "link": "https://www.dndbeyond.com/magic-items/9058998-hat-of-many-spells",
+    "value": 40000
   },
   {
     "name": "Headband of Intellect",
@@ -1550,7 +1665,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4652-headband-of-intellect"
+    "link": "https://www.dndbeyond.com/magic-items/4652-headband-of-intellect",
+    "value": 400
   },
   {
     "name": "Helm of Brilliance",
@@ -1563,7 +1679,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228720-helm-of-brilliance"
+    "link": "https://www.dndbeyond.com/magic-items/9228720-helm-of-brilliance",
+    "value": 40000
   },
   {
     "name": "Helm of Comprehending Languages",
@@ -1577,7 +1694,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4654-helm-of-comprehending-languages"
+    "link": "https://www.dndbeyond.com/magic-items/4654-helm-of-comprehending-languages",
+    "value": 400
   },
   {
     "name": "Helm of Telepathy",
@@ -1590,7 +1708,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228721-helm-of-telepathy"
+    "link": "https://www.dndbeyond.com/magic-items/9228721-helm-of-telepathy",
+    "value": 400
   },
   {
     "name": "Helm of Teleportation",
@@ -1603,7 +1722,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4656-helm-of-teleportation"
+    "link": "https://www.dndbeyond.com/magic-items/4656-helm-of-teleportation",
+    "value": 4000
   },
   {
     "name": "Holy Avenger",
@@ -1618,7 +1738,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228774-holy-avenger"
+    "link": "https://www.dndbeyond.com/magic-items/9228774-holy-avenger",
+    "value": 200000
   },
   {
     "name": "Horn of Blasting",
@@ -1632,7 +1753,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228775-horn-of-blasting"
+    "link": "https://www.dndbeyond.com/magic-items/9228775-horn-of-blasting",
+    "value": 4000
   },
   {
     "name": "Horn of Valhalla (Silver)",
@@ -1646,7 +1768,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla"
+    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla",
+    "value": 4000
   },
   {
     "name": "Horn of Valhalla (Brass)",
@@ -1660,7 +1783,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla"
+    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla",
+    "value": 4000
   },
   {
     "name": "Horn of Valhalla (Bronze)",
@@ -1674,7 +1798,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla"
+    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla",
+    "value": 40000
   },
   {
     "name": "Horn of Valhalla (Iron)",
@@ -1688,7 +1813,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla"
+    "link": "https://www.dndbeyond.com/magic-items/9228781-horn-of-valhalla",
+    "value": 200000
   },
   {
     "name": "Horseshoes of a Zephyr",
@@ -1702,7 +1828,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228782-horseshoes-of-a-zephyr"
+    "link": "https://www.dndbeyond.com/magic-items/9228782-horseshoes-of-a-zephyr",
+    "value": 40000
   },
   {
     "name": "Horseshoes of Speed",
@@ -1716,7 +1843,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228783-horseshoes-of-speed"
+    "link": "https://www.dndbeyond.com/magic-items/9228783-horseshoes-of-speed",
+    "value": 4000
   },
   {
     "name": "Immovable Rod",
@@ -1730,7 +1858,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228785-immovable-rod"
+    "link": "https://www.dndbeyond.com/magic-items/9228785-immovable-rod",
+    "value": 400
   },
   {
     "name": "Instant Fortress",
@@ -1743,7 +1872,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228414-daerns-instant-fortress"
+    "link": "https://www.dndbeyond.com/magic-items/9228414-daerns-instant-fortress",
+    "value": 4000
   },
   {
     "name": "Ioun Stone (Absorption)",
@@ -1759,7 +1889,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 40000
   },
   {
     "name": "Ioun Stone (Agility)",
@@ -1775,7 +1906,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 40000
   },
   {
     "name": "Ioun Stone (Awareness)",
@@ -1791,7 +1923,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 4000
   },
   {
     "name": "Ioun Stone (Fortitude)",
@@ -1807,7 +1940,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 40000
   },
   {
     "name": "Ioun Stone (Greater Absorption)",
@@ -1823,7 +1957,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 200000
   },
   {
     "name": "Ioun Stone (Insight)",
@@ -1839,7 +1974,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 40000
   },
   {
     "name": "Ioun Stone (Intellect)",
@@ -1855,7 +1991,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 40000
   },
   {
     "name": "Ioun Stone (Leadership)",
@@ -1871,7 +2008,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 40000
   },
   {
     "name": "Ioun Stone (Mastery)",
@@ -1887,7 +2025,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 200000
   },
   {
     "name": "Ioun Stone (Protection)",
@@ -1903,7 +2042,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 4000
   },
   {
     "name": "Ioun Stone (Regeneration)",
@@ -1919,7 +2059,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 200000
   },
   {
     "name": "Ioun Stone (Reserve)",
@@ -1935,7 +2076,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 4000
   },
   {
     "name": "Ioun Stone (Strength)",
@@ -1951,7 +2093,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 40000
   },
   {
     "name": "Ioun Stone (Sustenance)",
@@ -1967,7 +2110,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve"
+    "link": "https://www.dndbeyond.com/magic-items/9228800-ioun-stone-of-reserve",
+    "value": 4000
   },
   {
     "name": "Iron Bands",
@@ -1980,7 +2124,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228805-iron-bands-of-bilarro"
+    "link": "https://www.dndbeyond.com/magic-items/9228805-iron-bands-of-bilarro",
+    "value": 4000
   },
   {
     "name": "Iron Flask",
@@ -1993,7 +2138,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228806-iron-flask"
+    "link": "https://www.dndbeyond.com/magic-items/9228806-iron-flask",
+    "value": 200000
   },
   {
     "name": "Javelin of Lightning",
@@ -2006,7 +2152,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228807-javelin-of-lightning"
+    "link": "https://www.dndbeyond.com/magic-items/9228807-javelin-of-lightning",
+    "value": 400
   },
   {
     "name": "Lantern of Revealing",
@@ -2020,7 +2167,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228811-lantern-of-revealing"
+    "link": "https://www.dndbeyond.com/magic-items/9228811-lantern-of-revealing",
+    "value": 400
   },
   {
     "name": "Luck Blade",
@@ -2033,7 +2181,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228832-luck-blade"
+    "link": "https://www.dndbeyond.com/magic-items/9228832-luck-blade",
+    "value": 200000
   },
   {
     "name": "Mace of Disruption",
@@ -2047,7 +2196,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4670-mace-of-disruption"
+    "link": "https://www.dndbeyond.com/magic-items/4670-mace-of-disruption",
+    "value": 4000
   },
   {
     "name": "Mace of Smiting",
@@ -2061,7 +2211,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4671-mace-of-smiting"
+    "link": "https://www.dndbeyond.com/magic-items/4671-mace-of-smiting",
+    "value": 4000
   },
   {
     "name": "Mace of Terror",
@@ -2075,7 +2226,8 @@
       "armaments",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228835-mace-of-terror"
+    "link": "https://www.dndbeyond.com/magic-items/9228835-mace-of-terror",
+    "value": 4000
   },
   {
     "name": "Mantle of Spell Resistance",
@@ -2088,7 +2240,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4673-mantle-of-spell-resistance"
+    "link": "https://www.dndbeyond.com/magic-items/4673-mantle-of-spell-resistance",
+    "value": 4000
   },
   {
     "name": "Manual of Bodily Health",
@@ -2101,7 +2254,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4674-manual-of-bodily-health"
+    "link": "https://www.dndbeyond.com/magic-items/4674-manual-of-bodily-health",
+    "value": 40000
   },
   {
     "name": "Manual of Gainful Exercise",
@@ -2114,7 +2268,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4675-manual-of-gainful-exercise"
+    "link": "https://www.dndbeyond.com/magic-items/4675-manual-of-gainful-exercise",
+    "value": 40000
   },
   {
     "name": "Manual of Golems",
@@ -2127,7 +2282,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5416-manual-of-golems"
+    "link": "https://www.dndbeyond.com/magic-items/5416-manual-of-golems",
+    "value": 40000
   },
   {
     "name": "Manual of Quickness of Action",
@@ -2140,7 +2296,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4677-manual-of-quickness-of-action"
+    "link": "https://www.dndbeyond.com/magic-items/4677-manual-of-quickness-of-action",
+    "value": 40000
   },
   {
     "name": "Marvelous Pigments",
@@ -2153,7 +2310,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228905-nolzurs-marvelous-pigments"
+    "link": "https://www.dndbeyond.com/magic-items/9228905-nolzurs-marvelous-pigments",
+    "value": 40000
   },
   {
     "name": "Medallion of Thoughts",
@@ -2166,7 +2324,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9781866-medallion-of-thoughts"
+    "link": "https://www.dndbeyond.com/magic-items/9781866-medallion-of-thoughts",
+    "value": 400
   },
   {
     "name": "Mirror of Life Trapping",
@@ -2179,7 +2338,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228851-mirror-of-life-trapping"
+    "link": "https://www.dndbeyond.com/magic-items/9228851-mirror-of-life-trapping",
+    "value": 40000
   },
   {
     "name": "Mithral Armor",
@@ -2193,7 +2353,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5381-mithral-armor"
+    "link": "https://www.dndbeyond.com/magic-items/5381-mithral-armor",
+    "value": 400
   },
   {
     "name": "Mysterious Deck",
@@ -2206,7 +2367,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228421-deck-of-many-things"
+    "link": "https://www.dndbeyond.com/magic-items/9228421-deck-of-many-things",
+    "value": 200000
   },
   {
     "name": "Necklace of Adaptation",
@@ -2219,7 +2381,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4682-necklace-of-adaptation"
+    "link": "https://www.dndbeyond.com/magic-items/4682-necklace-of-adaptation",
+    "value": 400
   },
   {
     "name": "Necklace of Fireballs",
@@ -2232,7 +2395,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228861-necklace-of-fireballs"
+    "link": "https://www.dndbeyond.com/magic-items/9228861-necklace-of-fireballs",
+    "value": 4000
   },
   {
     "name": "Necklace of Prayer Beads",
@@ -2246,7 +2410,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228862-necklace-of-prayer-beads"
+    "link": "https://www.dndbeyond.com/magic-items/9228862-necklace-of-prayer-beads",
+    "value": 4000
   },
   {
     "name": "Nine Lives Stealer",
@@ -2259,7 +2424,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5394-nine-lives-stealer"
+    "link": "https://www.dndbeyond.com/magic-items/5394-nine-lives-stealer",
+    "value": 40000
   },
   {
     "name": "Oathbow",
@@ -2272,7 +2438,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228907-oathbow"
+    "link": "https://www.dndbeyond.com/magic-items/9228907-oathbow",
+    "value": 40000
   },
   {
     "name": "Oil of Etherealness",
@@ -2285,7 +2452,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4687-oil-of-etherealness"
+    "link": "https://www.dndbeyond.com/magic-items/4687-oil-of-etherealness",
+    "value": 2000
   },
   {
     "name": "Oil of Sharpness",
@@ -2299,7 +2467,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228908-oil-of-sharpness"
+    "link": "https://www.dndbeyond.com/magic-items/9228908-oil-of-sharpness",
+    "value": 20000
   },
   {
     "name": "Oil of Slipperiness",
@@ -2313,7 +2482,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228909-oil-of-slipperiness"
+    "link": "https://www.dndbeyond.com/magic-items/9228909-oil-of-slipperiness",
+    "value": 200
   },
   {
     "name": "Pearl of Power",
@@ -2328,7 +2498,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228918-pearl-of-power"
+    "link": "https://www.dndbeyond.com/magic-items/9228918-pearl-of-power",
+    "value": 400
   },
   {
     "name": "Periapt of Health",
@@ -2342,7 +2513,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228920-periapt-of-health"
+    "link": "https://www.dndbeyond.com/magic-items/9228920-periapt-of-health",
+    "value": 400
   },
   {
     "name": "Periapt of Proof against Poison",
@@ -2355,7 +2527,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9276658-periapt-of-proof-against-poison"
+    "link": "https://www.dndbeyond.com/magic-items/9276658-periapt-of-proof-against-poison",
+    "value": 4000
   },
   {
     "name": "Periapt of Wound Closure",
@@ -2368,7 +2541,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228921-periapt-of-wound-closure"
+    "link": "https://www.dndbeyond.com/magic-items/9228921-periapt-of-wound-closure",
+    "value": 400
   },
   {
     "name": "Philter of Love",
@@ -2381,7 +2555,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228922-philter-of-love"
+    "link": "https://www.dndbeyond.com/magic-items/9228922-philter-of-love",
+    "value": 200
   },
   {
     "name": "Pipes of Haunting",
@@ -2394,7 +2569,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228925-pipes-of-haunting"
+    "link": "https://www.dndbeyond.com/magic-items/9228925-pipes-of-haunting",
+    "value": 400
   },
   {
     "name": "Pipes of the Sewers",
@@ -2407,7 +2583,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228926-pipes-of-the-sewers"
+    "link": "https://www.dndbeyond.com/magic-items/9228926-pipes-of-the-sewers",
+    "value": 400
   },
   {
     "name": "Plate Armor of Etherealness",
@@ -2420,7 +2597,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228928-plate-armor-of-etherealness"
+    "link": "https://www.dndbeyond.com/magic-items/9228928-plate-armor-of-etherealness",
+    "value": 200000
   },
   {
     "name": "Portable Hole",
@@ -2434,7 +2612,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228932-portable-hole"
+    "link": "https://www.dndbeyond.com/magic-items/9228932-portable-hole",
+    "value": 4000
   },
   {
     "name": "Potion of Animal Friendship",
@@ -2448,7 +2627,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228933-potion-of-animal-friendship"
+    "link": "https://www.dndbeyond.com/magic-items/9228933-potion-of-animal-friendship",
+    "value": 200
   },
   {
     "name": "Potion of Clairvoyance",
@@ -2461,7 +2641,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4701-potion-of-clairvoyance"
+    "link": "https://www.dndbeyond.com/magic-items/4701-potion-of-clairvoyance",
+    "value": 2000
   },
   {
     "name": "Potion of Climbing",
@@ -2475,7 +2656,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4702-potion-of-climbing"
+    "link": "https://www.dndbeyond.com/magic-items/4702-potion-of-climbing",
+    "value": 50
   },
   {
     "name": "Potion of Diminution",
@@ -2489,7 +2671,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4703-potion-of-diminution"
+    "link": "https://www.dndbeyond.com/magic-items/4703-potion-of-diminution",
+    "value": 2000
   },
   {
     "name": "Potion of Flying",
@@ -2503,7 +2686,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4704-potion-of-flying"
+    "link": "https://www.dndbeyond.com/magic-items/4704-potion-of-flying",
+    "value": 20000
   },
   {
     "name": "Potion of Gaseous Form",
@@ -2517,7 +2701,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4705-potion-of-gaseous-form"
+    "link": "https://www.dndbeyond.com/magic-items/4705-potion-of-gaseous-form",
+    "value": 2000
   },
   {
     "name": "Potion of Giant Strength (hill)",
@@ -2531,7 +2716,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength",
+    "value": 200
   },
   {
     "name": "Potion of Giant Strength (frost or stone)",
@@ -2545,7 +2731,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength",
+    "value": 2000
   },
   {
     "name": "Potion of Giant Strength (fire)",
@@ -2559,7 +2746,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength",
+    "value": 2000
   },
   {
     "name": "Potion of Giant Strength (cloud)",
@@ -2573,7 +2761,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength",
+    "value": 20000
   },
   {
     "name": "Potion of Giant Strength (storm)",
@@ -2587,7 +2776,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength"
+    "link": "https://www.dndbeyond.com/magic-items/4706-potion-of-hill-giant-strength",
+    "value": 100000
   },
   {
     "name": "Potion of Growth",
@@ -2601,7 +2791,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9805016-potion-of-growth"
+    "link": "https://www.dndbeyond.com/magic-items/9805016-potion-of-growth",
+    "value": 200
   },
   {
     "name": "Potion of Healing",
@@ -2615,7 +2806,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing"
+    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing",
+    "value": 50
   },
   {
     "name": "Potion of Healing (greater)",
@@ -2629,7 +2821,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing"
+    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing",
+    "value": 200
   },
   {
     "name": "Potion of Healing (superior)",
@@ -2643,7 +2836,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing"
+    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing",
+    "value": 2000
   },
   {
     "name": "Potion of Healing (supreme)",
@@ -2657,7 +2851,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing"
+    "link": "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing",
+    "value": 20000
   },
   {
     "name": "Potion of Heroism",
@@ -2671,7 +2866,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4709-potion-of-heroism"
+    "link": "https://www.dndbeyond.com/magic-items/4709-potion-of-heroism",
+    "value": 2000
   },
   {
     "name": "Potion of Invisibility",
@@ -2684,7 +2880,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228935-potion-of-invisibility"
+    "link": "https://www.dndbeyond.com/magic-items/9228935-potion-of-invisibility",
+    "value": 2000
   },
   {
     "name": "Potion of Invulnerability",
@@ -2698,7 +2895,8 @@
       "arcana",
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5358-potion-of-invulnerability"
+    "link": "https://www.dndbeyond.com/magic-items/5358-potion-of-invulnerability",
+    "value": 2000
   },
   {
     "name": "Potion of Longevity",
@@ -2711,7 +2909,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5359-potion-of-longevity"
+    "link": "https://www.dndbeyond.com/magic-items/5359-potion-of-longevity",
+    "value": 20000
   },
   {
     "name": "Potion of Mind Reading",
@@ -2724,7 +2923,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228936-potion-of-mind-reading"
+    "link": "https://www.dndbeyond.com/magic-items/9228936-potion-of-mind-reading",
+    "value": 2000
   },
   {
     "name": "Potion of Poison",
@@ -2737,7 +2937,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228937-potion-of-poison"
+    "link": "https://www.dndbeyond.com/magic-items/9228937-potion-of-poison",
+    "value": 200
   },
   {
     "name": "Potion of Resistance",
@@ -2751,7 +2952,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5419-potion-of-resistance"
+    "link": "https://www.dndbeyond.com/magic-items/5419-potion-of-resistance",
+    "value": 200
   },
   {
     "name": "Potion of Speed",
@@ -2765,7 +2967,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228939-potion-of-speed"
+    "link": "https://www.dndbeyond.com/magic-items/9228939-potion-of-speed",
+    "value": 20000
   },
   {
     "name": "Potion of Vitality",
@@ -2779,7 +2982,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5360-potion-of-vitality"
+    "link": "https://www.dndbeyond.com/magic-items/5360-potion-of-vitality",
+    "value": 20000
   },
   {
     "name": "Potion of Water Breathing",
@@ -2793,7 +2997,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228940-potion-of-water-breathing"
+    "link": "https://www.dndbeyond.com/magic-items/9228940-potion-of-water-breathing",
+    "value": 200
   },
   {
     "name": "Quarterstaff of the Acrobat",
@@ -2806,7 +3011,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9058897-quarterstaff-of-the-acrobat"
+    "link": "https://www.dndbeyond.com/magic-items/9058897-quarterstaff-of-the-acrobat",
+    "value": 40000
   },
   {
     "name": "Ring of Animal Influence",
@@ -2819,7 +3025,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228958-ring-of-animal-influence"
+    "link": "https://www.dndbeyond.com/magic-items/9228958-ring-of-animal-influence",
+    "value": 4000
   },
   {
     "name": "Ring of Djinni Summoning",
@@ -2832,7 +3039,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228959-ring-of-djinni-summoning"
+    "link": "https://www.dndbeyond.com/magic-items/9228959-ring-of-djinni-summoning",
+    "value": 200000
   },
   {
     "name": "Ring of Elemental Command",
@@ -2845,7 +3053,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228964-ring-of-elemental-command"
+    "link": "https://www.dndbeyond.com/magic-items/9228964-ring-of-elemental-command",
+    "value": 200000
   },
   {
     "name": "Ring of Evasion",
@@ -2858,7 +3067,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4720-ring-of-evasion"
+    "link": "https://www.dndbeyond.com/magic-items/4720-ring-of-evasion",
+    "value": 4000
   },
   {
     "name": "Ring of Feather Falling",
@@ -2871,7 +3081,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4721-ring-of-feather-falling"
+    "link": "https://www.dndbeyond.com/magic-items/4721-ring-of-feather-falling",
+    "value": 4000
   },
   {
     "name": "Ring of Free Action",
@@ -2884,7 +3095,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4722-ring-of-free-action"
+    "link": "https://www.dndbeyond.com/magic-items/4722-ring-of-free-action",
+    "value": 4000
   },
   {
     "name": "Ring of Invisibility",
@@ -2897,7 +3109,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228965-ring-of-invisibility"
+    "link": "https://www.dndbeyond.com/magic-items/9228965-ring-of-invisibility",
+    "value": 200000
   },
   {
     "name": "Ring of Jumping",
@@ -2910,7 +3123,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228966-ring-of-jumping"
+    "link": "https://www.dndbeyond.com/magic-items/9228966-ring-of-jumping",
+    "value": 400
   },
   {
     "name": "Ring of Mind Shielding",
@@ -2923,7 +3137,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228967-ring-of-mind-shielding"
+    "link": "https://www.dndbeyond.com/magic-items/9228967-ring-of-mind-shielding",
+    "value": 400
   },
   {
     "name": "Ring of Protection",
@@ -2936,7 +3151,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4726-ring-of-protection"
+    "link": "https://www.dndbeyond.com/magic-items/4726-ring-of-protection",
+    "value": 4000
   },
   {
     "name": "Ring of Regeneration",
@@ -2949,7 +3165,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4727-ring-of-regeneration"
+    "link": "https://www.dndbeyond.com/magic-items/4727-ring-of-regeneration",
+    "value": 40000
   },
   {
     "name": "Ring of Resistance",
@@ -2962,7 +3179,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9341408-ring-of-resistance"
+    "link": "https://www.dndbeyond.com/magic-items/9341408-ring-of-resistance",
+    "value": 4000
   },
   {
     "name": "Ring of Shooting Stars",
@@ -2975,7 +3193,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228968-ring-of-shooting-stars"
+    "link": "https://www.dndbeyond.com/magic-items/9228968-ring-of-shooting-stars",
+    "value": 40000
   },
   {
     "name": "Ring of Spell Storing",
@@ -2989,7 +3208,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4730-ring-of-spell-storing"
+    "link": "https://www.dndbeyond.com/magic-items/4730-ring-of-spell-storing",
+    "value": 4000
   },
   {
     "name": "Ring of Spell Turning",
@@ -3002,7 +3222,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228969-ring-of-spell-turning"
+    "link": "https://www.dndbeyond.com/magic-items/9228969-ring-of-spell-turning",
+    "value": 200000
   },
   {
     "name": "Ring of Swimming",
@@ -3015,7 +3236,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4732-ring-of-swimming"
+    "link": "https://www.dndbeyond.com/magic-items/4732-ring-of-swimming",
+    "value": 400
   },
   {
     "name": "Ring of Telekinesis",
@@ -3028,7 +3250,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228970-ring-of-telekinesis"
+    "link": "https://www.dndbeyond.com/magic-items/9228970-ring-of-telekinesis",
+    "value": 40000
   },
   {
     "name": "Ring of the Ram",
@@ -3041,7 +3264,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228971-ring-of-the-ram"
+    "link": "https://www.dndbeyond.com/magic-items/9228971-ring-of-the-ram",
+    "value": 4000
   },
   {
     "name": "Ring of Three Wishes",
@@ -3054,7 +3278,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4735-ring-of-three-wishes"
+    "link": "https://www.dndbeyond.com/magic-items/4735-ring-of-three-wishes",
+    "value": 200000
   },
   {
     "name": "Ring of Warmth",
@@ -3067,7 +3292,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228972-ring-of-warmth"
+    "link": "https://www.dndbeyond.com/magic-items/9228972-ring-of-warmth",
+    "value": 400
   },
   {
     "name": "Ring of Water Walking",
@@ -3080,7 +3306,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228973-ring-of-water-walking"
+    "link": "https://www.dndbeyond.com/magic-items/9228973-ring-of-water-walking",
+    "value": 400
   },
   {
     "name": "Ring of X-ray Vision",
@@ -3093,7 +3320,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228974-ring-of-x-ray-vision"
+    "link": "https://www.dndbeyond.com/magic-items/9228974-ring-of-x-ray-vision",
+    "value": 4000
   },
   {
     "name": "Robe of Eyes",
@@ -3106,7 +3334,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228976-robe-of-eyes"
+    "link": "https://www.dndbeyond.com/magic-items/9228976-robe-of-eyes",
+    "value": 4000
   },
   {
     "name": "Robe of Scintillating Colors",
@@ -3119,7 +3348,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228977-robe-of-scintillating-colors"
+    "link": "https://www.dndbeyond.com/magic-items/9228977-robe-of-scintillating-colors",
+    "value": 40000
   },
   {
     "name": "Robe of Stars",
@@ -3132,7 +3362,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228978-robe-of-stars"
+    "link": "https://www.dndbeyond.com/magic-items/9228978-robe-of-stars",
+    "value": 40000
   },
   {
     "name": "Robe of the Archmagi",
@@ -3146,7 +3377,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4742-robe-of-the-archmagi"
+    "link": "https://www.dndbeyond.com/magic-items/4742-robe-of-the-archmagi",
+    "value": 200000
   },
   {
     "name": "Robe of Useful Items",
@@ -3160,7 +3392,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228979-robe-of-useful-items"
+    "link": "https://www.dndbeyond.com/magic-items/9228979-robe-of-useful-items",
+    "value": 400
   },
   {
     "name": "Rod of Absorption",
@@ -3173,7 +3406,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4744-rod-of-absorption"
+    "link": "https://www.dndbeyond.com/magic-items/4744-rod-of-absorption",
+    "value": 40000
   },
   {
     "name": "Rod of Alertness",
@@ -3186,7 +3420,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228980-rod-of-alertness"
+    "link": "https://www.dndbeyond.com/magic-items/9228980-rod-of-alertness",
+    "value": 40000
   },
   {
     "name": "Rod of Lordly Might",
@@ -3199,7 +3434,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228981-rod-of-lordly-might"
+    "link": "https://www.dndbeyond.com/magic-items/9228981-rod-of-lordly-might",
+    "value": 200000
   },
   {
     "name": "Rod of Resurrection",
@@ -3212,7 +3448,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/10609326-rod-of-resurrection"
+    "link": "https://www.dndbeyond.com/magic-items/10609326-rod-of-resurrection",
+    "value": 200000
   },
   {
     "name": "Rod of Rulership",
@@ -3225,7 +3462,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228982-rod-of-rulership"
+    "link": "https://www.dndbeyond.com/magic-items/9228982-rod-of-rulership",
+    "value": 4000
   },
   {
     "name": "Rod of Security",
@@ -3238,7 +3476,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228983-rod-of-security"
+    "link": "https://www.dndbeyond.com/magic-items/9228983-rod-of-security",
+    "value": 40000
   },
   {
     "name": "Rope of Climbing",
@@ -3252,7 +3491,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228988-rope-of-climbing"
+    "link": "https://www.dndbeyond.com/magic-items/9228988-rope-of-climbing",
+    "value": 400
   },
   {
     "name": "Rope of Entanglement",
@@ -3265,7 +3505,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228989-rope-of-entanglement"
+    "link": "https://www.dndbeyond.com/magic-items/9228989-rope-of-entanglement",
+    "value": 4000
   },
   {
     "name": "Scarab of Protection",
@@ -3278,7 +3519,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9228997-scarab-of-protection"
+    "link": "https://www.dndbeyond.com/magic-items/9228997-scarab-of-protection",
+    "value": 200000
   },
   {
     "name": "Scimitar of Speed",
@@ -3291,7 +3533,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4752-scimitar-of-speed"
+    "link": "https://www.dndbeyond.com/magic-items/4752-scimitar-of-speed",
+    "value": 40000
   },
   {
     "name": "Sending Stones",
@@ -3305,7 +3548,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9180147-sending-stones"
+    "link": "https://www.dndbeyond.com/magic-items/9180147-sending-stones",
+    "value": 400
   },
   {
     "name": "Sentinel Shield",
@@ -3318,7 +3562,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5403-sentinel-shield"
+    "link": "https://www.dndbeyond.com/magic-items/5403-sentinel-shield",
+    "value": 400
   },
   {
     "name": "Shield, +1",
@@ -3331,7 +3576,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4753-shield-1"
+    "link": "https://www.dndbeyond.com/magic-items/4753-shield-1",
+    "value": 400
   },
   {
     "name": "Shield, +2",
@@ -3344,7 +3590,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5157-shield-2"
+    "link": "https://www.dndbeyond.com/magic-items/5157-shield-2",
+    "value": 4000
   },
   {
     "name": "Shield, +3",
@@ -3357,7 +3604,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5158-shield-3"
+    "link": "https://www.dndbeyond.com/magic-items/5158-shield-3",
+    "value": 40000
   },
   {
     "name": "Shield of Missile Attraction",
@@ -3370,7 +3618,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4754-shield-of-missile-attraction"
+    "link": "https://www.dndbeyond.com/magic-items/4754-shield-of-missile-attraction",
+    "value": 4000
   },
   {
     "name": "Shield of the Cavalier",
@@ -3383,7 +3632,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9058943-shield-of-the-cavalier"
+    "link": "https://www.dndbeyond.com/magic-items/9058943-shield-of-the-cavalier",
+    "value": 40000
   },
   {
     "name": "Slippers of Spider Climbing",
@@ -3396,7 +3646,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4755-slippers-of-spider-climbing"
+    "link": "https://www.dndbeyond.com/magic-items/4755-slippers-of-spider-climbing",
+    "value": 400
   },
   {
     "name": "Sovereign Glue",
@@ -3410,7 +3661,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229074-sovereign-glue"
+    "link": "https://www.dndbeyond.com/magic-items/9229074-sovereign-glue",
+    "value": 200000
   },
   {
     "name": "Spellguard Shield",
@@ -3423,7 +3675,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4757-spellguard-shield"
+    "link": "https://www.dndbeyond.com/magic-items/4757-spellguard-shield",
+    "value": 40000
   },
   {
     "name": "Spell Scroll (Cantrip)",
@@ -3437,7 +3690,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 50
   },
   {
     "name": "Spell Scroll (Level 1)",
@@ -3451,7 +3705,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 50
   },
   {
     "name": "Spell Scroll (Level 2)",
@@ -3465,7 +3720,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 200
   },
   {
     "name": "Spell Scroll (Level 3)",
@@ -3479,7 +3735,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 200
   },
   {
     "name": "Spell Scroll (Level 4)",
@@ -3493,7 +3750,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 2000
   },
   {
     "name": "Spell Scroll (Level 5)",
@@ -3507,7 +3765,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 2000
   },
   {
     "name": "Spell Scroll (Level 6)",
@@ -3521,7 +3780,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 20000
   },
   {
     "name": "Spell Scroll (Level 7)",
@@ -3535,7 +3795,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 20000
   },
   {
     "name": "Spell Scroll (Level 8)",
@@ -3549,7 +3810,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 20000
   },
   {
     "name": "Spell Scroll (Level 9)",
@@ -3563,7 +3825,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll"
+    "link": "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "value": 100000
   },
   {
     "name": "Sphere of Annihilation",
@@ -3577,7 +3840,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229086-sphere-of-annihilation"
+    "link": "https://www.dndbeyond.com/magic-items/9229086-sphere-of-annihilation",
+    "value": 200000
   },
   {
     "name": "Staff of Charming",
@@ -3592,7 +3856,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229093-staff-of-charming"
+    "link": "https://www.dndbeyond.com/magic-items/9229093-staff-of-charming",
+    "value": 4000
   },
   {
     "name": "Staff of Fire",
@@ -3607,7 +3872,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229094-staff-of-fire"
+    "link": "https://www.dndbeyond.com/magic-items/9229094-staff-of-fire",
+    "value": 40000
   },
   {
     "name": "Staff of Frost",
@@ -3622,7 +3888,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229096-staff-of-frost"
+    "link": "https://www.dndbeyond.com/magic-items/9229096-staff-of-frost",
+    "value": 40000
   },
   {
     "name": "Staff of Healing",
@@ -3637,7 +3904,8 @@
       "implements",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229097-staff-of-healing"
+    "link": "https://www.dndbeyond.com/magic-items/9229097-staff-of-healing",
+    "value": 4000
   },
   {
     "name": "Staff of Power",
@@ -3651,7 +3919,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229098-staff-of-power"
+    "link": "https://www.dndbeyond.com/magic-items/9229098-staff-of-power",
+    "value": 40000
   },
   {
     "name": "Staff of Striking",
@@ -3664,7 +3933,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4765-staff-of-striking"
+    "link": "https://www.dndbeyond.com/magic-items/4765-staff-of-striking",
+    "value": 40000
   },
   {
     "name": "Staff of Swarming Insects",
@@ -3679,7 +3949,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229099-staff-of-swarming-insects"
+    "link": "https://www.dndbeyond.com/magic-items/9229099-staff-of-swarming-insects",
+    "value": 4000
   },
   {
     "name": "Staff of the Magi",
@@ -3693,7 +3964,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229101-staff-of-the-magi"
+    "link": "https://www.dndbeyond.com/magic-items/9229101-staff-of-the-magi",
+    "value": 200000
   },
   {
     "name": "Staff of the Python",
@@ -3707,7 +3979,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229102-staff-of-the-python"
+    "link": "https://www.dndbeyond.com/magic-items/9229102-staff-of-the-python",
+    "value": 400
   },
   {
     "name": "Staff of the Woodlands",
@@ -3721,7 +3994,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229103-staff-of-the-woodlands"
+    "link": "https://www.dndbeyond.com/magic-items/9229103-staff-of-the-woodlands",
+    "value": 4000
   },
   {
     "name": "Staff of Thunder and Lightning",
@@ -3735,7 +4009,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229104-staff-of-thunder-and-lightning"
+    "link": "https://www.dndbeyond.com/magic-items/9229104-staff-of-thunder-and-lightning",
+    "value": 40000
   },
   {
     "name": "Staff of Withering",
@@ -3749,7 +4024,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4771-staff-of-withering"
+    "link": "https://www.dndbeyond.com/magic-items/4771-staff-of-withering",
+    "value": 4000
   },
   {
     "name": "Stone of Controlling Earth Elementals",
@@ -3763,7 +4039,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229105-stone-of-controlling-earth-elementals"
+    "link": "https://www.dndbeyond.com/magic-items/9229105-stone-of-controlling-earth-elementals",
+    "value": 4000
   },
   {
     "name": "Stone of Good Luck (Luckstone)",
@@ -3776,7 +4053,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4773-stone-of-good-luck-luckstone"
+    "link": "https://www.dndbeyond.com/magic-items/4773-stone-of-good-luck-luckstone",
+    "value": 400
   },
   {
     "name": "Sun Blade",
@@ -3789,7 +4067,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229110-sun-blade"
+    "link": "https://www.dndbeyond.com/magic-items/9229110-sun-blade",
+    "value": 4000
   },
   {
     "name": "Sword of Life Stealing",
@@ -3802,7 +4081,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229113-sword-of-life-stealing"
+    "link": "https://www.dndbeyond.com/magic-items/9229113-sword-of-life-stealing",
+    "value": 4000
   },
   {
     "name": "Sword of Sharpness",
@@ -3815,7 +4095,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229114-sword-of-sharpness"
+    "link": "https://www.dndbeyond.com/magic-items/9229114-sword-of-sharpness",
+    "value": 40000
   },
   {
     "name": "Sword of Wounding",
@@ -3828,7 +4109,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229115-sword-of-wounding"
+    "link": "https://www.dndbeyond.com/magic-items/9229115-sword-of-wounding",
+    "value": 4000
   },
   {
     "name": "Talisman of Pure Good",
@@ -3842,7 +4124,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229123-talisman-of-pure-good"
+    "link": "https://www.dndbeyond.com/magic-items/9229123-talisman-of-pure-good",
+    "value": 200000
   },
   {
     "name": "Talisman of the Sphere",
@@ -3856,7 +4139,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229124-talisman-of-the-sphere"
+    "link": "https://www.dndbeyond.com/magic-items/9229124-talisman-of-the-sphere",
+    "value": 200000
   },
   {
     "name": "Talisman of Ultimate Evil",
@@ -3869,7 +4153,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229125-talisman-of-ultimate-evil"
+    "link": "https://www.dndbeyond.com/magic-items/9229125-talisman-of-ultimate-evil",
+    "value": 200000
   },
   {
     "name": "Thunderous Greatclub",
@@ -3882,7 +4167,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9058872-thunderous-greatclub"
+    "link": "https://www.dndbeyond.com/magic-items/9058872-thunderous-greatclub",
+    "value": 40000
   },
   {
     "name": "Tome of Clear Thought",
@@ -3895,7 +4181,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4781-tome-of-clear-thought"
+    "link": "https://www.dndbeyond.com/magic-items/4781-tome-of-clear-thought",
+    "value": 40000
   },
   {
     "name": "Tome of Leadership and Influence",
@@ -3908,7 +4195,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4782-tome-of-leadership-and-influence"
+    "link": "https://www.dndbeyond.com/magic-items/4782-tome-of-leadership-and-influence",
+    "value": 40000
   },
   {
     "name": "Tome of Understanding",
@@ -3921,7 +4209,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4783-tome-of-understanding"
+    "link": "https://www.dndbeyond.com/magic-items/4783-tome-of-understanding",
+    "value": 40000
   },
   {
     "name": "Trident of Fish Command",
@@ -3934,7 +4223,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4784-trident-of-fish-command"
+    "link": "https://www.dndbeyond.com/magic-items/4784-trident-of-fish-command",
+    "value": 400
   },
   {
     "name": "Universal Solvent",
@@ -3948,7 +4238,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229129-universal-solvent"
+    "link": "https://www.dndbeyond.com/magic-items/9229129-universal-solvent",
+    "value": 200000
   },
   {
     "name": "Vicious Weapon",
@@ -3961,7 +4252,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229175-vicious-weapon"
+    "link": "https://www.dndbeyond.com/magic-items/9229175-vicious-weapon",
+    "value": 4000
   },
   {
     "name": "Vorpal Sword",
@@ -3974,7 +4266,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229181-vorpal-sword"
+    "link": "https://www.dndbeyond.com/magic-items/9229181-vorpal-sword",
+    "value": 200000
   },
   {
     "name": "Wand of Binding",
@@ -3987,7 +4280,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229182-wand-of-binding"
+    "link": "https://www.dndbeyond.com/magic-items/9229182-wand-of-binding",
+    "value": 4000
   },
   {
     "name": "Wand of Enemy Detection",
@@ -4000,7 +4294,8 @@
     "themes": [
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229184-wand-of-enemy-detection"
+    "link": "https://www.dndbeyond.com/magic-items/9229184-wand-of-enemy-detection",
+    "value": 4000
   },
   {
     "name": "Wand of Fear",
@@ -4013,7 +4308,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229185-wand-of-fear"
+    "link": "https://www.dndbeyond.com/magic-items/9229185-wand-of-fear",
+    "value": 4000
   },
   {
     "name": "Wand of Fireballs",
@@ -4027,7 +4323,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229186-wand-of-fireballs"
+    "link": "https://www.dndbeyond.com/magic-items/9229186-wand-of-fireballs",
+    "value": 4000
   },
   {
     "name": "Wand of Lightning Bolts",
@@ -4041,7 +4338,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229187-wand-of-lightning-bolts"
+    "link": "https://www.dndbeyond.com/magic-items/9229187-wand-of-lightning-bolts",
+    "value": 4000
   },
   {
     "name": "Wand of Magic Detection",
@@ -4055,7 +4353,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229188-wand-of-magic-detection"
+    "link": "https://www.dndbeyond.com/magic-items/9229188-wand-of-magic-detection",
+    "value": 400
   },
   {
     "name": "Wand of Magic Missiles",
@@ -4068,7 +4367,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9237129-wand-of-magic-missiles"
+    "link": "https://www.dndbeyond.com/magic-items/9237129-wand-of-magic-missiles",
+    "value": 400
   },
   {
     "name": "Wand of Paralysis",
@@ -4082,7 +4382,8 @@
     "themes": [
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229190-wand-of-paralysis"
+    "link": "https://www.dndbeyond.com/magic-items/9229190-wand-of-paralysis",
+    "value": 4000
   },
   {
     "name": "Wand of Polymorph",
@@ -4096,7 +4397,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229191-wand-of-polymorph"
+    "link": "https://www.dndbeyond.com/magic-items/9229191-wand-of-polymorph",
+    "value": 40000
   },
   {
     "name": "Wand of Secrets",
@@ -4110,7 +4412,8 @@
       "arcana",
       "implements"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229193-wand-of-secrets"
+    "link": "https://www.dndbeyond.com/magic-items/9229193-wand-of-secrets",
+    "value": 400
   },
   {
     "name": "Wand of the War Mage, +1",
@@ -4125,7 +4428,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/4798-wand-of-the-war-mage-1"
+    "link": "https://www.dndbeyond.com/magic-items/4798-wand-of-the-war-mage-1",
+    "value": 400
   },
   {
     "name": "Wand of the War Mage, +2",
@@ -4140,7 +4444,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5218-wand-of-the-war-mage-2"
+    "link": "https://www.dndbeyond.com/magic-items/5218-wand-of-the-war-mage-2",
+    "value": 4000
   },
   {
     "name": "Wand of the War Mage, +3",
@@ -4155,7 +4460,8 @@
       "arcana",
       "relics"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5219-wand-of-the-war-mage-3"
+    "link": "https://www.dndbeyond.com/magic-items/5219-wand-of-the-war-mage-3",
+    "value": 40000
   },
   {
     "name": "Wand of Web",
@@ -4169,7 +4475,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229194-wand-of-web"
+    "link": "https://www.dndbeyond.com/magic-items/9229194-wand-of-web",
+    "value": 400
   },
   {
     "name": "Wand of Wonder",
@@ -4182,7 +4489,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229195-wand-of-wonder"
+    "link": "https://www.dndbeyond.com/magic-items/9229195-wand-of-wonder",
+    "value": 4000
   },
   {
     "name": "Weapon, +1",
@@ -4195,7 +4503,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5400-weapon-1"
+    "link": "https://www.dndbeyond.com/magic-items/5400-weapon-1",
+    "value": 400
   },
   {
     "name": "Weapon, +2",
@@ -4208,7 +4517,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5401-weapon-2"
+    "link": "https://www.dndbeyond.com/magic-items/5401-weapon-2",
+    "value": 4000
   },
   {
     "name": "Weapon, +3",
@@ -4221,7 +4531,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/5404-weapon-3"
+    "link": "https://www.dndbeyond.com/magic-items/5404-weapon-3",
+    "value": 40000
   },
   {
     "name": "Weapon of Warning",
@@ -4234,7 +4545,8 @@
     "themes": [
       "armaments"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229199-weapon-of-warning"
+    "link": "https://www.dndbeyond.com/magic-items/9229199-weapon-of-warning",
+    "value": 400
   },
   {
     "name": "Well of Many Worlds",
@@ -4247,7 +4559,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229200-well-of-many-worlds"
+    "link": "https://www.dndbeyond.com/magic-items/9229200-well-of-many-worlds",
+    "value": 200000
   },
   {
     "name": "Wind Fan",
@@ -4260,7 +4573,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/11951520-wind-fan"
+    "link": "https://www.dndbeyond.com/magic-items/11951520-wind-fan",
+    "value": 400
   },
   {
     "name": "Winged Boots",
@@ -4273,7 +4587,8 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229203-winged-boots"
+    "link": "https://www.dndbeyond.com/magic-items/9229203-winged-boots",
+    "value": 400
   },
   {
     "name": "Wings of Flying",
@@ -4286,6 +4601,7 @@
     "themes": [
       "arcana"
     ],
-    "link": "https://www.dndbeyond.com/magic-items/9229204-wings-of-flying"
+    "link": "https://www.dndbeyond.com/magic-items/9229204-wings-of-flying",
+    "value": 4000
   }
 ]

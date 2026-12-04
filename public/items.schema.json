@@ -35,6 +35,11 @@
         "type": "string",
         "enum": ["common", "uncommon", "rare", "epic", "legendary", "artifact"]
       },
+      "value": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Value in gold pieces; omitted for priceless artifacts."
+      },
       "category": {
         "type": "string",
         "enum": [

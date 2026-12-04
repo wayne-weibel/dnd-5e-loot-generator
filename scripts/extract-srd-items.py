@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Extract magic items from the D&D 5e SRD 5.2.1 PDF into JSON.
 
-Each item is emitted as {name, description, attunement, themes, rarity, category}
+Each item is emitted as {name, description, attunement, themes, rarity, category, value}
 (the dnd-5e-loot-generator items schema; themes come from scripts/classify-themes.py: the DMG tables, else the rubric). The PDF uses two text columns per
 page, so each column is cropped and read separately with `pdftotext`. All text
 is converted to ASCII (curly quotes, dashes, bullets, etc. are replaced).
@@ -32,6 +32,9 @@ TYPE_LINE = re.compile(rf"^(?:{TYPES})\b.*(?:{RARITIES})|^(?:{TYPES}) \(")
 TYPE_PREFIX = re.compile(rf"^({TYPES})\s*(\([^)]*\))?,?\s*")
 SINGLE_RARITY = re.compile(r"Common|Uncommon|Rare|Very Rare|Legendary|Artifact")
 RARITY_RENAMES = {"Very Rare": "Epic"}
+# Value in GP by lowercased rarity (SRD "Magic Item Rarities and Values"); artifacts are priceless and get no value.
+RARITY_VALUES = {"common": 100, "uncommon": 400, "rare": 4000, "epic": 40000, "legendary": 200000}
+CONSUMABLE_CATEGORIES = {"potions", "scrolls"}
 ASCII_MAP = str.maketrans({
     "\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"',
     "\u2013": "-", "\u2014": "--", "\u2212": "-", "\u2022": "*",
@@ -196,6 +199,17 @@ def split_rarities(item):
     return out
 
 
+def item_value(item):
+    """Return the item's GP value from its rarity (halved for consumables), or None if priceless.
+
+    Consumables are potions, scrolls, and ammunition.
+    """
+    value = RARITY_VALUES.get(item["rarity"])
+    if value is not None and (item["category"] in CONSUMABLE_CATEGORIES or item["name"].startswith("Ammunition")):
+        value //= 2
+    return value
+
+
 def extract(pdf, first, last):
     """Extract all magic items from pages first..last of pdf as a list of dicts.
 
@@ -213,6 +227,9 @@ def extract(pdf, first, last):
         item["rarity"] = RARITY_RENAMES.get(item["rarity"], item["rarity"]).lower()
         item["themes"] = classifier.assign(item, ref)
         classifier.assign_link(item, links)
+        value = item_value(item)
+        if value is not None:
+            item["value"] = value
     return items
 
 
