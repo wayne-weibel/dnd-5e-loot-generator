@@ -17,28 +17,9 @@
         "required": ["hasAttunement"],
         "additionalProperties": false
       },
-      "themes": {
-        "type": "array",
-        "items": {
-          "type": "string",
-          "enum": ["arcana", "armaments", "implements", "relics"]
-        },
-        "minItems": 1,
-        "uniqueItems": true
-      },
-      "link": {
-        "type": "string",
-        "format": "uri",
-        "pattern": "^https?://([a-z0-9-]+\\.)*dndbeyond\\.com(/|$)"
-      },
       "rarity": {
         "type": "string",
         "enum": ["common", "uncommon", "rare", "epic", "legendary", "artifact"]
-      },
-      "value": {
-        "type": "integer",
-        "minimum": 0,
-        "description": "Value in gold pieces; omitted for priceless artifacts."
       },
       "category": {
         "type": "string",
@@ -53,9 +34,28 @@
           "weapons",
           "wondrous"
         ]
+      },
+      "themes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": ["arcana", "armaments", "implements", "relics"]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "link": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://([a-z0-9-]+\\.)*dndbeyond\\.com(/|$)"
+      },
+      "value": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Value in gold pieces; omitted for priceless artifacts."
       }
     },
-    "required": ["name", "attunement", "themes", "rarity", "category"],
+    "required": ["name", "attunement", "rarity", "category", "themes"],
     "additionalProperties": false
   }
 
