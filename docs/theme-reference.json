@@ -1,5 +1,7 @@
 {
- "source": "D&D 2024 Dungeon Master's Guide, Random Magic Items (Arcana/Armaments/Implements/Relics Tables), parsed from a saved D&D Beyond page",
+ "title": "Random Magic Items (Arcana/Armaments/Implements/Relics Tables)",
+ "description": "This is a reference for the random magic items tables in the Dungeon Master's Guide, organized by category.",
+ "source": "https://www.dndbeyond.com/sources/dnd/dmg-2024/random-magic-items",
  "definitions": {
   "arcana": "Gemstones plus magic items of an eldritch or esoteric nature",
   "armaments": "Coins or trade bars plus magic items that are useful in battle",

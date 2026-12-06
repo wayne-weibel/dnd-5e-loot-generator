@@ -35,6 +35,11 @@ RARITY_RENAMES = {"Very Rare": "Epic"}
 # Value in GP by lowercased rarity (SRD "Magic Item Rarities and Values"); artifacts are priceless and get no value.
 RARITY_VALUES = {"common": 100, "uncommon": 400, "rare": 4000, "epic": 40000, "legendary": 200000}
 CONSUMABLE_CATEGORIES = {"potions", "scrolls"}
+SPELL_SCROLL_SCRIBE_COSTS = {
+    "cantrip": 15, "level 1": 25, "level 2": 100, "level 3": 150,
+    "level 4": 1000, "level 5": 1500, "level 6": 10000, "level 7": 12500,
+    "level 8": 15000, "level 9": 50000,
+}
 ASCII_MAP = str.maketrans({
     "\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"',
     "\u2013": "-", "\u2014": "--", "\u2212": "-", "\u2022": "*",
@@ -200,10 +205,19 @@ def split_rarities(item):
 
 
 def item_value(item):
-    """Return the item's GP value from its rarity (halved for consumables), or None if priceless.
+    """Return an item's GP purchase value, or None if it has no listed value.
 
-    Consumables are potions, scrolls, and ammunition.
+    Spell scroll values are purchase prices, exactly double their scribe costs.
+    Other consumables (potions, scrolls, and ammunition) are valued at half
+    the rarity-based price; artifacts are priceless.
     """
+    if item["category"] == "scrolls" and item["name"].startswith("Spell Scroll"):
+        match = re.fullmatch(r"Spell Scroll \((Cantrip|Level [1-9])\)", item["name"], re.IGNORECASE)
+        if not match:
+            return None
+        scribe_cost = SPELL_SCROLL_SCRIBE_COSTS[match.group(1).lower()]
+        return scribe_cost * 2
+
     value = RARITY_VALUES.get(item["rarity"])
     if value is not None and (item["category"] in CONSUMABLE_CATEGORIES or item["name"].startswith("Ammunition")):
         value //= 2

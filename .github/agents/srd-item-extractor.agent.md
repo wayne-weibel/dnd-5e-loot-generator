@@ -36,6 +36,12 @@ You are the SRD Item Extractor for this project. You turn the magic items in the
 - The rarity "Very Rare" is renamed to "Epic" (`RARITY_RENAMES` in the script), and all rarities are lowercased to match the schema enum (`common`, `uncommon`, `rare`, `epic`, `legendary`, `artifact`).
 - After a run, no item should have a `rarity` outside that enum (for example "very rare", "rarity varies", or a combined list); if one does, fix the parsing in the script.
 
+## Spell Scroll Costs
+
+- See [docs/spell-scroll-costs.md](../../docs/spell-scroll-costs.md) for the scribe-cost and purchase-price table. The table's `Scribe Cost` is not the item's `value`.
+- For extracted spell scroll variants (`Spell Scroll (Cantrip)` and `Spell Scroll (Level 1)` through `Spell Scroll (Level 9)`), `value` is the purchase price: exactly double the corresponding scribe cost.
+- Preserve the distinction: do not assign the scribe cost directly as `value`. Non-spell scrolls continue to use the normal rarity-based consumable valuation.
+
 ## Output Format
 
 - Output path and item count (317 for SRD 5.2.1 pages 209-253 after splitting).
