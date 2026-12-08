@@ -1,4 +1,4 @@
-import { useEffect, useState, type SubmitEvent } from 'react'
+import { useEffect, useRef, useState, type SubmitEvent } from 'react'
 
 import './App.css'
 
@@ -7,6 +7,11 @@ type CoinDenomination = 'GP' | 'PP' | 'SP' | 'CP'
 type ItemRarity = 'common' | 'uncommon' | 'rare' | 'epic' | 'legendary' | 'artifact'
 
 const ANY_THEME = 'any'
+const fractionalChallengeRatings = new Map([
+  ['1/8', 0.125],
+  ['1/4', 0.25],
+  ['1/2', 0.5],
+])
 const conversionDenominations = [
   { denomination: 'PP', copperValue: 1000 },
   { denomination: 'SP', copperValue: 10 },
@@ -65,11 +70,37 @@ interface CoinConversion {
 
 interface LootRequest {
   challengeRating: number
+  challengeRatingLabel: string
   theme: string
   group: LootGroup
   treasure: IndividualTreasure | HordeTreasure
   objectReplacement: ObjectReplacement | null
   coinConversion: CoinConversion | null
+}
+
+interface CleanOutputMagicItem {
+  name: string
+  rarity: ItemRarity
+  count: number
+  link?: string
+}
+
+interface CleanOutputObject {
+  name: string
+  count: number
+  value: string
+}
+
+interface CleanTreasureOutput {
+  coins: string
+  magicItems: CleanOutputMagicItem[]
+  objects: CleanOutputObject[]
+}
+
+interface CopyFeedback {
+  id: number
+  kind: 'success' | 'error'
+  message: string
 }
 
 interface CurrencyRoll {
@@ -516,6 +547,87 @@ function formatCoinPurse(
 }
 
 /**
+ * Collects coins, magic items, and objects for the final treasure list.
+ * @param request Generated loot request.
+ * @returns Structured final treasure details.
+ */
+function getCleanTreasureOutput(request: LootRequest): CleanTreasureOutput {
+  const coins = request.coinConversion
+    ? formatCoinPurse(
+      request.coinConversion.remainingGoldValue,
+      request.coinConversion.coins,
+    )
+    : request.objectReplacement
+      ? formatCoinValue(request.objectReplacement.remainingGoldValue)
+      : request.treasure.kind === 'individual'
+        ? `${formatGold(request.treasure.amount)} ${request.treasure.denomination}`
+        : `${formatGold(request.treasure.currency.amount)} GP`
+  const magicItemCounts = new Map<string, CleanOutputMagicItem>()
+
+  for (const { item, rarity } of request.treasure.itemRolls) {
+    if (!item) {
+      continue
+    }
+
+    const key = `${item.name}:${rarity}:${item.link ?? ''}`
+    const existing = magicItemCounts.get(key)
+
+    if (existing) {
+      existing.count += 1
+    } else {
+      magicItemCounts.set(key, {
+        name: item.name,
+        rarity,
+        count: 1,
+        ...(item.link ? { link: item.link } : {}),
+      })
+    }
+  }
+
+  const objects = request.objectReplacement?.selectedObjects.map(({ object, count }) => ({
+    name: object.name,
+    count,
+    value: formatCoinValue(object.value * count),
+  })) ?? []
+
+  return {
+    coins,
+    magicItems: [...magicItemCounts.values()],
+    objects,
+  }
+}
+
+/**
+ * Builds a concise, copyable text version of the final treasure list.
+ * @param request Generated loot request.
+ * @returns Plain text with Markdown links for linked magic items.
+ */
+function buildCleanOutput(request: LootRequest): string {
+  const output = getCleanTreasureOutput(request)
+  const magicItems = output.magicItems.map(
+    ({ name, rarity, count, link }) => {
+      const itemName = link ? `[${name}](${link})` : name
+      return `- ${count > 1 ? `${count} × ` : ''}${itemName} (${formatRarity(rarity)})`
+    },
+  )
+  const objects = output.objects.map(
+    ({ name, count, value }) =>
+      `- ${count > 1 ? `${count} × ` : ''}${name} (${value})`,
+  )
+
+  return [
+    'Coins',
+    `- ${output.coins}`,
+    '',
+    'Magic Items',
+    ...(magicItems.length > 0 ? magicItems : ['- None']),
+    '',
+    'Objects',
+    ...(objects.length > 0 ? objects : ['- None']),
+  ].join('\n')
+}
+
+/**
  * Gets the treasure rule that applies to a challenge rating.
  * @param challengeRating Creature challenge rating.
  * @param rules Treasure table to search.
@@ -536,6 +648,36 @@ function getTreasureRule<T extends TreasureRule>(
   }
 
   return rule
+}
+
+/**
+ * Parses supported whole-number and fractional challenge ratings.
+ * @param input User-entered challenge rating.
+ * @returns The numeric challenge rating, or null when the input is unsupported.
+ */
+function parseChallengeRating(input: string): number | null {
+  const normalized = input.trim()
+  const fractionalRating = fractionalChallengeRatings.get(normalized)
+
+  if (fractionalRating !== undefined) {
+    return fractionalRating
+  }
+
+  if (normalized === '') {
+    return null
+  }
+
+  if (/^(?:0?\.125|0?\.25|0?\.5)$/.test(normalized)) {
+    return Number(normalized)
+  }
+
+  if (!/^\d+$/.test(normalized)) {
+    return null
+  }
+
+  const numericRating = Number(normalized)
+
+  return numericRating <= 30 ? numericRating : null
 }
 
 /**
@@ -736,7 +878,8 @@ function App() {
   const [items, setItems] = useState<MagicItem[]>([])
   const [objects, setObjects] = useState<ValuableObject[]>([])
   const [selectedTheme, setSelectedTheme] = useState('')
-  const [challengeRating, setChallengeRating] = useState(0)
+  const [challengeRating, setChallengeRating] = useState('0')
+  const [challengeRatingError, setChallengeRatingError] = useState('')
   const [group, setGroup] = useState<LootGroup>('individual')
   const [request, setRequest] = useState<LootRequest | null>(null)
   const [loadError, setLoadError] = useState('')
@@ -747,6 +890,8 @@ function App() {
   const [replacementPercentage, setReplacementPercentage] = useState(25)
   const [convertRemainingValue, setConvertRemainingValue] = useState(false)
   const [conversionPercentage, setConversionPercentage] = useState(25)
+  const [copyFeedback, setCopyFeedback] = useState<CopyFeedback | null>(null)
+  const copyFeedbackId = useRef(0)
 
   useEffect(() => {
     const controller = new AbortController()
@@ -852,18 +997,27 @@ function App() {
    */
   function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault()
+    const parsedChallengeRating = parseChallengeRating(challengeRating)
 
     if (
-      !selectedTheme
+      parsedChallengeRating === null
+      || !selectedTheme
       || items.length === 0
       || (replaceWithObjects && objects.length === 0)
     ) {
+      if (parsedChallengeRating === null) {
+        setChallengeRatingError(
+          'Enter a whole number from 0 to 30, or 1/8, 1/4, or 1/2 (0.125, 0.25, 0.5).',
+        )
+      }
+
       return
     }
 
+    setChallengeRatingError('')
     const treasure = group === 'individual'
-      ? rollIndividualTreasure(challengeRating, selectedTheme, items)
-      : rollHordeTreasure(challengeRating, selectedTheme, items)
+      ? rollIndividualTreasure(parsedChallengeRating, selectedTheme, items)
+      : rollHordeTreasure(parsedChallengeRating, selectedTheme, items)
     const totalGoldValue = treasure.kind === 'individual'
       ? treasure.amount * (treasure.denomination === 'PP' ? 10 : 1)
       : treasure.currency.amount
@@ -872,8 +1026,10 @@ function App() {
       : null
     const remainingGoldValue = objectReplacement?.remainingGoldValue ?? totalGoldValue
 
+    setCopyFeedback(null)
     setRequest({
-      challengeRating,
+      challengeRating: parsedChallengeRating,
+      challengeRatingLabel: challengeRating.trim(),
       theme: selectedTheme,
       group,
       treasure,
@@ -883,6 +1039,45 @@ function App() {
         : null,
     })
   }
+
+  /**
+   * Shows transient feedback after a clipboard operation.
+   * @param kind Whether the operation succeeded or failed.
+   * @param message Feedback to display in the toast.
+   */
+  function showCopyFeedback(kind: CopyFeedback['kind'], message: string) {
+    copyFeedbackId.current += 1
+    setCopyFeedback({ id: copyFeedbackId.current, kind, message })
+  }
+
+  /**
+   * Copies the generated treasure list and updates accessible feedback.
+   * @returns A promise that resolves when copying completes.
+   */
+  async function handleCopyOutput() {
+    if (!request) {
+      return
+    }
+
+    if (!navigator.clipboard) {
+      showCopyFeedback('error', 'Clipboard access is unavailable in this browser.')
+      return
+    }
+
+    try {
+      await navigator.clipboard.writeText(buildCleanOutput(request))
+      showCopyFeedback('success', 'Treasure list copied.')
+    } catch (error) {
+      showCopyFeedback(
+        'error',
+        error instanceof Error
+          ? `Could not copy treasure list: ${error.message}`
+          : 'Could not copy treasure list.',
+      )
+    }
+  }
+
+  const cleanOutput = request ? getCleanTreasureOutput(request) : null
 
   return (
     <main className="app-shell">
@@ -900,7 +1095,7 @@ function App() {
       <section className="intro" aria-labelledby="page-title">
         <h1 id="page-title">THE TREASURE VAULT</h1>
         <p className="intro-copy">
-          Set the scene. We’ll help you find treasure worthy of the tale.
+          Set the scene. We'll help you find treasure worthy of the tale.
         </p>
       </section>
 
@@ -914,39 +1109,60 @@ function App() {
             </div>
           </div>
 
-          <label className="field-label" htmlFor="challenge-rating">
-            Challenge rating
-            <span className="field-hint">CR</span>
-          </label>
-          <select
-            id="challenge-rating"
-            className="select-control"
-            value={challengeRating}
-            onChange={(event) => setChallengeRating(Number(event.target.value))}
-          >
-            {Array.from({ length: 31 }, (_, rating) => (
-              <option key={rating} value={rating}>{rating}</option>
-            ))}
-          </select>
+          <div className="field-row">
+            <div className="field-group">
+              <label className="field-label" htmlFor="challenge-rating">
+                Challenge rating
+                <span className="field-hint">CR</span>
+              </label>
+              <input
+                id="challenge-rating"
+                className="select-control"
+                type="text"
+                inputMode="text"
+                autoComplete="off"
+                placeholder="0-30, 1/8, 1/4, 1/2"
+                title="Enter a whole number from 0 to 30, or 1/8, 1/4, 1/2, 0.125, 0.25, or 0.5."
+                aria-invalid={Boolean(challengeRatingError)}
+                aria-describedby={challengeRatingError ? 'challenge-rating-error' : undefined}
+                value={challengeRating}
+                onChange={(event) => {
+                  const value = event.target.value
+                  setChallengeRating(value)
 
-          <label className="field-label" htmlFor="theme">
-            Treasure theme
-          </label>
-          <select
-            id="theme"
-            className="select-control"
-            value={selectedTheme}
-            onChange={(event) => setSelectedTheme(event.target.value)}
-            disabled={isLoading || themes.length === 0 || Boolean(loadError)}
-            required
-          >
-            <option value={ANY_THEME}>Any</option>
-            {themes.map((theme) => (
-              <option key={theme} value={theme}>
-                {theme.charAt(0).toUpperCase() + theme.slice(1)}
-              </option>
-            ))}
-          </select>
+                  if (parseChallengeRating(value) !== null) {
+                    setChallengeRatingError('')
+                  }
+                }}
+              />
+              {challengeRatingError && (
+                <p id="challenge-rating-error" className="error-message" role="alert">
+                  {challengeRatingError}
+                </p>
+              )}
+            </div>
+
+            <div className="field-group">
+              <label className="field-label" htmlFor="theme">
+                Treasure theme
+              </label>
+              <select
+                id="theme"
+                className="select-control"
+                value={selectedTheme}
+                onChange={(event) => setSelectedTheme(event.target.value)}
+                disabled={isLoading || themes.length === 0 || Boolean(loadError)}
+                required
+              >
+                <option value={ANY_THEME}>Any</option>
+                {themes.map((theme) => (
+                  <option key={theme} value={theme}>
+                    {theme.charAt(0).toUpperCase() + theme.slice(1)}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
           {loadError && <p className="error-message" role="alert">{loadError}</p>}
 
           <fieldset className="group-options">
@@ -963,7 +1179,6 @@ function App() {
                 <span className="radio-icon" aria-hidden="true">♙</span>
                 <span>
                   <strong>Individual</strong>
-                  <small>a single creature or a small group</small>
                 </span>
               </label>
               <label className={`radio-card ${group === 'horde' ? 'is-selected' : ''}`}>
@@ -977,10 +1192,14 @@ function App() {
                 <span className="radio-icon" aria-hidden="true">♟</span>
                 <span>
                   <strong>Horde</strong>
-                  <small>the accumulated wealth of a large group of creatures or the belongings of a single powerful creature that hoards valuables</small>
                 </span>
               </label>
             </div>
+            <p className="loot-type-subtext">
+              {group === 'individual'
+                ? 'Loot for a single creature or a small group.'
+                : 'Accumulated wealth from a large group or a powerful creature that hoards valuables.'}
+            </p>
           </fieldset>
 
           <div className="object-substitution">
@@ -1090,7 +1309,7 @@ function App() {
                     : `${formatGold(request.treasure.currency.amount)} ${request.treasure.currency.denomination}`}
               </h2>
               <p>
-                <strong>CR {request.challengeRating}</strong>
+                <strong>CR {request.challengeRatingLabel}</strong>
                 <span className="summary-divider">·</span>
                 <strong>{request.theme === ANY_THEME ? 'Any' : request.theme}</strong>
                 <span className="summary-divider">·</span>
@@ -1203,7 +1422,102 @@ function App() {
           <div className="preview-footer">
           </div>
         </aside>
+
+        <section className="final-output-card" aria-labelledby="final-output-title">
+          <div className="final-output-header">
+            <div>
+              <p className="eyebrow">READY TO USE</p>
+              <h2 id="final-output-title">Final treasure list</h2>
+            </div>
+            <button
+              className="final-output-copy"
+              type="button"
+              aria-label="Copy treasure list"
+              title="Copy list"
+              disabled={!request}
+              onClick={() => void handleCopyOutput()}
+            >
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <rect x="8" y="8" width="12" height="12" rx="2" />
+                <path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" />
+              </svg>
+            </button>
+          </div>
+          {cleanOutput ? (
+            <div className="final-output-text">
+              <section className="final-output-group" aria-labelledby="final-coins-title">
+                <h3 id="final-coins-title">Coins</h3>
+                <ul>
+                  <li>{cleanOutput.coins}</li>
+                </ul>
+              </section>
+              <section className="final-output-group" aria-labelledby="final-items-title">
+                <h3 id="final-items-title">Magic items</h3>
+                {cleanOutput.magicItems.length > 0 ? (
+                  <ul>
+                    {cleanOutput.magicItems.map(({ name, rarity, count, link }) => (
+                      <li key={`${name}:${rarity}:${link ?? ''}`}>
+                        {count > 1 && <>{count} × </>}
+                        {link ? (
+                          <a href={link} target="_blank" rel="noreferrer">{name}</a>
+                        ) : (
+                          name
+                        )}
+                        {' '}({formatRarity(rarity)})
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p>None</p>
+                )}
+              </section>
+              <section className="final-output-group" aria-labelledby="final-objects-title">
+                <h3 id="final-objects-title">Objects</h3>
+                {cleanOutput.objects.length > 0 ? (
+                  <ul>
+                    {cleanOutput.objects.map(({ name, count, value }) => (
+                      <li key={`${name}:${count}:${value}`}>
+                        {count > 1 && <>{count} × </>}
+                        {name} ({value})
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p>None</p>
+                )}
+              </section>
+            </div>
+          ) : (
+            <p className="final-output-empty">
+              Generate treasure to see a clean, copyable list of coins, magic items, and objects.
+            </p>
+          )}
+        </section>
       </section>
+
+      {copyFeedback && (
+        <div
+          key={copyFeedback.id}
+          className={`copy-toast is-${copyFeedback.kind}`}
+          role={copyFeedback.kind === 'error' ? 'alert' : 'status'}
+          aria-live={copyFeedback.kind === 'error' ? 'assertive' : 'polite'}
+          onAnimationEnd={() => {
+            setCopyFeedback((current) =>
+              current?.id === copyFeedback.id ? null : current,
+            )
+          }}
+        >
+          {copyFeedback.message}
+        </div>
+      )}
 
       <footer className="page-footer">
         <span>MADE FOR THE STORIES YOU TELL</span>
