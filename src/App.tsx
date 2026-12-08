@@ -7,6 +7,13 @@ type CoinDenomination = 'GP' | 'PP' | 'SP' | 'CP'
 type ItemRarity = 'common' | 'uncommon' | 'rare' | 'epic' | 'legendary' | 'artifact'
 
 const ANY_THEME = 'any'
+const objectCategoryLabels: Record<string, string> = {
+  'gemstones': 'Gemstones',
+  'trade-bars': 'Trade Bars',
+  'trade-goods': 'Trade Goods',
+  'art-objects': 'Art Objects',
+}
+const objectCategoryOrder = ['gemstones', 'trade-bars', 'trade-goods', 'art-objects']
 const fractionalChallengeRatings = new Map([
   ['1/8', 0.125],
   ['1/4', 0.25],
@@ -87,12 +94,13 @@ interface CleanOutputMagicItem {
 
 interface CleanOutputObject {
   name: string
+  category: string
   count: number
   value: string
 }
 
 interface CleanTreasureOutput {
-  coins: string
+  coins: string[]
   magicItems: CleanOutputMagicItem[]
   objects: CleanOutputObject[]
 }
@@ -152,7 +160,7 @@ interface IndividualTreasureRule extends TreasureRule {
   itemCountModifier: number
 }
 
-interface HordeRule extends TreasureRule {
+interface HordeTreasureRule extends TreasureRule {
   itemCountDieSides: number
   itemCountModifier: number
   rarityThresholds: RarityThreshold[]
@@ -209,7 +217,7 @@ const individualTreasureRules: IndividualTreasureRule[] = [
   },
 ]
 
-const hordeTreasureRules: HordeRule[] = [
+const hordeTreasureRules: HordeTreasureRule[] = [
   {
     minCR: 0,
     maxCR: 4,
@@ -532,6 +540,19 @@ function formatCoinPurse(
   remainingGoldValue: number,
   convertedCoins: CoinConversion['coins'],
 ): string {
+  return formatCoinDenominations(remainingGoldValue, convertedCoins).join(', ')
+}
+
+/**
+ * Formats coin balances as one entry per nonzero denomination.
+ * @param remainingGoldValue Balance remaining in GP.
+ * @param convertedCoins Counts of converted PP, SP, and CP.
+ * @returns Each nonzero denomination as its own formatted string.
+ */
+function formatCoinDenominations(
+  remainingGoldValue: number,
+  convertedCoins: CoinConversion['coins'],
+): string[] {
   const remainingCopper = Math.round(remainingGoldValue * 100)
   const coinCounts: Record<CoinDenomination, number> = {
     PP: convertedCoins.PP,
@@ -539,11 +560,11 @@ function formatCoinPurse(
     SP: Math.floor((remainingCopper % 100) / 10) + convertedCoins.SP,
     CP: (remainingCopper % 10) + convertedCoins.CP,
   }
-  const purse = (['PP', 'GP', 'SP', 'CP'] as const)
+  const denominations = (['PP', 'GP', 'SP', 'CP'] as const)
     .filter((denomination) => coinCounts[denomination] > 0)
     .map((denomination) => `${formatGold(coinCounts[denomination])} ${denomination}`)
 
-  return purse.length > 0 ? purse.join(', ') : '0 GP'
+  return denominations.length > 0 ? denominations : ['0 GP']
 }
 
 /**
@@ -553,15 +574,15 @@ function formatCoinPurse(
  */
 function getCleanTreasureOutput(request: LootRequest): CleanTreasureOutput {
   const coins = request.coinConversion
-    ? formatCoinPurse(
+    ? formatCoinDenominations(
       request.coinConversion.remainingGoldValue,
       request.coinConversion.coins,
     )
     : request.objectReplacement
-      ? formatCoinValue(request.objectReplacement.remainingGoldValue)
+      ? [formatCoinValue(request.objectReplacement.remainingGoldValue)]
       : request.treasure.kind === 'individual'
-        ? `${formatGold(request.treasure.amount)} ${request.treasure.denomination}`
-        : `${formatGold(request.treasure.currency.amount)} GP`
+        ? [`${formatGold(request.treasure.amount)} ${request.treasure.denomination}`]
+        : [`${formatGold(request.treasure.currency.amount)} GP`]
   const magicItemCounts = new Map<string, CleanOutputMagicItem>()
 
   for (const { item, rarity } of request.treasure.itemRolls) {
@@ -586,6 +607,7 @@ function getCleanTreasureOutput(request: LootRequest): CleanTreasureOutput {
 
   const objects = request.objectReplacement?.selectedObjects.map(({ object, count }) => ({
     name: object.name,
+    category: object.category,
     count,
     value: formatCoinValue(object.value * count),
   })) ?? []
@@ -610,20 +632,24 @@ function buildCleanOutput(request: LootRequest): string {
       return `- ${count > 1 ? `${count} × ` : ''}${itemName} (${formatRarity(rarity)})`
     },
   )
-  const objects = output.objects.map(
-    ({ name, count, value }) =>
-      `- ${count > 1 ? `${count} × ` : ''}${name} (${value})`,
-  )
+  const objectGroups = groupCleanOutputObjects(output.objects)
 
   return [
     'Coins',
-    `- ${output.coins}`,
+    ...output.coins.map((coin) => `- ${coin}`),
     '',
     'Magic Items',
     ...(magicItems.length > 0 ? magicItems : ['- None']),
-    '',
-    'Objects',
-    ...(objects.length > 0 ? objects : ['- None']),
+    ...(objectGroups.length > 0
+      ? objectGroups.flatMap(({ category, objects }) => [
+        '',
+        objectCategoryLabels[category] ?? category,
+        ...objects.map(
+          ({ name, count, value }) =>
+            `- ${count > 1 ? `${count} × ` : ''}${name} (${value})`,
+        ),
+      ])
+      : ['', 'Objects', '- None']),
   ].join('\n')
 }
 
@@ -769,8 +795,36 @@ function formatRarity(rarity: ItemRarity): string {
   if (rarity === 'epic') {
     return 'Very Rare (Epic)'
   }
-
   return rarity.charAt(0).toUpperCase() + rarity.slice(1)
+}
+
+/**
+ * Groups clean output objects by their source subcategory.
+ * @param objectList Objects selected for the final treasure list.
+ * @returns Object groups in a stable category order.
+ */
+function groupCleanOutputObjects(
+  objectList: CleanOutputObject[],
+): { category: string; objects: CleanOutputObject[] }[] {
+  const grouped = new Map<string, CleanOutputObject[]>()
+
+  for (const object of objectList) {
+    const categoryObjects = grouped.get(object.category) ?? []
+    categoryObjects.push(object)
+    grouped.set(object.category, categoryObjects)
+  }
+
+  return [
+    ...objectCategoryOrder
+      .filter((category) => grouped.has(category))
+      .map((category) => ({
+        category,
+        objects: grouped.get(category) ?? [],
+      })),
+    ...[...grouped.entries()]
+      .filter(([category]) => !objectCategoryOrder.includes(category))
+      .map(([category, objects]) => ({ category, objects })),
+  ]
 }
 
 /**
@@ -1081,19 +1135,15 @@ function App() {
 
   return (
     <main className="app-shell">
-      <header className="site-header">
-        <a className="brand" href={import.meta.env.BASE_URL} aria-label="Loot & Lore home">
+      <section className="intro" aria-labelledby="page-title">
+        <div className="page-title">
           <img
             className="brand-mark"
             src={`${import.meta.env.BASE_URL}favicon.svg`}
             alt=""
           />
-          <span>LOOT <span className="brand-ampersand">&</span> LORE</span>
-        </a>
-      </header>
-
-      <section className="intro" aria-labelledby="page-title">
-        <h1 id="page-title">THE TREASURE VAULT</h1>
+          <h1 id="page-title">THE TREASURE VAULT</h1>
+        </div>
         <p className="intro-copy">
           Set the scene. We'll help you find treasure worthy of the tale.
         </p>
@@ -1414,9 +1464,9 @@ function App() {
             <div className="empty-preview">
               <span className="sparkle sparkle-one" aria-hidden="true">✦</span>
               <span className="sparkle sparkle-two" aria-hidden="true">✧</span>
-              <p className="eyebrow">A FRESH PAGE</p>
-              <h2>Your treasure<br />starts here.</h2>
-              <p>Choose your encounter details to see your loot settings.</p>
+              <p className="eyebrow">A FRESH START</p>
+              <h2>Your adventure<br />begins here.</h2>
+              <p>Choose your encounter details to see your loot results.</p>
             </div>
           )}
           <div className="preview-footer">
@@ -1456,7 +1506,9 @@ function App() {
               <section className="final-output-group" aria-labelledby="final-coins-title">
                 <h3 id="final-coins-title">Coins</h3>
                 <ul>
-                  <li>{cleanOutput.coins}</li>
+                  {cleanOutput.coins.map((coin) => (
+                    <li key={coin}>{coin}</li>
+                  ))}
                 </ul>
               </section>
               <section className="final-output-group" aria-labelledby="final-items-title">
@@ -1479,21 +1531,32 @@ function App() {
                   <p>None</p>
                 )}
               </section>
-              <section className="final-output-group" aria-labelledby="final-objects-title">
-                <h3 id="final-objects-title">Objects</h3>
-                {cleanOutput.objects.length > 0 ? (
-                  <ul>
-                    {cleanOutput.objects.map(({ name, count, value }) => (
-                      <li key={`${name}:${count}:${value}`}>
-                        {count > 1 && <>{count} × </>}
-                        {name} ({value})
-                      </li>
-                    ))}
-                  </ul>
-                ) : (
+              {cleanOutput.objects.length > 0 ? (
+                groupCleanOutputObjects(cleanOutput.objects).map(({ category, objects }) => (
+                  <section
+                    className="final-output-group"
+                    aria-labelledby={`final-${category}-title`}
+                    key={category}
+                  >
+                    <h3 id={`final-${category}-title`}>
+                      {objectCategoryLabels[category] ?? category}
+                    </h3>
+                    <ul>
+                      {objects.map(({ name, count, value }) => (
+                        <li key={`${name}:${count}:${value}`}>
+                          {count > 1 && <>{count} × </>}
+                          {name} ({value})
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                ))
+              ) : (
+                <section className="final-output-group" aria-labelledby="final-objects-title">
+                  <h3 id="final-objects-title">Objects</h3>
                   <p>None</p>
-                )}
-              </section>
+                </section>
+              )}
             </div>
           ) : (
             <p className="final-output-empty">
