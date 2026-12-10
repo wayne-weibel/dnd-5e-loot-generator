@@ -1,0 +1,1732 @@
+[
+  {
+    "name": "Azurite",
+    "description": "mottled deep blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Banded agate",
+    "description": "striped brown, blue, white, or red",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Blue quartz",
+    "description": "pale blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Eye agate",
+    "description": "circles of gray, white, brown, blue, or green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Hematite",
+    "description": "gray black",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Lapis lazuli",
+    "description": "light and dark blue with yellow flecks",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Malachite",
+    "description": "striated light and dark green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Moss agate",
+    "description": "pink or yellow white with mossy gray or green markings",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Obsidian",
+    "description": "black",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Rhodochrosite",
+    "description": "light pink",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Tiger eye",
+    "description": "brown with golden center",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Turquoise",
+    "description": "light blue green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 10
+  },
+  {
+    "name": "Azurite",
+    "description": "mottled deep blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Banded agate",
+    "description": "striped brown, blue, white, or red",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Blue quartz",
+    "description": "pale blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Eye agate",
+    "description": "circles of gray, white, brown, blue, or green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Hematite",
+    "description": "gray black",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Bloodstone",
+    "description": "dark gray with red flecks",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Carnelian",
+    "description": "orange to red brown",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Chalcedony",
+    "description": "white",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Chrysoprase",
+    "description": "green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Citrine",
+    "description": "pale yellow brown",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Jasper",
+    "description": "blue, black, or brown",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Moonstone",
+    "description": "white with pale-blue glow",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Onyx",
+    "description": "bands of black and white, or pure black or white",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Quartz",
+    "description": "white, smoky gray, or yellow",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Sardonyx",
+    "description": "bands of red and white",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Star rose quartz",
+    "description": "rosy stone with white star-shaped center",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Zircon",
+    "description": "pale blue green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 50
+  },
+  {
+    "name": "Bloodstone",
+    "description": "dark gray with red flecks",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 75
+  },
+  {
+    "name": "Carnelian",
+    "description": "orange to red brown",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 75
+  },
+  {
+    "name": "Chalcedony",
+    "description": "white",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 75
+  },
+  {
+    "name": "Chrysoprase",
+    "description": "green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 75
+  },
+  {
+    "name": "Citrine",
+    "description": "pale yellow brown",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 75
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 75
+  },
+  {
+    "name": "Amber",
+    "description": "watery gold to rich gold",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Amethyst",
+    "description": "deep purple",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Chrysoberyl",
+    "description": "yellow green to pale green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Coral",
+    "description": "crimson",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Garnet",
+    "description": "red, brown green, or violet",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Jade",
+    "description": "light green, deep green, or white",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Jet",
+    "description": "deep black",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Pearl",
+    "description": "lustrous white, yellow, or pink",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Spinel",
+    "description": "red, red brown, or deep green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Tourmaline",
+    "description": "pale green, blue, brown, or red",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 100
+  },
+  {
+    "name": "Amber",
+    "description": "watery gold to rich gold",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Amethyst",
+    "description": "deep purple",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Chrysoberyl",
+    "description": "yellow green to pale green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Coral",
+    "description": "crimson",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Garnet",
+    "description": "red, brown green, or violet",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Alexandrite",
+    "description": "dark green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 500
+  },
+  {
+    "name": "Aquamarine",
+    "description": "pale blue green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 500
+  },
+  {
+    "name": "Black pearl",
+    "description": "pure black",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 500
+  },
+  {
+    "name": "Blue spinel",
+    "description": "deep blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 500
+  },
+  {
+    "name": "Peridot",
+    "description": "rich olive green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 500
+  },
+  {
+    "name": "Topaz",
+    "description": "golden yellow",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 500
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 500
+  },
+  {
+    "name": "Alexandrite",
+    "description": "dark green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Aquamarine",
+    "description": "pale blue green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Black pearl",
+    "description": "pure black",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Blue spinel",
+    "description": "deep blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Peridot",
+    "description": "rich olive green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Black opal",
+    "description": "dark green with black mottling and golden flecks",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Blue sapphire",
+    "description": "medium blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Emerald",
+    "description": "deep bright green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Fire opal",
+    "description": "fiery red",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Opal",
+    "description": "pale blue with green and golden mottling",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Star ruby",
+    "description": "ruby with white star-shaped center",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Star sapphire",
+    "description": "blue sapphire with white star-shaped center",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Yellow sapphire",
+    "description": "fiery yellow or yellow green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "Black opal",
+    "description": "dark green with black mottling and golden flecks",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Blue sapphire",
+    "description": "medium blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Emerald",
+    "description": "deep bright green",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Fire opal",
+    "description": "fiery red",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Opal",
+    "description": "pale blue with green and golden mottling",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Black sapphire",
+    "description": "lustrous black with glowing highlights",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 5000
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 5000
+  },
+  {
+    "name": "Jacinth",
+    "description": "fiery orange",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 5000
+  },
+  {
+    "name": "Ruby",
+    "description": "clear red to deep crimson",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 5000
+  },
+  {
+    "name": "Black sapphire",
+    "description": "lustrous black with glowing highlights",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Diamond",
+    "description": "blue white, canary, pink, brown, or blue",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Jacinth",
+    "description": "fiery orange",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Ruby",
+    "description": "clear red to deep crimson",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Starfire opal",
+    "description": "black opal with shifting red and gold flashes",
+    "category": "gemstones",
+    "themes": [
+      "arcana"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Starfire opal",
+    "description": "black opal with shifting red and gold flashes",
+    "category": "gemstones",
+    "themes": [
+      "arcana",
+      "relics"
+    ],
+    "value": 10000
+  },
+  {
+    "name": "Crown diamond",
+    "description": "large colorless diamond with intense blue fire",
+    "category": "gemstones",
+    "themes": [
+      "arcana",
+      "relics"
+    ],
+    "value": 10000
+  },
+  {
+    "name": "Dragon-eye emerald",
+    "description": "vivid green stone with a luminous golden center",
+    "category": "gemstones",
+    "themes": [
+      "arcana",
+      "relics"
+    ],
+    "value": 10000
+  },
+  {
+    "name": "2-pound silver bar",
+    "description": "5 in. long x 2 in. wide x 1/2 in. thick",
+    "category": "trade-bars",
+    "themes": [
+      "armaments",
+      "implements"
+    ],
+    "value": 10
+  },
+  {
+    "name": "2-pound iron bar",
+    "description": "5 in. long x 2 in. wide x 3/4 in. thick",
+    "category": "trade-bars",
+    "themes": [
+      "armaments",
+      "implements"
+    ],
+    "value": 0.2
+  },
+  {
+    "name": "2-pound copper bar",
+    "description": "5 in. long x 2 in. wide x 5/8 in. thick",
+    "category": "trade-bars",
+    "themes": [
+      "armaments",
+      "implements"
+    ],
+    "value": 1
+  },
+  {
+    "name": "2-pound gold bar",
+    "description": "5 in. long x 2 in. wide x 3/8 in. thick",
+    "category": "trade-bars",
+    "themes": [
+      "armaments",
+      "implements"
+    ],
+    "value": 100
+  },
+  {
+    "name": "2-pound platinum bar",
+    "description": "5 in. long x 2 in. wide x 5/16 in. thick",
+    "category": "trade-bars",
+    "themes": [
+      "armaments",
+      "implements"
+    ],
+    "value": 1000
+  },
+  {
+    "name": "5-pound silver bar",
+    "description": "6 in. long x 2 in. wide x 1 in. thick",
+    "category": "trade-bars",
+    "themes": [
+      "armaments",
+      "implements"
+    ],
+    "value": 25
+  },
+  {
+    "name": "5-pound gold bar",
+    "description": "5 in. long x 2 in. wide x 3/4 in. thick",
+    "category": "trade-bars",
+    "themes": [
+      "armaments",
+      "implements"
+    ],
+    "value": 250
+  },
+  {
+    "name": "5-pound platinum bar",
+    "description": "5 in. long x 2 in. wide x 3/4 in. thick",
+    "category": "trade-bars",
+    "themes": [
+      "armaments",
+      "implements"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "1 lb. of wheat",
+    "description": "A pound of grain commonly used for food or milling.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.01
+  },
+  {
+    "name": "1 lb. of barley",
+    "description": "A pound of grain used for food or brewing.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.01
+  },
+  {
+    "name": "1 lb. of oats",
+    "description": "A pound of grain used for meals or animal feed.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.01
+  },
+  {
+    "name": "2 lb. of flour",
+    "description": "Two pounds of ground grain used for baking and cooking.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.02
+  },
+  {
+    "name": "one chicken",
+    "description": "A single chicken sold as livestock or food.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.02
+  },
+  {
+    "name": "1 lb. of dried beans",
+    "description": "A pound of shelf-stable legumes for cooking.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.02
+  },
+  {
+    "name": "1 lb. of salt",
+    "description": "A pound of salt used for seasoning and preserving food.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.05
+  },
+  {
+    "name": "one goose",
+    "description": "A single domestic goose raised for meat and eggs.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.05
+  },
+  {
+    "name": "1 lb. of honey",
+    "description": "A pound of honey used as a natural sweetener.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.05
+  },
+  {
+    "name": "1 lb. of iron",
+    "description": "A pound of iron available as a basic metal commodity.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.1
+  },
+  {
+    "name": "1 sq. yd. of canvas",
+    "description": "One square yard of sturdy canvas fabric.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.1
+  },
+  {
+    "name": "1 lb. of beeswax",
+    "description": "A pound of beeswax used for candles and seals.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.1
+  },
+  {
+    "name": "1 lb. of tin",
+    "description": "A pound of tin available as a workable metal.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.2
+  },
+  {
+    "name": "1 lb. of copper",
+    "description": "A pound of copper available as a basic metal commodity.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.5
+  },
+  {
+    "name": "1 sq. yd. of cotton cloth",
+    "description": "One square yard of woven cotton fabric.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.5
+  },
+  {
+    "name": "1 sq. yd. of wool cloth",
+    "description": "One square yard of woven wool fabric.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 0.5
+  },
+  {
+    "name": "1 lb. of ginger",
+    "description": "A pound of ginger used as a cooking spice.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 1
+  },
+  {
+    "name": "one goat",
+    "description": "A single goat sold as livestock.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 1
+  },
+  {
+    "name": "1 lb. of tea leaves",
+    "description": "A pound of dried leaves for brewing tea.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 1
+  },
+  {
+    "name": "1 lb. of cinnamon",
+    "description": "A pound of cinnamon used as a cooking spice.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 2
+  },
+  {
+    "name": "1 lb. of pepper",
+    "description": "A pound of pepper used as a cooking spice.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 2
+  },
+  {
+    "name": "one sheep",
+    "description": "A single sheep sold as livestock.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 2
+  },
+  {
+    "name": "1 lb. of nutmeg",
+    "description": "A pound of nutmeg used as a cooking spice.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 2
+  },
+  {
+    "name": "1 lb. of cloves",
+    "description": "A pound of cloves used as a cooking spice.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 3
+  },
+  {
+    "name": "one pig",
+    "description": "A single pig sold as livestock.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 3
+  },
+  {
+    "name": "1 lb. of silver",
+    "description": "A pound of silver available as a metal commodity.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 5
+  },
+  {
+    "name": "1 sq. yd. of linen",
+    "description": "One square yard of linen fabric.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 5
+  },
+  {
+    "name": "one mule",
+    "description": "A sure-footed pack animal used to carry loads.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 8
+  },
+  {
+    "name": "1 lb. of silk",
+    "description": "A pound of silk sold as a valuable textile.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 10
+  },
+  {
+    "name": "one cow",
+    "description": "A single cow sold as livestock.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 10
+  },
+  {
+    "name": "1 lb. of saffron",
+    "description": "A pound of saffron used as a cooking spice.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 15
+  },
+  {
+    "name": "one ox",
+    "description": "A single ox sold as a working or draft animal.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 15
+  },
+  {
+    "name": "1 lb. of gold",
+    "description": "A pound of gold available as a precious metal commodity.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 50
+  },
+  {
+    "name": "one camel",
+    "description": "A hardy pack animal suited to arid travel.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 50
+  },
+  {
+    "name": "1 lb. of platinum",
+    "description": "A pound of platinum available as a precious metal commodity.",
+    "category": "trade-goods",
+    "themes": [
+      "implements"
+    ],
+    "value": 500
+  },
+  {
+    "name": "Silver ewer",
+    "description": "A decorative silver pitcher for serving liquids.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Carved bone statuette",
+    "description": "A small figure carved from bone.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Gold bracelet",
+    "description": "A bracelet made of gold.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Cloth-of-gold vestments",
+    "description": "Ceremonial garments woven with gold thread.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Black velvet mask stitched with silver thread",
+    "description": "A black velvet mask decorated with silver stitching.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Copper chalice with silver filigree",
+    "description": "A copper drinking cup ornamented with silver wire.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Pair of engraved bone dice",
+    "description": "Two bone dice engraved with decorative marks.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Handheld mirror set in a painted wooden frame",
+    "description": "A portable mirror in a painted wood frame.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Embroidered silk handkerchief",
+    "description": "A silk handkerchief decorated with embroidery.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Gold locket with a painted portrait inside",
+    "description": "A gold pendant that opens to reveal a painted portrait.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 25
+  },
+  {
+    "name": "Gold ring set with bloodstones",
+    "description": "A gold ring decorated with bloodstones.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Carved ivory statuette",
+    "description": "A small figure carved from ivory.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Bejeweled gold bracelet",
+    "description": "A gold bracelet decorated with gemstones.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Silver necklace with a gemstone pendant",
+    "description": "A silver necklace bearing a gemstone pendant.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Bronze crown",
+    "description": "A crown crafted from bronze.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Silk vestments with gold embroidery",
+    "description": "Formal silk garments embroidered with gold thread.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Well-made tapestry that is 10 feet by 10 feet",
+    "description": "A finely woven wall hanging measuring 10 feet square.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Brass mug with jade inlay",
+    "description": "A brass drinking mug decorated with jade inlay.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Box of turquoise animal figurines",
+    "description": "A box containing small animal sculptures made of turquoise.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Gold birdcage with electrum filigree",
+    "description": "A gold birdcage ornamented with electrum wirework.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 250
+  },
+  {
+    "name": "Silver chalice set with moonstones",
+    "description": "A silver drinking cup decorated with moonstones.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Bundle of sheet music representing the lost dirges of a famous composer",
+    "description": "A collection of sheet music for dirges by a famous composer.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Carved wooden harp with ivory inlay and zircon gems",
+    "description": "A carved wooden harp decorated with ivory and zircon.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Gold idol",
+    "description": "A gold figure made as an object of worship.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Gold comb shaped like a dragon with red garnets as eyes",
+    "description": "A dragon-shaped gold comb with red garnet eyes.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Bottle stopper cork embossed with gold leaf and set with amethysts",
+    "description": "A cork stopper decorated with gold leaf and amethysts.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Detailed, life-sized dragonborn skull cast in electrum",
+    "description": "A detailed, life-sized electrum cast of a dragonborn skull.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Silver and gold brooch",
+    "description": "A decorative pin crafted from silver and gold.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Obsidian statuette with gold fittings and inlay",
+    "description": "An obsidian figure decorated with gold fittings and inlay.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Painted gold war mask",
+    "description": "A gold war mask decorated with paint.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 750
+  },
+  {
+    "name": "Fine gold chain set with a fire opal",
+    "description": "A fine gold chain featuring a fire opal.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Old masterpiece painting",
+    "description": "An old painting recognized as a masterpiece.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Embroidered silk and velvet mantle set with numerous moonstones",
+    "description": "A silk and velvet mantle embroidered and set with moonstones.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Platinum bracelet set with an emerald",
+    "description": "A platinum bracelet featuring an emerald.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Embroidered glove set with jewel chips",
+    "description": "An embroidered glove decorated with small gemstone chips.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Jeweled anklet",
+    "description": "An anklet decorated with gemstones.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Gold music box",
+    "description": "A gold music box that plays a melody.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Gold circlet set with four aquamarines",
+    "description": "A gold headband set with four aquamarines.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Eye patch decorated with tiny blue sapphires and moonstones",
+    "description": "An eye patch decorated with small blue sapphires and moonstones.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "A necklace string of small pink pearls",
+    "description": "A necklace made from a string of small pink pearls.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 2500
+  },
+  {
+    "name": "Jeweled gold crown",
+    "description": "A gold crown decorated with gemstones.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Jeweled platinum ring",
+    "description": "A platinum ring set with jewels.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Gold statuette set with rubies",
+    "description": "A gold figure decorated with rubies.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Gold cup set with emeralds",
+    "description": "A gold drinking cup set with emeralds.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Gold jewelry box with platinum filigree",
+    "description": "A gold jewelry box ornamented with platinum wirework.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Set of gold nesting dolls",
+    "description": "A set of gold figures that fit inside one another.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Jade game board with gold playing pieces",
+    "description": "A jade game board paired with gold pieces.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Bejeweled ivory drinking horn with gold filigree",
+    "description": "An ivory drinking horn decorated with jewels and gold wirework.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Gilded royal coach",
+    "description": "A royal coach covered in gold.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Gilded funeral barge",
+    "description": "A funeral barge covered in gold.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Ceremonial gold armor with black pearls",
+    "description": "Ceremonial gold armor decorated with black pearls.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 7500
+  },
+  {
+    "name": "Starlit celestial globe",
+    "description": "A silver celestial globe with gold constellations and sapphire stars.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 12500
+  },
+  {
+    "name": "Jade-and-gold royal throne",
+    "description": "A carved jade throne decorated with gold fittings.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 12500
+  },
+  {
+    "name": "Royal procession mosaic",
+    "description": "A colored-stone mosaic depicting a royal procession.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 12500
+  },
+  {
+    "name": "Platinum reliquary with a star ruby",
+    "description": "A platinum shrine box set with a large star ruby.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 12500
+  },
+  {
+    "name": "Masterwork dragon tapestry",
+    "description": "A silk wall hanging depicting a dragon, woven with gold and silver thread.",
+    "category": "art-objects",
+    "themes": [
+      "relics"
+    ],
+    "value": 12500
+  }
+]

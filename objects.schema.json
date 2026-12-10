@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Objects",
+  "description": "A combined list of trade bars, trade goods, gemstones, and art objects.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "name": { "type": "string" },
+      "description": { "type": "string" },
+      "category": {
+        "type": "string",
+        "enum": ["gemstones", "trade-bars", "trade-goods", "art-objects"]
+      },
+      "themes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": ["arcana", "armaments", "implements", "relics"]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "value": {
+        "type": "number",
+        "minimum": 0,
+        "description": "Value in gold pieces."
+      }
+    },
+    "required": ["name", "description", "category", "themes", "value"],
+    "additionalProperties": false
+  }
+}
