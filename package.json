@@ -4,8 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --open",
     "build": "vite build",
+    "start": "vite build && vite preview --open",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview",
