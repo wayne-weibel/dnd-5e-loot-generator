@@ -1,9 +1,10 @@
 name: PR checks
 
-# Gate for every pull request: lint, typecheck, and the Playwright end-to-end
-# suite. These job names are the status check names required on `main`, so keep
-# them stable. Do not add `paths`/`paths-ignore` filters: a required check that
-# a filter skips leaves the pull request blocked indefinitely.
+# Gate for every pull request: lint, typecheck, the Vitest unit suite, and the
+# Playwright end-to-end suite. These job names are the status check names
+# required on `main`, so keep them stable. Do not add `paths`/`paths-ignore`
+# filters: a required check that a filter skips leaves the pull request blocked
+# indefinitely.
 on:
   pull_request:
 
@@ -54,6 +55,9 @@ jobs:
 
       - name: Typecheck
         run: npm run typecheck
+
+      - name: Unit tests
+        run: npm run test:unit
 
   e2e:
     name: Playwright e2e (chromium)
