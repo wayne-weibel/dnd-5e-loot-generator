@@ -8,7 +8,7 @@
     "build": "vite build",
     "start": "vite build && vite preview --open",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.tests.json",
     "preview": "vite preview",
     "extract:srd": "python3 scripts/extract-srd-items.py docs/SRD_CC_v5.2.1.pdf --out public/items.json",
     "test": "npm run test:unit && npm run test:e2e",

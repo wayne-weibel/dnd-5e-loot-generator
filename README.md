@@ -46,7 +46,7 @@ npm run dev
 | `npm run build` | Production build into `dist/` |
 | `npm start` | Build, then serve the production bundle with `vite preview` |
 | `npm run lint` | ESLint over the whole repo |
-| `npm run typecheck` | `tsc --noEmit` |
+| `npm run typecheck` | `tsc --noEmit` for the app and the unit tests |
 | `npm run test:unit` | Vitest unit suite over the service layer |
 | `npm run test:unit:watch` | The same unit suite in watch mode |
 | `npm run test` | Unit suite, then the Playwright end-to-end suite |

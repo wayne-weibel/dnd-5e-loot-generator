@@ -24,6 +24,15 @@ describe('formatGold', () => {
     expect(formatGold(10)).toBe('10')
     expect(formatGold(999)).toBe('999')
   })
+
+  it('formats fractional values using the locale maximumFractionDigits rule', () => {
+    const formatExpected = (value: number) =>
+      new Intl.NumberFormat(undefined, { maximumFractionDigits: 2 }).format(value)
+
+    expect(formatGold(1.5)).toBe(formatExpected(1.5))
+    expect(formatGold(1.25)).toBe(formatExpected(1.25))
+    expect(formatGold(1.999)).toBe(formatExpected(1.999))
+  })
 })
 
 describe('formatCoinValue', () => {
