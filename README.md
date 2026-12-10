@@ -46,7 +46,10 @@ npm run dev
 | `npm run build` | Production build into `dist/` |
 | `npm start` | Build, then serve the production bundle with `vite preview` |
 | `npm run lint` | ESLint over the whole repo |
-| `npm run typecheck` | `tsc --noEmit` |
+| `npm run typecheck` | `tsc --noEmit` for the app and the unit tests |
+| `npm run test:unit` | Vitest unit suite over the service layer |
+| `npm run test:unit:watch` | The same unit suite in watch mode |
+| `npm run test` | Unit suite, then the Playwright end-to-end suite |
 | `npm run test:e2e` | Playwright end-to-end suite (starts the dev server itself) |
 | `npm run test:e2e:ui` / `test:e2e:headed` | Same suite in Playwright's UI mode or a visible browser |
 | `npm run extract:srd` | Regenerate `public/items.json` from the SRD PDF (needs `pdftotext`/`pdfinfo` from poppler) |
@@ -54,17 +57,24 @@ npm run dev
 ## Project layout
 
 ```text
-src/            React app — App.tsx holds the generator UI, dice rules, and formatting
+src/            React app — App.tsx composes components, hooks, and services
+  components/   One function component per file, sharing App.css classes
+  hooks/        useLootData (loading) and useTreasureGenerator (rolls)
+  services/     Data loading, dice rolls, conversions, and formatting
+  data/         Challenge-rating treasure tables
+  types.ts      Shared domain types
+  constants.ts  Themes, rarities, denominations, and other fixed lookup values
 public/         Runtime JSON data, schemas, and the favicon
 docs/           SRD PDF plus the theme rubric, reference tables, and scroll costs
 scripts/        Python extractors and the theme classifier
 tests/e2e/      Playwright specs
+tests/unit/     Vitest specs for the service layer
 .github/        Workflows and agent customizations
 ```
 
 ## Tech stack
 
-React 19 with TypeScript, built by Vite 8 and styled with plain CSS. Linting is ESLint 10 (`typescript-eslint`, React Hooks and Fast Refresh plugins) and browser coverage is Playwright with Chromium.
+React 19 with TypeScript, built by Vite 8 and styled with plain CSS. Linting is ESLint 10 (`typescript-eslint`, React Hooks and Fast Refresh plugins), service-layer logic is covered by Vitest, and browser coverage is Playwright with Chromium.
 
 ## Deployment
 
@@ -81,7 +91,7 @@ The workflow creates `gh-pages` on its first run, so enable Pages after that fir
 
 | Workflow | Trigger | What it does |
 | --- | --- | --- |
-| [pr-checks.yml](.github/workflows/pr-checks.yml) | Every pull request | Runs three parallel gates — `Lint`, `Typecheck`, and `Playwright e2e (chromium)`; installs Chromium from cache and uploads the Playwright report when the suite fails |
+| [pr-checks.yml](.github/workflows/pr-checks.yml) | Every pull request | Runs three parallel gates — `Lint`, `Typecheck`, and `Playwright e2e (chromium)`; `Typecheck` also runs the Vitest unit suite, and Chromium is installed from cache with the Playwright report uploaded when the suite fails |
 | [deploy-pages.yml](.github/workflows/deploy-pages.yml) | Push to `main`, manual dispatch | Lints, typechecks, builds, then publishes `dist/` to `gh-pages` |
 
 ### Required checks on `main`
