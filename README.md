@@ -24,10 +24,12 @@ All game data ships as static JSON in [`public/`](public) and is fetched at runt
 | [`items.schema.json`](public/items.schema.json) | JSON Schema for the item list; its `themes` enum drives the theme dropdown |
 | [`objects.json`](public/objects.json) | 191 valuable objects across `gemstones`, `trade-bars`, `trade-goods`, and `art-objects` |
 | [`objects.schema.json`](public/objects.schema.json) | JSON Schema for the object list |
+| [`spells.json`](public/spells.json) | 339 spells: name, level, school, classes, casting time, range, components, duration, concentration, description, and optional higher-level text |
+| [`spells.schema.json`](public/spells.schema.json) | JSON Schema for the spell list |
 
 Provenance and methodology live in [`docs/`](docs):
 
-- [`docs/SRD_CC_v5.2.1.pdf`](docs/SRD_CC_v5.2.1.pdf) — the System Reference Document 5.2.1, the source text for item names, descriptions, and rarities. Extracted with [`scripts/extract-srd-items.py`](scripts/extract-srd-items.py).
+- [`docs/SRD_CC_v5.2.1.pdf`](docs/SRD_CC_v5.2.1.pdf) — the System Reference Document 5.2.1, the source text for item names, descriptions, and rarities. Items are extracted with [`scripts/extract-srd-items.py`](scripts/extract-srd-items.py); the spell chapter (pages 107–175) is extracted with [`scripts/extract-srd-spells.py`](scripts/extract-srd-spells.py).
 - [`docs/theme-rubric.md`](docs/theme-rubric.md) — the scoring rule that assigns themes, derived from the DMG 2024 Treasure Themes. Implemented in [`scripts/classify-themes.py`](scripts/classify-themes.py), which is authoritative if the docs and code disagree. [`docs/theme-reference.json`](docs/theme-reference.json) holds the DMG Random Magic Items tables the rubric was calibrated against.
 - [`docs/spell-scroll-costs.md`](docs/spell-scroll-costs.md) — scribe costs and purchase prices used to value extracted spell scrolls.
 
@@ -53,6 +55,7 @@ npm run dev
 | `npm run test:e2e` | Playwright end-to-end suite (starts the dev server itself) |
 | `npm run test:e2e:ui` / `test:e2e:headed` | Same suite in Playwright's UI mode or a visible browser |
 | `npm run extract:srd` | Regenerate `public/items.json` from the SRD PDF (needs `pdftotext`/`pdfinfo` from poppler) |
+| `npm run extract:srd:spells` | Regenerate `public/spells.json` from the SRD PDF (needs `pdftotext`/`pdfinfo` from poppler) |
 
 ## Project layout
 
@@ -71,6 +74,19 @@ tests/e2e/      Playwright specs
 tests/unit/     Vitest specs for the service layer
 .github/        Workflows and agent customizations
 ```
+
+## Working with AI agents
+
+[`AGENTS.md`](AGENTS.md) is the canonical instruction file for AI coding agents:
+commands, architecture, conventions, domain rules, testing expectations, and CI
+constraints. It is linked into the platform discovery paths, so Copilot, OpenCode,
+Claude Code, and Codex all read the same source:
+
+- [`CLAUDE.md`](CLAUDE.md) → `AGENTS.md`
+- [`.github/copilot-instructions.md`](.github/copilot-instructions.md) → `AGENTS.md`
+- OpenCode and Codex read `AGENTS.md` directly.
+
+Edit `AGENTS.md` only; the other two are symlinks.
 
 ## Tech stack
 

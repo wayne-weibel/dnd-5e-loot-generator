@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.tests.json",
     "preview": "vite preview",
     "extract:srd": "python3 scripts/extract-srd-items.py docs/SRD_CC_v5.2.1.pdf --out public/items.json",
+    "extract:srd:spells": "python3 scripts/extract-srd-spells.py docs/SRD_CC_v5.2.1.pdf --out public/spells.json",
     "test": "npm run test:unit && npm run test:e2e",
     "test:unit": "vitest run",
     "test:unit:watch": "vitest",

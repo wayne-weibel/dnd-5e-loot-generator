@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Spells",
+  "description": "A list of D&D 5e spells.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "name": { "type": "string", "minLength": 1 },
+      "level": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9,
+        "description": "Spell level from 0 to 9; cantrips are level 0."
+      },
+      "school": {
+        "type": "string",
+        "enum": [
+          "abjuration",
+          "conjuration",
+          "divination",
+          "enchantment",
+          "evocation",
+          "illusion",
+          "necromancy",
+          "transmutation"
+        ],
+        "description": "Spell school, lowercased."
+      },
+      "classes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "bard",
+            "cleric",
+            "druid",
+            "paladin",
+            "ranger",
+            "sorcerer",
+            "warlock",
+            "wizard"
+          ]
+        },
+        "minItems": 1,
+        "uniqueItems": true,
+        "description": "Classes that can cast the spell, lowercased and sorted."
+      },
+      "castingTime": {
+        "type": "object",
+        "properties": {
+          "options": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": ["action", "bonus-action", "reaction", "time"]
+                },
+                "amount": { "type": "integer", "minimum": 1 },
+                "unit": { "type": "string", "enum": ["minute", "hour"] },
+                "trigger": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Condition for a reaction or triggered bonus action."
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Variant label when a spell offers alternative casting times."
+                }
+              },
+              "required": ["type"],
+              "additionalProperties": false,
+              "allOf": [
+                {
+                  "if": {
+                    "properties": { "type": { "const": "time" } },
+                    "required": ["type"]
+                  },
+                  "then": { "required": ["amount", "unit"] },
+                  "else": {
+                    "not": {
+                      "anyOf": [
+                        { "required": ["amount"] },
+                        { "required": ["unit"] }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "required": ["options"],
+        "additionalProperties": false
+      },
+      "ritual": {
+        "type": "boolean",
+        "description": "True when the spell can be cast as a ritual."
+      },
+      "range": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["ranged", "self", "touch", "sight", "unlimited", "special"]
+          },
+          "amount": { "type": "integer", "minimum": 1 },
+          "unit": { "type": "string", "enum": ["feet", "mile"] }
+        },
+        "required": ["type"],
+        "additionalProperties": false,
+        "if": {
+          "properties": { "type": { "const": "ranged" } },
+          "required": ["type"]
+        },
+        "then": { "required": ["amount", "unit"] },
+        "else": {
+          "not": {
+            "anyOf": [{ "required": ["amount"] }, { "required": ["unit"] }]
+          }
+        }
+      },
+      "components": {
+        "type": "object",
+        "properties": {
+          "verbal": { "type": "boolean" },
+          "somatic": { "type": "boolean" },
+          "material": { "type": "boolean" },
+          "materialDescription": { "type": "string", "minLength": 1 }
+        },
+        "required": ["verbal", "somatic", "material"],
+        "additionalProperties": false,
+        "if": {
+          "properties": { "material": { "const": true } },
+          "required": ["material"]
+        },
+        "then": { "required": ["materialDescription"] },
+        "else": { "not": { "required": ["materialDescription"] } }
+      },
+      "duration": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["instantaneous", "timed", "special", "until-dispelled"]
+          },
+          "amount": { "type": "integer", "minimum": 1 },
+          "unit": {
+            "type": "string",
+            "enum": ["round", "minute", "hour", "day"]
+          },
+          "upTo": {
+            "type": "boolean",
+            "description": "True when the duration reads \"up to\" the amount."
+          },
+          "endsOnTrigger": {
+            "type": "boolean",
+            "description": "True when an until-dispelled effect also ends on a trigger."
+          }
+        },
+        "required": ["type"],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": { "type": { "const": "timed" } },
+              "required": ["type"]
+            },
+            "then": { "required": ["amount", "unit", "upTo"] },
+            "else": {
+              "not": {
+                "anyOf": [
+                  { "required": ["amount"] },
+                  { "required": ["unit"] },
+                  { "required": ["upTo"] }
+                ]
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": { "type": { "const": "until-dispelled" } },
+              "required": ["type"]
+            },
+            "then": {},
+            "else": { "not": { "required": ["endsOnTrigger"] } }
+          }
+        ]
+      },
+      "concentration": {
+        "type": "boolean",
+        "description": "True when the spell's duration is Concentration."
+      },
+      "description": { "type": "string", "minLength": 1 },
+      "higherLevels": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Text of the \"Using a Higher-Level Spell Slot\" or \"Cantrip Upgrade\" note, heading removed."
+      }
+    },
+    "required": [
+      "name",
+      "level",
+      "school",
+      "classes",
+      "castingTime",
+      "ritual",
+      "range",
+      "components",
+      "duration",
+      "concentration",
+      "description"
+    ],
+    "additionalProperties": false
+  }
+}
