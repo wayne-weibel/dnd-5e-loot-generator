@@ -5,12 +5,13 @@
 import { useEffect, useState } from 'react'
 
 import { fetchLootData, fetchValuableObjects } from '../services/lootDataLoader'
-import type { MagicItem, ValuableObject } from '../types'
+import type { MagicItem, Spell, ValuableObject } from '../types'
 
 /** Everything the generator form and roll logic need from the loaded data. */
 export interface LootDataState {
   themes: string[]
   items: MagicItem[]
+  spells: Spell[]
   objects: ValuableObject[]
   selectedTheme: string
   setSelectedTheme: (theme: string) => void
@@ -21,12 +22,13 @@ export interface LootDataState {
 }
 
 /**
- * Fetches the theme, magic-item, and valuable-object data on mount.
+ * Fetches the theme, magic-item, spell, and valuable-object data on mount.
  * @returns The loaded data, the selected theme, and load flags.
  */
 export function useLootData(): LootDataState {
   const [themes, setThemes] = useState<string[]>([])
   const [items, setItems] = useState<MagicItem[]>([])
+  const [spells, setSpells] = useState<Spell[]>([])
   const [objects, setObjects] = useState<ValuableObject[]>([])
   const [selectedTheme, setSelectedTheme] = useState('')
   const [loadError, setLoadError] = useState('')
@@ -39,12 +41,15 @@ export function useLootData(): LootDataState {
 
     async function loadLootData() {
       try {
-        const { themes: themeOptions, items: magicItems } = await fetchLootData(
-          controller.signal,
-        )
+        const {
+          themes: themeOptions,
+          items: magicItems,
+          spells: spellOptions,
+        } = await fetchLootData(controller.signal)
 
         setThemes(themeOptions)
         setItems(magicItems)
+        setSpells(spellOptions)
         setSelectedTheme(themeOptions[0])
       } catch (error) {
         if (!controller.signal.aborted) {
@@ -93,6 +98,7 @@ export function useLootData(): LootDataState {
   return {
     themes,
     items,
+    spells,
     objects,
     selectedTheme,
     setSelectedTheme,

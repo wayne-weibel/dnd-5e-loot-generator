@@ -5,6 +5,7 @@
 import { objectCategoryLabels } from '../constants'
 import { getCleanTreasureOutput } from '../services/cleanOutput'
 import { formatRarity, groupCleanOutputObjects } from '../services/lootFormatter'
+import { ItemTooltip } from './ItemTooltip'
 import type { LootRequest } from '../types'
 
 interface FinalOutputCardProps {
@@ -63,15 +64,20 @@ export function FinalOutputCard({ request, onCopy }: FinalOutputCardProps) {
             <h3 id="final-items-title">Magic items</h3>
             {cleanOutput.magicItems.length > 0 ? (
               <ul>
-                {cleanOutput.magicItems.map(({ name, rarity, count, link }) => (
-                  <li key={`${name}:${rarity}:${link ?? ''}`}>
+                {cleanOutput.magicItems.map(({ name, rarity, count, link, description, tooltip }) => (
+                  <li key={`${name}:${rarity}:${link ?? ''}:${description ?? ''}`}>
                     {count > 1 && <>{count} × </>}
-                    {link ? (
+                    {tooltip ? (
+                      <ItemTooltip name={name} description={tooltip} link={link} />
+                    ) : link ? (
                       <a href={link} target="_blank" rel="noreferrer">{name}</a>
                     ) : (
                       name
                     )}
                     {' '}({formatRarity(rarity)})
+                    {description && (
+                      <span className="final-output-item-description">{description}</span>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -90,10 +96,10 @@ export function FinalOutputCard({ request, onCopy }: FinalOutputCardProps) {
                   {objectCategoryLabels[category] ?? category}
                 </h3>
                 <ul>
-                  {objects.map(({ name, count, value }) => (
+                  {objects.map(({ name, count, value, tooltip }) => (
                     <li key={`${name}:${count}:${value}`}>
                       {count > 1 && <>{count} × </>}
-                      {name} ({value})
+                      {tooltip ? <ItemTooltip name={name} description={tooltip} /> : name} ({value})
                     </li>
                   ))}
                 </ul>

@@ -5,7 +5,7 @@
  */
 
 import { fractionalChallengeRatings, itemRarities } from '../constants'
-import type { ItemRarity, ItemsSchema, MagicItem, ValuableObject } from '../types'
+import type { ItemRarity, ItemsSchema, MagicItem, Spell, ValuableObject } from '../types'
 
 /**
  * Parses the public magic-item data needed by the generator.
@@ -83,6 +83,45 @@ export function parseValuableObjects(value: unknown): ValuableObject[] {
     }
 
     return { name, description, category, themes, value: goldValue }
+  })
+}
+
+/**
+ * Parses the public spell data used to populate spell scrolls.
+ * @param value Parsed JSON data.
+ * @returns Valid spells with a name, level from 0 to 9, and optional description.
+ * @throws If any required spell field is invalid.
+ */
+export function parseSpells(value: unknown): Spell[] {
+  if (!Array.isArray(value)) {
+    throw new Error('The spells data is not a valid JSON array.')
+  }
+
+  return value.map((entry, index) => {
+    if (typeof entry !== 'object' || entry === null) {
+      throw new Error(`Spell ${index + 1} is not a valid object.`)
+    }
+
+    const spell = entry as Record<string, unknown>
+    const { name, level, description } = spell
+
+    if (
+      typeof name !== 'string'
+      || name.trim() === ''
+      || typeof level !== 'number'
+      || !Number.isInteger(level)
+      || level < 0
+      || level > 9
+      || (description !== undefined && typeof description !== 'string')
+    ) {
+      throw new Error(`Spell ${index + 1} has invalid required fields.`)
+    }
+
+    return {
+      name,
+      level,
+      ...(typeof description === 'string' ? { description } : {}),
+    }
   })
 }
 

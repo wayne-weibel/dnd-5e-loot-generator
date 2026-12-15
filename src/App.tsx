@@ -24,6 +24,7 @@ function App() {
   const data = useLootData()
   const generator = useTreasureGenerator({
     items: data.items,
+    spells: data.spells,
     objects: data.objects,
     selectedTheme: data.selectedTheme,
   })

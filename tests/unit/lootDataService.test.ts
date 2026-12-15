@@ -3,6 +3,7 @@ import {
   getThemeOptions,
   parseChallengeRating,
   parseMagicItems,
+  parseSpells,
   parseValuableObjects,
 } from '../../src/services/lootDataService'
 
@@ -92,6 +93,40 @@ describe('parseMagicItems', () => {
     ],
   ])('throws for %s', (_label, value) => {
     expect(() => parseMagicItems(value)).toThrow(Error)
+  })
+})
+
+describe('parseSpells', () => {
+  it('keeps each spell name, level, and optional description', () => {
+    const spells = parseSpells([
+      { name: 'Fireball', level: 3, school: 'evocation', description: 'A bright streak flashes.' },
+      { name: 'Acid Splash', level: 0 },
+    ])
+
+    expect(spells).toEqual([
+      { name: 'Fireball', level: 3, description: 'A bright streak flashes.' },
+      { name: 'Acid Splash', level: 0 },
+    ])
+  })
+
+  it('accepts an empty spell list', () => {
+    expect(parseSpells([])).toEqual([])
+  })
+
+  it.each([
+    ['non-array data', { name: 'Fireball', level: 3 }],
+    ['null entry', [null]],
+    ['non-object entry', ['Fireball']],
+    ['missing name', [{ level: 3 }]],
+    ['blank name', [{ name: '   ', level: 3 }]],
+    ['missing level', [{ name: 'Fireball' }]],
+    ['string level', [{ name: 'Fireball', level: '3' }]],
+    ['fractional level', [{ name: 'Fireball', level: 1.5 }]],
+    ['level below range', [{ name: 'Fireball', level: -1 }]],
+    ['level above range', [{ name: 'Fireball', level: 10 }]],
+    ['non-string description', [{ name: 'Fireball', level: 3, description: 7 }]],
+  ])('throws for %s', (_label, value) => {
+    expect(() => parseSpells(value)).toThrow(Error)
   })
 })
 

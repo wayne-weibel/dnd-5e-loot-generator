@@ -5,21 +5,27 @@
  * on React state and components never deal with network concerns.
  */
 
-import { getThemeOptions, parseMagicItems, parseValuableObjects } from './lootDataService'
-import type { MagicItem, ValuableObject } from '../types'
+import {
+  getThemeOptions,
+  parseMagicItems,
+  parseSpells,
+  parseValuableObjects,
+} from './lootDataService'
+import type { MagicItem, Spell, ValuableObject } from '../types'
 
 /**
- * Loads schema-defined themes and magic items for generation.
+ * Loads schema-defined themes, magic items, and spells for generation.
  * @param signal Abort signal used to cancel the requests on unmount.
- * @returns The validated theme options and magic items.
- * @throws If either request fails, or the data is missing valid entries.
+ * @returns The validated theme options, magic items, and spells.
+ * @throws If any request fails, or the data is missing valid entries.
  */
 export async function fetchLootData(
   signal: AbortSignal,
-): Promise<{ themes: string[]; items: MagicItem[] }> {
-  const [schemaResponse, itemsResponse] = await Promise.all([
+): Promise<{ themes: string[]; items: MagicItem[]; spells: Spell[] }> {
+  const [schemaResponse, itemsResponse, spellsResponse] = await Promise.all([
     fetch(`${import.meta.env.BASE_URL}items.schema.json`, { signal }),
     fetch(`${import.meta.env.BASE_URL}items.json`, { signal }),
+    fetch(`${import.meta.env.BASE_URL}spells.json`, { signal }),
   ])
 
   if (!schemaResponse.ok) {
@@ -30,10 +36,16 @@ export async function fetchLootData(
     throw new Error(`Could not load magic items (${itemsResponse.status}).`)
   }
 
+  if (!spellsResponse.ok) {
+    throw new Error(`Could not load spells (${spellsResponse.status}).`)
+  }
+
   const schema: unknown = await schemaResponse.json()
   const itemData: unknown = await itemsResponse.json()
+  const spellData: unknown = await spellsResponse.json()
   const themes = getThemeOptions(schema)
   const items = parseMagicItems(itemData)
+  const spells = parseSpells(spellData)
 
   if (themes.length === 0) {
     throw new Error('The items schema does not contain any theme options.')
@@ -43,7 +55,11 @@ export async function fetchLootData(
     throw new Error('The magic-item data does not contain any items.')
   }
 
-  return { themes, items }
+  if (spells.length === 0) {
+    throw new Error('The spell data does not contain any spells.')
+  }
+
+  return { themes, items, spells }
 }
 
 /**

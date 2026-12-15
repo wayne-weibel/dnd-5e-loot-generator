@@ -2,6 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { ANY_THEME } from '../../src/constants'
 import { hordeTreasureRules, individualTreasureRules } from '../../src/data/treasureRules'
 import {
+  getSpellScrollLevel,
   getTreasureRule,
   isConsumable,
   rollDice,
@@ -93,6 +94,25 @@ describe('isConsumable', () => {
   })
 })
 
+describe('getSpellScrollLevel', () => {
+  it.each([
+    ['Spell Scroll (Cantrip)', 0],
+    ['Spell Scroll (Level 1)', 1],
+    ['Spell Scroll (Level 9)', 9],
+  ])('reads %s as spell level %s', (name, level) => {
+    expect(getSpellScrollLevel(name)).toBe(level)
+  })
+
+  it.each([
+    'Potion of Healing',
+    'Scroll of Protection',
+    'Spell Scroll',
+    'Spell Scroll (Level 10)',
+  ])('returns null for %s', (name) => {
+    expect(getSpellScrollLevel(name)).toBeNull()
+  })
+})
+
 describe('rollMagicItems', () => {
   const lowCrThresholds = hordeTreasureRules[0].rarityThresholds
 
@@ -159,6 +179,69 @@ describe('rollMagicItems', () => {
     const rolls = rollMagicItems(2, thresholds, ANY_THEME, items)
 
     expect(rolls.map(({ item }) => item?.name)).toEqual(['Potion of Healing', 'Potion of Healing'])
+  })
+
+  it('assigns a random spell of the scroll level to a spell scroll', () => {
+    const thresholds: RarityThreshold[] = [{ maxRoll: 100, rarity: 'common' }]
+    const items = [
+      makeItem({ name: 'Spell Scroll (Level 1)', category: 'scrolls', themes: [] }),
+    ]
+    const spells = [
+      { name: 'Alarm', level: 1, description: 'You set an alarm against unwanted intrusion.' },
+      { name: 'Burning Hands', level: 1, description: 'A thin sheet of flames shoots forth from you.' },
+      { name: 'Fireball', level: 3, description: 'A bright streak flashes from your finger.' },
+    ]
+    mockRandomSequence([0, 0, 0.9])
+
+    const [roll] = rollMagicItems(1, thresholds, ANY_THEME, items, spells)
+
+    expect(roll.spell).toEqual({
+      name: 'Burning Hands',
+      level: 1,
+      description: 'A thin sheet of flames shoots forth from you.',
+    })
+  })
+
+  it('assigns a cantrip to a cantrip scroll', () => {
+    const thresholds: RarityThreshold[] = [{ maxRoll: 100, rarity: 'common' }]
+    const items = [
+      makeItem({ name: 'Spell Scroll (Cantrip)', category: 'scrolls', themes: [] }),
+    ]
+    const spells = [
+      { name: 'Acid Splash', level: 0 },
+      { name: 'Fireball', level: 3 },
+    ]
+    mockRandomSequence([0, 0, 0.9])
+
+    const [roll] = rollMagicItems(1, thresholds, ANY_THEME, items, spells)
+
+    expect(roll.spell).toEqual({ name: 'Acid Splash', level: 0 })
+  })
+
+  it('does not assign a spell to a non-scroll item', () => {
+    const thresholds: RarityThreshold[] = [{ maxRoll: 100, rarity: 'common' }]
+    const items = [makeItem({ name: 'Potion of Healing', category: 'potions', themes: [] })]
+    mockRandomSequence([0, 0])
+
+    const [roll] = rollMagicItems(1, thresholds, ANY_THEME, items, [
+      { name: 'Cure Wounds', level: 1 },
+    ])
+
+    expect(roll.spell).toBeUndefined()
+  })
+
+  it('leaves a spell scroll without a spell when none match its level', () => {
+    const thresholds: RarityThreshold[] = [{ maxRoll: 100, rarity: 'common' }]
+    const items = [
+      makeItem({ name: 'Spell Scroll (Level 5)', category: 'scrolls', themes: [] }),
+    ]
+    mockRandomSequence([0, 0])
+
+    const [roll] = rollMagicItems(1, thresholds, ANY_THEME, items, [
+      { name: 'Fireball', level: 3 },
+    ])
+
+    expect(roll.spell).toBeUndefined()
   })
 
   it('reports no item when the rarity has no candidates', () => {

@@ -10,10 +10,17 @@ import {
   formatRarity,
   groupCleanOutputObjects,
 } from './lootFormatter'
+import { getSpellScrollLevel } from './treasureRoller'
 import type { CleanOutputMagicItem, CleanTreasureOutput, LootRequest } from '../types'
 
 /**
  * Collects coins, magic items, and objects for the final treasure list.
+ *
+ * Magic-item `description` is the visible spell-scroll note and is part of the
+ * grouping key. Magic-item `tooltip` is hover-only UI text and is excluded from
+ * grouping/copy output: spell scrolls use the assigned spell's description only
+ * (never the scroll item's own description), while other magic items use their
+ * own data description.
  * @param request Generated loot request.
  * @returns Structured final treasure details.
  */
@@ -30,12 +37,15 @@ export function getCleanTreasureOutput(request: LootRequest): CleanTreasureOutpu
         : [`${formatGold(request.treasure.currency.amount)} GP`]
   const magicItemCounts = new Map<string, CleanOutputMagicItem>()
 
-  for (const { item, rarity } of request.treasure.itemRolls) {
+  for (const { item, rarity, spell } of request.treasure.itemRolls) {
     if (!item) {
       continue
     }
 
-    const key = `${item.name}:${rarity}:${item.link ?? ''}`
+    const description = spell ? `Contains the spell ${spell.name}` : undefined
+    const isSpellScroll = getSpellScrollLevel(item.name) !== null
+    const tooltip = isSpellScroll ? spell?.description : item.description
+    const key = `${item.name}:${rarity}:${item.link ?? ''}:${description ?? ''}`
     const existing = magicItemCounts.get(key)
 
     if (existing) {
@@ -46,6 +56,8 @@ export function getCleanTreasureOutput(request: LootRequest): CleanTreasureOutpu
         rarity,
         count: 1,
         ...(item.link ? { link: item.link } : {}),
+        ...(description ? { description } : {}),
+        ...(tooltip ? { tooltip } : {}),
       })
     }
   }
@@ -55,6 +67,7 @@ export function getCleanTreasureOutput(request: LootRequest): CleanTreasureOutpu
     category: object.category,
     count,
     value: formatCoinValue(object.value * count),
+    ...(object.description ? { tooltip: object.description } : {}),
   })) ?? []
 
   return {
@@ -72,9 +85,10 @@ export function getCleanTreasureOutput(request: LootRequest): CleanTreasureOutpu
 export function buildCleanOutput(request: LootRequest): string {
   const output = getCleanTreasureOutput(request)
   const magicItems = output.magicItems.map(
-    ({ name, rarity, count, link }) => {
+    ({ name, rarity, count, link, description }) => {
       const itemName = link ? `[${name}](${link})` : name
-      return `- ${count > 1 ? `${count} × ` : ''}${itemName} (${formatRarity(rarity)})`
+      const suffix = description ? `: ${description}` : ''
+      return `- ${count > 1 ? `${count} × ` : ''}${itemName} (${formatRarity(rarity)})${suffix}`
     },
   )
   const objectGroups = groupCleanOutputObjects(output.objects)

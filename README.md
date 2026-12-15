@@ -9,9 +9,11 @@ Everything runs client-side: the app is a static React bundle that loads its ite
 - **Individual or hoard treasure** — coins, quantities, and magic-item rarity odds come from challenge-rating bands (CR 0–4, 5–10, 11–16, 17+). Challenge ratings accept `0`–`30` plus the fractional `1/8`, `1/4`, and `1/2` (or their decimal equivalents), with inline validation.
 - **Treasure themes** — filter magic items by `arcana`, `armaments`, `implements`, or `relics`, or leave it on *Any*. Items carrying several themes show up under each of them.
 - **Magic items by rarity** — rolls are weighted by rarity and grouped by category (armor, weapons, wands, rings, rods, scrolls, staffs, potions, wondrous items). Rarity runs `common`, `uncommon`, `rare`, `epic`, `legendary`, `artifact`; **`epic` is this project's name for the rarity the DMG calls "very rare"** (see `RARITY_RENAMES` in the extractor).
+- **Spell scrolls** — each rolled spell scroll is assigned a random spell of the scroll's level, and the final treasure list names the spell it holds.
 - **Coins → themed objects** — optionally replace a percentage of the coin value with gemstones, trade bars, trade goods, or art objects matched to the chosen theme.
 - **Coin conversion** — convert a percentage of the remaining gold into platinum, silver, and copper at the standard exchange rates.
-- **Copyable output** — a formatted final treasure list (coins, magic items, objects) with a one-click copy button.
+- **Copyable output** — a formatted final treasure list (coins, magic items, objects) with a one-click copy button. Hover a magic-item or object name in the final list to see its description.
+- **Scrollable preview** — the live preview card stays locked to the controls height and scrolls as one unit when the generated treasure is long.
 - **Accessible controls** — labelled inputs, `aria-invalid`/`role="alert"` validation messages, and keyboard-reachable sliders, covered by end-to-end tests.
 
 ## Data

@@ -24,7 +24,7 @@ describe('lootDataLoader', () => {
   })
 
   describe('fetchLootData', () => {
-    it('returns validated themes and magic items when both requests succeed', async () => {
+    it('returns validated themes, magic items, and spells when every request succeeds', async () => {
       const schema = {
         items: {
           properties: {
@@ -42,17 +42,22 @@ describe('lootDataLoader', () => {
           themes: ['relics'],
         },
       ]
+      const spells = [
+        { name: 'Fireball', level: 3 },
+        { name: 'Acid Splash', level: 0 },
+      ]
       const fetchMock = vi
         .fn<typeof fetch>()
         .mockResolvedValueOnce(makeResponse(schema))
         .mockResolvedValueOnce(makeResponse(items))
+        .mockResolvedValueOnce(makeResponse(spells))
       vi.stubGlobal('fetch', fetchMock)
       const signal = new AbortController().signal
 
       const result = await fetchLootData(signal)
 
-      expect(result).toEqual({ themes: ['arcana', 'relics'], items })
-      expect(fetchMock).toHaveBeenCalledTimes(2)
+      expect(result).toEqual({ themes: ['arcana', 'relics'], items, spells })
+      expect(fetchMock).toHaveBeenCalledTimes(3)
       expect(fetchMock).toHaveBeenNthCalledWith(
         1,
         `${import.meta.env.BASE_URL}items.schema.json`,
@@ -63,12 +68,18 @@ describe('lootDataLoader', () => {
         `${import.meta.env.BASE_URL}items.json`,
         { signal },
       )
+      expect(fetchMock).toHaveBeenNthCalledWith(
+        3,
+        `${import.meta.env.BASE_URL}spells.json`,
+        { signal },
+      )
     })
 
     it('throws when the schema request is not ok', async () => {
       const fetchMock = vi
         .fn<typeof fetch>()
         .mockResolvedValueOnce(makeResponse(null, { ok: false, status: 503 }))
+        .mockResolvedValueOnce(makeResponse([]))
         .mockResolvedValueOnce(makeResponse([]))
       vi.stubGlobal('fetch', fetchMock)
 
@@ -85,10 +96,27 @@ describe('lootDataLoader', () => {
         .fn<typeof fetch>()
         .mockResolvedValueOnce(makeResponse(schema))
         .mockResolvedValueOnce(makeResponse(null, { ok: false, status: 404 }))
+        .mockResolvedValueOnce(makeResponse([]))
       vi.stubGlobal('fetch', fetchMock)
 
       await expect(fetchLootData(new AbortController().signal)).rejects.toThrow(
         'Could not load magic items (404).',
+      )
+    })
+
+    it('throws when the spells request is not ok', async () => {
+      const schema = {
+        items: { properties: { themes: { items: { enum: ['arcana'] } } } },
+      }
+      const fetchMock = vi
+        .fn<typeof fetch>()
+        .mockResolvedValueOnce(makeResponse(schema))
+        .mockResolvedValueOnce(makeResponse([]))
+        .mockResolvedValueOnce(makeResponse(null, { ok: false, status: 500 }))
+      vi.stubGlobal('fetch', fetchMock)
+
+      await expect(fetchLootData(new AbortController().signal)).rejects.toThrow(
+        'Could not load spells (500).',
       )
     })
 
@@ -97,10 +125,12 @@ describe('lootDataLoader', () => {
       const items = [
         { name: 'Wand', rarity: 'rare', category: 'wands', themes: [] },
       ]
+      const spells = [{ name: 'Fireball', level: 3 }]
       const fetchMock = vi
         .fn<typeof fetch>()
         .mockResolvedValueOnce(makeResponse(schema))
         .mockResolvedValueOnce(makeResponse(items))
+        .mockResolvedValueOnce(makeResponse(spells))
       vi.stubGlobal('fetch', fetchMock)
 
       await expect(fetchLootData(new AbortController().signal)).rejects.toThrow(
@@ -116,10 +146,29 @@ describe('lootDataLoader', () => {
         .fn<typeof fetch>()
         .mockResolvedValueOnce(makeResponse(schema))
         .mockResolvedValueOnce(makeResponse([]))
+        .mockResolvedValueOnce(makeResponse([{ name: 'Fireball', level: 3 }]))
       vi.stubGlobal('fetch', fetchMock)
 
       await expect(fetchLootData(new AbortController().signal)).rejects.toThrow(
         'The magic-item data does not contain any items.',
+      )
+    })
+
+    it('throws when the spells data contains no spells', async () => {
+      const schema = {
+        items: { properties: { themes: { items: { enum: ['arcana'] } } } },
+      }
+      const fetchMock = vi
+        .fn<typeof fetch>()
+        .mockResolvedValueOnce(makeResponse(schema))
+        .mockResolvedValueOnce(makeResponse([
+          { name: 'Wand', rarity: 'rare', category: 'wands', themes: [] },
+        ]))
+        .mockResolvedValueOnce(makeResponse([]))
+      vi.stubGlobal('fetch', fetchMock)
+
+      await expect(fetchLootData(new AbortController().signal)).rejects.toThrow(
+        'The spell data does not contain any spells.',
       )
     })
   })

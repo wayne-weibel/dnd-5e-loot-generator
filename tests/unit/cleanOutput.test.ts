@@ -91,12 +91,14 @@ function makeRequest(overrides: Partial<LootRequest> = {}): LootRequest {
  * @param name Item name.
  * @param rarity Item rarity.
  * @param link Optional item link.
+ * @param description Optional source-item description used as hover tooltip.
  * @returns A magic-item roll.
  */
 function makeItemRoll(
   name: string,
   rarity: MagicItemRoll['rarity'],
   link?: string,
+  description?: string,
 ): MagicItemRoll {
   return {
     rarityRoll: 1,
@@ -107,7 +109,29 @@ function makeItemRoll(
       category: 'potions',
       themes: [],
       ...(link ? { link } : {}),
+      ...(description ? { description } : {}),
     },
+  }
+}
+
+/**
+ * Builds a spell-scroll roll with an assigned spell for the clean-output list.
+ * @param spellName Spell held by the scroll.
+ * @param description Optional assigned spell description used as hover tooltip.
+ * @returns A magic-item roll for a level 1 spell scroll.
+ */
+function makeScrollRoll(spellName: string, description?: string): MagicItemRoll {
+  return {
+    rarityRoll: 1,
+    rarity: 'common',
+    item: {
+      name: 'Spell Scroll (Level 1)',
+      rarity: 'common',
+      category: 'scrolls',
+      themes: [],
+      description: 'A spell scroll bears the words of a single spell.',
+    },
+    spell: { name: spellName, level: 1, ...(description ? { description } : {}) },
   }
 }
 
@@ -137,7 +161,13 @@ describe('getCleanTreasureOutput', () => {
 
     expect(output.coins).toEqual(['60 GP'])
     expect(output.objects).toEqual([
-      { name: 'Ruby', category: 'gemstones', count: 2, value: '80 GP' },
+      {
+        name: 'Ruby',
+        category: 'gemstones',
+        count: 2,
+        value: '80 GP',
+        tooltip: 'A deep red gemstone.',
+      },
     ])
   })
 
@@ -194,6 +224,180 @@ describe('getCleanTreasureOutput', () => {
       { name: 'Potion of Healing', rarity: 'common', count: 1 },
     ])
   })
+
+  it('names the spell held by a spell scroll', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [makeScrollRoll('Fireball')],
+      },
+    })
+
+    expect(getCleanTreasureOutput(request).magicItems).toEqual([
+      {
+        name: 'Spell Scroll (Level 1)',
+        rarity: 'common',
+        count: 1,
+        description: 'Contains the spell Fireball',
+      },
+    ])
+  })
+
+  it('keeps spell scrolls with different spells apart', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [makeScrollRoll('Fireball'), makeScrollRoll('Cure Wounds')],
+      },
+    })
+
+    expect(getCleanTreasureOutput(request).magicItems).toEqual([
+      {
+        name: 'Spell Scroll (Level 1)',
+        rarity: 'common',
+        count: 1,
+        description: 'Contains the spell Fireball',
+      },
+      {
+        name: 'Spell Scroll (Level 1)',
+        rarity: 'common',
+        count: 1,
+        description: 'Contains the spell Cure Wounds',
+      },
+    ])
+  })
+
+  it('counts spell scrolls that hold the same spell together', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [makeScrollRoll('Fireball'), makeScrollRoll('Fireball')],
+      },
+    })
+
+    expect(getCleanTreasureOutput(request).magicItems).toEqual([
+      {
+        name: 'Spell Scroll (Level 1)',
+        rarity: 'common',
+        count: 2,
+        description: 'Contains the spell Fireball',
+      },
+    ])
+  })
+
+  it('sets scroll tooltip from the assigned spell description without changing spell note description', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [makeScrollRoll('Fireball', 'A bright streak flashes from your finger to a point you choose.')],
+      },
+    })
+
+    expect(getCleanTreasureOutput(request).magicItems).toEqual([
+      {
+        name: 'Spell Scroll (Level 1)',
+        rarity: 'common',
+        count: 1,
+        description: 'Contains the spell Fireball',
+        tooltip: 'A bright streak flashes from your finger to a point you choose.',
+      },
+    ])
+  })
+
+  it('does not use the scroll item description as tooltip when spell description is missing', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [makeScrollRoll('Fireball')],
+      },
+    })
+
+    expect(getCleanTreasureOutput(request).magicItems).toEqual([
+      {
+        name: 'Spell Scroll (Level 1)',
+        rarity: 'common',
+        count: 1,
+        description: 'Contains the spell Fireball',
+      },
+    ])
+  })
+
+  it('does not fall back to the scroll item description when a spell scroll has no assigned spell', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [
+          {
+            rarityRoll: 1,
+            rarity: 'common',
+            item: {
+              name: 'Spell Scroll (Level 1)',
+              rarity: 'common',
+              category: 'scrolls',
+              themes: [],
+              description: 'A spell scroll bears the words of a single spell.',
+            },
+          },
+        ],
+      },
+    })
+
+    expect(getCleanTreasureOutput(request).magicItems).toEqual([
+      {
+        name: 'Spell Scroll (Level 1)',
+        rarity: 'common',
+        count: 1,
+      },
+    ])
+  })
+
+  it('keeps a non-spell scroll item tooltip as its own description', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [
+          {
+            rarityRoll: 1,
+            rarity: 'rare',
+            item: {
+              name: 'Scroll of Protection',
+              rarity: 'rare',
+              category: 'scrolls',
+              themes: [],
+              description: 'Each creature of a specified type has disadvantage on attack rolls against you.',
+            },
+          },
+        ],
+      },
+    })
+
+    expect(getCleanTreasureOutput(request).magicItems).toEqual([
+      {
+        name: 'Scroll of Protection',
+        rarity: 'rare',
+        count: 1,
+        tooltip: 'Each creature of a specified type has disadvantage on attack rolls against you.',
+      },
+    ])
+  })
+
+  it('sets tooltip from a non-scroll magic item description', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [makeItemRoll('Bag of Holding', 'uncommon', undefined, 'This bag has an interior space considerably larger than its outside dimensions.')],
+      },
+    })
+
+    expect(getCleanTreasureOutput(request).magicItems).toEqual([
+      {
+        name: 'Bag of Holding',
+        rarity: 'uncommon',
+        count: 1,
+        tooltip: 'This bag has an interior space considerably larger than its outside dimensions.',
+      },
+    ])
+  })
 })
 
 describe('buildCleanOutput', () => {
@@ -232,6 +436,50 @@ describe('buildCleanOutput', () => {
         'Magic Items',
         '- 2 × [Potion of Healing](https://example.com/potion) (Common)',
         '- Ring of Power (Very Rare (Epic))',
+        '',
+        'Objects',
+        '- None',
+      ].join('\n'),
+    )
+  })
+
+  it('omits hover tooltips from copied text but keeps spell-note descriptions', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [
+          makeScrollRoll('Fireball', 'A bright streak flashes from your finger to a point you choose.'),
+          makeItemRoll('Bag of Holding', 'uncommon', undefined, 'This bag has an interior space considerably larger than its outside dimensions.'),
+        ],
+      },
+      objectReplacement,
+    })
+
+    const output = buildCleanOutput(request)
+
+    expect(output).toContain('- Spell Scroll (Level 1) (Common): Contains the spell Fireball')
+    expect(output).toContain('- Bag of Holding (Uncommon)')
+    expect(output).not.toContain('bright streak flashes')
+    expect(output).not.toContain('spell scroll bears the words')
+    expect(output).not.toContain('interior space considerably larger')
+    expect(output).not.toContain('A deep red gemstone.')
+  })
+
+  it('prints the assigned spell after a spell scroll', () => {
+    const request = makeRequest({
+      treasure: {
+        ...individualTreasure,
+        itemRolls: [makeScrollRoll('Fireball')],
+      },
+    })
+
+    expect(buildCleanOutput(request)).toBe(
+      [
+        'Coins',
+        '- 3 GP',
+        '',
+        'Magic Items',
+        '- Spell Scroll (Level 1) (Common): Contains the spell Fireball',
         '',
         'Objects',
         '- None',

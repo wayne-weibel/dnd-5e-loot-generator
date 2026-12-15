@@ -10,6 +10,7 @@ import type {
   MagicItem,
   MagicItemRoll,
   RarityThreshold,
+  Spell,
   TreasureRule,
 } from '../types'
 
@@ -56,11 +57,47 @@ export function isConsumable(item: MagicItem): boolean {
 }
 
 /**
+ * Reads the spell level encoded in a spell scroll's item name.
+ * @param name Magic item name.
+ * @returns The scroll's spell level (0 for cantrips), or null when the item is not a spell scroll.
+ */
+export function getSpellScrollLevel(name: string): number | null {
+  if (name === 'Spell Scroll (Cantrip)') {
+    return 0
+  }
+
+  const match = /^Spell Scroll \(Level (\d)\)$/.exec(name)
+
+  return match ? Number(match[1]) : null
+}
+
+/**
+ * Picks a random spell of the scroll's level, if one is available.
+ * @param scrollName Name of the rolled spell scroll.
+ * @param spells Available spells.
+ * @returns A spell of the matching level, or undefined when none is available.
+ */
+function selectScrollSpell(scrollName: string, spells: Spell[]): Spell | undefined {
+  const level = getSpellScrollLevel(scrollName)
+
+  if (level === null) {
+    return undefined
+  }
+
+  const spellCandidates = spells.filter(({ level: spellLevel }) => spellLevel === level)
+
+  return spellCandidates.length > 0
+    ? spellCandidates[Math.floor(Math.random() * spellCandidates.length)]
+    : undefined
+}
+
+/**
  * Selects magic items using a CR rarity table and the selected theme.
  * @param itemCount Number of items to select.
  * @param rarityThresholds Rarity thresholds for the creature's CR.
  * @param theme Selected item theme, or Any.
  * @param items Available magic items.
+ * @param spells Available spells used to populate spell scrolls.
  * @returns Each item's rarity roll and selected item, if available.
  */
 export function rollMagicItems(
@@ -68,6 +105,7 @@ export function rollMagicItems(
   rarityThresholds: RarityThreshold[],
   theme: string,
   items: MagicItem[],
+  spells: Spell[] = [],
 ): MagicItemRoll[] {
   const selectedUniqueItems = new Set<string>()
   return Array.from({ length: itemCount }, () => {
@@ -95,7 +133,14 @@ export function rollMagicItems(
       selectedUniqueItems.add(selectedItem.name)
     }
 
-    return { rarityRoll, rarity, item: selectedItem }
+    const spell = selectScrollSpell(selectedItem.name, spells)
+
+    return {
+      rarityRoll,
+      rarity,
+      item: selectedItem,
+      ...(spell ? { spell } : {}),
+    }
   })
 }
 
@@ -104,6 +149,7 @@ export function rollMagicItems(
  * @param challengeRating Creature challenge rating.
  * @param theme Selected item theme.
  * @param items Available magic items.
+ * @param spells Available spells used to populate spell scrolls.
  * @returns The individual die results and resulting coin amount.
  * @throws If the challenge rating is outside the configured treasure table.
  */
@@ -111,6 +157,7 @@ export function rollIndividualTreasure(
   challengeRating: number,
   theme: string,
   items: MagicItem[],
+  spells: Spell[] = [],
 ): IndividualTreasure {
   const rule = getTreasureRule(challengeRating, individualTreasureRules)
   const rarityRule = getTreasureRule(challengeRating, hordeTreasureRules)
@@ -130,7 +177,7 @@ export function rollIndividualTreasure(
       : `1d${rule.itemCountDieSides}`,
     itemCountRoll,
     itemCount,
-    itemRolls: rollMagicItems(itemCount, rarityRule.rarityThresholds, theme, items),
+    itemRolls: rollMagicItems(itemCount, rarityRule.rarityThresholds, theme, items, spells),
   }
 }
 
@@ -139,18 +186,20 @@ export function rollIndividualTreasure(
  * @param challengeRating Creature challenge rating.
  * @param theme Selected item theme.
  * @param items Available magic items.
+ * @param spells Available spells used to populate spell scrolls.
  * @returns The currency roll and each rolled magic-item result.
  */
 export function rollHordeTreasure(
   challengeRating: number,
   theme: string,
   items: MagicItem[],
+  spells: Spell[] = [],
 ): HordeTreasure {
   const rule = getTreasureRule(challengeRating, hordeTreasureRules)
   const currencyRolls = rollDice(rule.diceCount, rule.dieSides)
   const itemCountRoll = Math.floor(Math.random() * rule.itemCountDieSides) + 1
   const itemCount = itemCountRoll + rule.itemCountModifier
-  const itemRolls = rollMagicItems(itemCount, rule.rarityThresholds, theme, items)
+  const itemRolls = rollMagicItems(itemCount, rule.rarityThresholds, theme, items, spells)
 
   return {
     kind: 'horde',

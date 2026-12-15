@@ -13,12 +13,14 @@ import type {
   LootGroup,
   LootRequest,
   MagicItem,
+  Spell,
   ValuableObject,
 } from '../types'
 
 /** Arguments the generator needs from the loaded loot data. */
 interface TreasureGeneratorOptions {
   items: MagicItem[]
+  spells: Spell[]
   objects: ValuableObject[]
   selectedTheme: string
 }
@@ -52,6 +54,7 @@ export interface TreasureGeneratorState {
  */
 export function useTreasureGenerator({
   items,
+  spells,
   objects,
   selectedTheme,
 }: TreasureGeneratorOptions): TreasureGeneratorState {
@@ -103,8 +106,8 @@ export function useTreasureGenerator({
 
     setChallengeRatingError('')
     const treasure = group === 'individual'
-      ? rollIndividualTreasure(parsedChallengeRating, selectedTheme, items)
-      : rollHordeTreasure(parsedChallengeRating, selectedTheme, items)
+      ? rollIndividualTreasure(parsedChallengeRating, selectedTheme, items, spells)
+      : rollHordeTreasure(parsedChallengeRating, selectedTheme, items, spells)
     const totalGoldValue = treasure.kind === 'individual'
       ? treasure.amount * (treasure.denomination === 'PP' ? 10 : 1)
       : treasure.currency.amount
